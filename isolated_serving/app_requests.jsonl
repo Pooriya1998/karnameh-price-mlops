@@ -1,0 +1,12 @@
+{"listing_id": "REQ-101", "brand": "peugeot", "car_model": "206", "year": 1398, "mileage_km": 85000, "insurance_months": 7, "gearbox": "manual", "body_status": "no_paint", "city": "tehran"}
+{"listing_id": "REQ-102", "brand": " Peugeot ", "car_model": "206", "year": 1398, "mileage_km": 85000, "insurance_months": 7, "gearbox": "manual", "body_status": "no_paint", "city": "Tehran"}
+{"listing_id": "REQ-103", "brand": "peugeot", "car_model": "206", "year": 1398, "insurance_months": 7, "gearbox": "manual", "body_status": "no_paint", "city": "tehran"}
+{"listing_id": "REQ-104", "brand": "saipa", "car_model": "pride", "year": 1395, "mileage_km": null, "insurance_months": 2, "gearbox": "manual", "body_status": "minor_paint", "city": "mashhad"}
+{"listing_id": "REQ-105", "brand": "SAIPA", "car_model": "Pride", "year": 1395, "mileage_km": 160000, "insurance_months": 2, "gearbox": "Manual", "body_status": "minor_paint", "city": "mashhad"}
+{"listing_id": "REQ-106", "brand": "jac", "car_model": "s5", "year": 1401, "mileage_km": 30000, "insurance_months": 11, "gearbox": "automatic", "body_status": "no_paint", "city": "tehran"}
+{"listing_id": "REQ-107", "brand": "ikco", "car_model": "dena", "year": 1400, "mileage_km": 52000, "insurance_months": null, "gearbox": "manual", "body_status": "", "city": "rasht"}
+{"listing_id": "REQ-108", "brand": "toyota", "car_model": "camry", "year": 1396, "mileage_km": 120000, "insurance_months": 9, "gearbox": "automatic", "body_status": "full_paint", "city": "shiraz"}
+{"listing_id": "REQ-109", "brand": "kia", "car_model": "sportage", "year": 1395, "mileage_km": 140000, "insurance_months": 4, "gearbox": "automatic", "body_status": "accident", "city": "isfahan", "ad_title": "Sportage 2016, full option", "photos": 9}
+{"listing_id": "REQ-110", "brand": "mvm", "car_model": "x22", "year": 1402, "mileage_km": 12000, "insurance_months": 12, "gearbox": "automatic", "body_status": "no_paint", "city": "karaj"}
+{"listing_id": "REQ-111", "brand": "chery", "car_model": "tiggo7", "year": 1403, "mileage_km": 0, "insurance_months": 12, "gearbox": "automatic", "body_status": "no_paint", "city": "tabriz"}
+{"listing_id": "REQ-112", "brand": "renault", "car_model": "tondar", "year": 1393, "insurance_months": null, "gearbox": "manual", "body_status": null, "city": null}

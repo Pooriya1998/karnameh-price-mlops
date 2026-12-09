@@ -1,0 +1,19 @@
+# Settings of the monthly training job. The code reads every value from here.
+seed: 42
+
+data:
+  path: data/deals.csv
+  target: price          # million toman
+  test_size: 0.2
+
+features:
+  numeric: [year, mileage_km, insurance_months]
+  categorical: [brand, car_model, gearbox, body_status, city]
+
+model:
+  alpha: 1.0
+
+artifacts:
+  model_path: models/price_pipeline.joblib
+  metrics_path: reports/metrics.json
+  predictions_path: reports/test_predictions.csv

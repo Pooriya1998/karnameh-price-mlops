@@ -1,0 +1,16 @@
+.git
+.gitignore
+.mlops
+.venv
+venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+models/
+reports/
+outputs/
+answers.jsonl
+isolated_serving/
+.DS_Store
+Thumbs.db

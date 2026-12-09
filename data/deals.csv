@@ -1,0 +1,3001 @@
+listing_id,brand,car_model,year,mileage_km,insurance_months,gearbox,body_status,city,price
+KN-210001,saipa,pride,1391,151900,,manual,minor_paint,mashhad,144
+KN-210002,renault,tondar,1398,76800,8,manual,full_paint,karaj,364
+KN-210003,renault,tondar,1401,39400,4,manual,no_paint,tehran,482
+KN-210004,Renault,tondar,1393,319200,6,manual,minor_paint,tehran,247
+KN-210005,peugeot,405,1395,128000,7,manual,accident,shiraz,244
+KN-210006,saipa,tiba,1395,159600,,manual,minor_paint,mashhad,249
+KN-210007, peugeot,206,1399,71500,12,automatic,accident,tehran,412
+KN-210008,peugeot,pars,1394,111200,1,manual,no_paint,tabriz,374
+KN-210009,saipa ,tiba,1393,158800,10,manual,minor_paint,mashhad,218
+KN-210010,saipa,quick,1403,7600,5,automatic,minor_paint,mashhad,526
+KN-210011,ikco,samand,1399,92100,8,manual,no_paint,tabriz,402
+KN-210012,ikco,dena,1398,101800,12,manual,,shiraz,488
+KN-210013,SAIPA,tiba,1400,53000,,manual,no_paint,karaj,374
+KN-210014,saipa,pride,1398,88800,0,manual,no_paint,mashhad,216
+KN-210015,saipa, Shahin ,1400,40000,4,manual,,tabriz ,642
+KN-210016,ikco,samand,1401,42300,,manual,minor_paint,tehran,428
+KN-210017,saipa,tiba,1390,353300,,manual,accident,isfahan,119
+KN-210018,saipa,pride,1392,184700,11,manual,,shiraz,144
+KN-210019,chery,arrizo5,1401,28600,,automatic,full_paint,isfahan,901
+KN-210020,saipa,shahin,1400,98800,3,automatic,minor_paint,isfahan,622
+KN-210021,kia,cerato,1395,89500,11,automatic,,karaj,1236
+KN-210022,hyundai,tucson,1393,163900,,automatic,minor_paint,tehran,1455
+KN-210023,peugeot,405,1394,363400,5,manual,no_paint,tehran,236
+KN-210024, ikco,runna,1401,46500,9,manual,no_paint,tehran,497
+KN-210025,kia,cerato,1394,89600,7,automatic,,karaj ,1192
+KN-210026,ikco,runna,1393,308200,12,manual,minor_paint,karaj,234
+KN-210027,saipa,pride,1388,226600,,manual,no_paint,tabriz,117
+KN-210028,peugeot,pars,1399,57800,8,manual,no_paint,tehran,566
+KN-210029,kia,sportage,1394,157800,12,automatic,no_paint,tehran,1729
+KN-210030,peugeot,206,1398,122900,11,manual,full_paint,tehran,393
+KN-210031,saipa,pride,1394,243400,,manual,full_paint,mashhad,128
+KN-210032,saipa,tiba,1389,,9,manual,minor_paint,tehran,153
+KN-210033,peugeot,206,1398,179700,12,manual,minor_paint,Isfahan,446
+KN-210034,IKCO,dena,1398,66500,,manual,full_paint,tehran,484
+KN-210035,mvm,x22,1403,1400,9,automatic,no_paint,karaj,834
+KN-210036,toyota,corolla,1394,119700,11,automatic,minor_paint, Tehran ,1384
+KN-210037,saipa ,pride,1398,78000,7,manual,no_paint,,231
+KN-210038,hyundai,elantra,1393,144600,7,automatic,full_paint, mashhad,870
+KN-210039,ikco,dena,1396,154200,7,automatic,no_paint, Shiraz ,508
+KN-210040,saipa,quick,1403,5000,1,automatic,no_paint,shiraz,485
+KN-210041,ikco,samand,1401,51600,4,manual,minor_paint,tehran,424
+KN-210042,saipa ,pride,1392,184200,5,manual,no_paint,mashhad,160
+KN-210043,saipa,pride,1393,155900,1,manual,no_paint, tehran,145
+KN-210044,ikco,samand,1396,102800,12,manual,minor_paint, Tabriz ,307
+KN-210045,peugeot,207,1398,77400,10,manual,full_paint,shiraz,559
+KN-210046,ikco,dena,1402,14500,1,manual,minor_paint,,728
+KN-210047, peugeot,206,1403,2800,4,manual,no_paint,karaj,647
+KN-210048,ikco,samand,1388,,,manual,full_paint,tehran,161
+KN-210049,peugeot,405,1393,104900,,manual,minor_paint,tehran,297
+KN-210050,saipa,tiba,1395,,2,manual,full_paint,tehran,198
+KN-210051,peugeot,206,1396,131100,12,manual,no_paint,karaj,463
+KN-210052,ikco,runna,1401,34500,,manual,minor_paint, Shiraz ,452
+KN-210053,peugeot,pars,1398,143000,9,manual,minor_paint, Karaj ,485
+KN-210054,ikco,samand,1395,94800,5,manual,,isfahan,333
+KN-210055, peugeot,206,1395,104400,,manual,accident,tehran,303
+KN-210056,peugeot ,pars,1401,49100,1,manual,no_paint,karaj,607
+KN-210057,chery,arrizo5,1398,62300,9,automatic,accident,tabriz,605
+KN-210058,saipa,quick,1399,35200,7,manual,no_paint,mashhad,402
+KN-210059,hyundai,tucson,1393,136800,5,automatic,minor_paint,isfahan,1547
+KN-210060,saipa,pride,1392,204100,7,manual,,tehran,158
+KN-210061,peugeot,207,1396,77000,2,manual,no_paint,tehran,582
+KN-210062,ikco,dena,1401,22200,,manual,no_paint, Tabriz ,683
+KN-210063,toyota,corolla,1389,150200,1,automatic,accident,tehran,755
+KN-210064,peugeot,206,1399,66600,3,manual,minor_paint,isfahan,440
+KN-210065,renault,sandero,1397,74400,11,manual,no_paint,isfahan,676
+KN-210066,saipa,pride,1397,83200,11,manual,no_paint,tehran,220
+KN-210067,mvm,x22,1399,31700,2,automatic,no_paint,tehran,712
+KN-210068,saipa,pride,1398,110100,3,manual,no_paint,shiraz,219
+KN-210069,saipa ,tiba,1396,193800,5,manual,minor_paint,tehran,246
+KN-210070,toyota,corolla,1392,397700,2,automatic,full_paint,tehran ,660
+KN-210071,ikco ,samand,1395,164000,2,manual,no_paint,mashhad,283
+KN-210072,peugeot ,206,1389,266800,5,manual,full_paint,tabriz,193
+KN-210073,mvm,x22,1400,66300,12,automatic,no_paint,mashhad,643
+KN-210074,peugeot,206,1391,450000,4,automatic,no_paint,tehran,225
+KN-210075,kia,sportage,1393,159800,4,automatic,accident, karaj,1105
+KN-210076,renault,sandero,1394,156800,3,manual,no_paint,tehran,545
+KN-210077,renault,tondar,1393,195000,11,manual,no_paint,Tehran,344
+KN-210078,hyundai,elantra,1396,94100,0,automatic,no_paint,tehran,1381
+KN-210079,peugeot,207,1400,43100,1,manual,minor_paint,tehran,705
+KN-210080,saipa,tiba,1403,7900,1,manual,no_paint,karaj,476
+KN-210081,peugeot,207,1401,30300,11,manual,minor_paint,tehran,749
+KN-210082,saipa,pride,1393,150300,9,manual,no_paint,,155
+KN-210083,kia,Cerato,1397,88200,4,automatic,accident,tehran ,1096
+KN-210084,saipa,pride,1396,60200,,manual,minor_paint,shiraz,208
+KN-210085,saipa,quick,1397,63100,1,automatic,minor_paint,tabriz,358
+KN-210086,peugeot,pars,1402,23300,,manual,accident,tehran,514
+KN-210087,saipa,quick,1401,29800,9,manual,no_paint,tabriz,437
+KN-210088,saipa, Quick ,1398,110000,10,manual ,no_paint,tehran,399
+KN-210089,hyundai,tucson,1391,332500,4,automatic,minor_paint,shiraz,1148
+KN-210090,saipa,quick,1403,7300,8,manual,no_paint,karaj,543
+KN-210091,peugeot, 405 ,1396,,,manual,minor_paint,tehran,331
+KN-210092,ikco,runna,1397,82300,6,manual,no_paint,TEHRAN,417
+KN-210093,saipa,pride,1392,410800,, Manual ,accident,mashhad,89
+KN-210094,hyundai,tucson,1395,138500,12,automatic,minor_paint,karaj,1685
+KN-210095,peugeot,pars,1399,,8,manual,minor_paint,tabriz,548
+KN-210096,peugeot,206,1395,109000,1,manual,accident,tehran,293
+KN-210097,peugeot,206,1400,44100,,automatic,accident,tehran,436
+KN-210098, saipa,shahin,1403,700,10,manual,no_paint,isfahan,760
+KN-210099,hyundai,tucson,1394,149100,0,automatic,minor_paint,karaj,1469
+KN-210100,peugeot,pars,1402,24600,,manual,minor_paint,tehran,564
+KN-210101,saipa,tiba,1400,38500,6,manual,minor_paint,tehran,371
+KN-210102,peugeot,206,1388,123700,12,manual,full_paint,tehran,248
+KN-210103,ikco,dena,1399,51300,4,manual,,isfahan,613
+KN-210104,saipa,pride,1396,,0,manual,full_paint, tehran,182
+KN-210105,saipa,shahin,1403,4100,,automatic,no_paint,tehran,845
+KN-210106,peugeot,206,1400,49900,4,manual,full_paint,isfahan,463
+KN-210107,peugeot,405,1394,226600,11,manual,full_paint,tehran,231
+KN-210108,saipa,Pride,1393,111300,6,manual,no_paint,isfahan,200
+KN-210109, Kia ,sportage,1396,168200,3,automatic,no_paint,tehran,1825
+KN-210110,saipa,pride,1397,75900,1,manual,minor_paint,karaj,196
+KN-210111,saipa,pride,1397,101800,,manual,accident,karaj,186
+KN-210112,peugeot,pars,1403,7200,0,manual,no_paint,karaj,692
+KN-210113,chery,arrizo5,1402,15900,11,automatic,no_paint,tehran,1127
+KN-210114, Peugeot ,pars,1390,428300,11,manual,full_paint,TEHRAN,207
+KN-210115,kia,cerato,1389,323500,6,automatic,accident,isfahan,578
+KN-210116,saipa,pride,1399,93200,6,manual,no_paint,tehran,242
+KN-210117,peugeot,206,1391,221600,7,manual,full_paint,mashhad,231
+KN-210118,saipa,quick,1402,15600,12,manual,full_paint,karaj,436
+KN-210119,peugeot,pars,1393,243300,11,manual,minor_paint,tabriz,298
+KN-210120,hyundai,tucson,1397,74400,11,automatic,minor_paint,tehran,2018
+KN-210121,saipa,pride,1398,65300,8,manual,,tehran,254
+KN-210122,saipa, pride,1397,129100,3,manual,no_paint,karaj,191
+KN-210123,peugeot,405,1396,,6,manual,accident,Isfahan,296
+KN-210124,chery,tiggo7,1403,1100,,automatic,no_paint,,1719
+KN-210125,saipa,quick,1397,126700,11,manual,no_paint,tehran,341
+KN-210126,saipa,tiba,1389,157400,7,manual,minor_paint,mashhad,170
+KN-210127,peugeot,pars,1397,,9,manual,no_paint,tehran,492
+KN-210128,peugeot,pars,1391,219100,7,manual,minor_paint,karaj,263
+KN-210129, toyota,corolla,1396,145900,2,automatic,minor_paint,isfahan,1321
+KN-210130,peugeot,pars,1402,8200,6,manual,minor_paint,tehran,614
+KN-210131,renault,tondar,1394,172700,3,manual,minor_paint,tehran,284
+KN-210132,peugeot,206,1397,37500,8,manual,no_paint,shiraz,466
+KN-210133,saipa, Quick ,1402,15500,,manual,no_paint,isfahan,480
+KN-210134,ikco,dena,1401,22300,9,automatic,full_paint,tehran,718
+KN-210135,saipa,quick,1398,89100,,automatic,full_paint,tehran,385
+KN-210136,saipa,pride,1396,115900,8,manual,minor_paint,mashhad,182
+KN-210137,ikco,runna,1399,75900,,manual,no_paint,tehran,393
+KN-210138,peugeot,206,1401,30700,3,manual,no_paint,tehran,555
+KN-210139,kia,cerato,1390,156500,4,automatic,no_paint,tabriz,823
+KN-210140,chery,tiggo7,1402,15600,6,automatic,minor_paint, isfahan,1650
+KN-210141,saipa,shahin,1403,2700,1,manual,no_paint,shiraz,737
+KN-210142,renault,tondar,1397,53400,7,manual,no_paint,mashhad,397
+KN-210143,chery,arrizo5,1402,16600,0,automatic,no_paint,tehran,1122
+KN-210144,peugeot,206,1396,97500,7,manual,no_paint,mashhad,399
+KN-210145,renault,tondar,1401,51100,6,automatic,full_paint, Mashhad ,472
+KN-210146,saipa,shahin,1401,25300,1,automatic,minor_paint,isfahan,697
+KN-210147,saipa,shahin,1400,68500,10,manual,full_paint,karaj,535
+KN-210148,renault,tondar,1397,72500,10,manual,no_paint,tehran,393
+KN-210149,ikco,dena,1399,74700,4,manual,no_paint,isfahan,579
+KN-210150,toyota,corolla,1389,345900,0,automatic,full_paint,mashhad,683
+KN-210151,saipa,pride,1399,,0,manual,minor_paint,karaj,229
+KN-210152,saipa,pride,1399,65100,6, manual,no_paint,tabriz,242
+KN-210153,peugeot,pars,1401,32500,0,manual,accident,shiraz,485
+KN-210154,ikco,runna,1399,39800,2,manual,no_paint,isfahan,423
+KN-210155, chery,arrizo5,1400,35900,8,automatic,no_paint,tehran,969
+KN-210156,peugeot,206,1391,130700,0,manual,minor_paint,shiraz,295
+KN-210157,peugeot,206,1397,128600,7, Manual ,minor_paint,isfahan,383
+KN-210158,peugeot,206,1402,15900,4,manual,minor_paint,isfahan,580
+KN-210159,renault,sandero,1397,95900,,automatic,no_paint,tabriz,675
+KN-210160,toyota,corolla,1397,39700,8,automatic,full_paint,karaj,1355
+KN-210161,saipa,pride,1399,44500,8,manual,no_paint,karaj,255
+KN-210162,saipa,pride,1389,291100,0,manual,full_paint,tehran,93
+KN-210163,peugeot,206,1395,104500,2,manual,no_paint,tehran,361
+KN-210164, Peugeot ,PARS,1399,104600,1,manual,,mashhad,455
+KN-210165,peugeot,206,1396,,4,manual,accident,karaj,314
+KN-210166,peugeot,pars,1400,33200,1,manual,minor_paint,isfahan,558
+KN-210167,peugeot ,206,1401,30900,7,automatic,no_paint,tehran,626
+KN-210168,chery,tiggo7,1400,34200,12,automatic,no_paint,karaj,1600
+KN-210169,peugeot,pars,1399,101000,2,manual,minor_paint,mashhad,464
+KN-210170,kia,cerato,1392,357300,5,automatic,,ISFAHAN,829
+KN-210171,renault,tondar,1395,82600,,manual,full_paint,tehran,338
+KN-210172,peugeot,pars,1389,170300,,manual,accident,mashhad,240
+KN-210173,ikco,dena,1398,40200,11,manual,no_paint,shiraz,566
+KN-210174,saipa,quick,1396,39400,10,manual,no_paint,tehran,387
+KN-210175,chery,arrizo5,1397,70000,,automatic,minor_paint,tehran,856
+KN-210176,mvm,x55,1402,15400,6,automatic,no_paint,shiraz,1291
+KN-210177,saipa, Shahin ,1401,34700,,manual,minor_paint,TEHRAN,687
+KN-210178,renault,tondar,1393,94000,5,manual,no_paint,Tehran,311
+KN-210179,hyundai,elantra,1393,,4,automatic,minor_paint,tabriz,1030
+KN-210180,peugeot,206,1395,102900,4,manual,no_paint,mashhad,371
+KN-210181,renault,tondar,1395,112700,,manual,full_paint,tehran,325
+KN-210182,renault,tondar,1397,108900,1,manual,minor_paint,tehran,421
+KN-210183,hyundai,tucson,1396,80400,11,automatic,minor_paint, Isfahan ,1971
+KN-210184, Ikco ,samand,1396,120200,7,manual,accident,shiraz,227
+KN-210185,ikco,dena,1396,197400,9,manual,no_paint,karaj,469
+KN-210186,peugeot,Pars,1392,247300,11,manual,no_paint, tehran,339
+KN-210187,ikco,dena,1403,7200,0,manual,no_paint,tabriz,703
+KN-210188,saipa,shahin,1402,29100,7,manual,no_paint,tehran,783
+KN-210189,peugeot,207,1403,7700,12,manual,full_paint,Shiraz,754
+KN-210190,peugeot,206,1392,209400,11,manual,no_paint,tabriz,293
+KN-210191,Peugeot,405,1390,194800,1,manual,no_paint,tehran,267
+KN-210192,saipa,tiba,1402,30000,0,manual,no_paint,tehran,388
+KN-210193,toyota,camry,1397,101200,9,automatic,no_paint,tehran,2291
+KN-210194,saipa,Tiba,1402,9500,11,manual,no_paint,karaj,413
+KN-210195,ikco,samand,1398,44900,9,manual,full_paint,tehran,323
+KN-210196,saipa,tiba,1403,2300,8,manual,no_paint,tehran,493
+KN-210197,saipa ,pride,1389,,9,manual,accident,tehran,101
+KN-210198,mvm,x22,1397,47900,11,automatic,minor_paint,tabriz,549
+KN-210199, Ikco ,dena,1402,14900,,manual,no_paint,KARAJ,707
+KN-210200,saipa,shahin,1402,21300,,manual,no_paint,tehran,733
+KN-210201,saipa,tiba,1399,96900,,manual,minor_paint,,278
+KN-210202,kia,cerato,1395,145200,4,automatic,minor_paint,tehran,1078
+KN-210203,ikco, Runna ,1395,126100,1,manual,minor_paint,tabriz,312
+KN-210204,saipa ,quick,1401,23000,2,manual,no_paint,karaj,447
+KN-210205,ikco,samand,1401,28700,2,manual,no_paint,tehran,464
+KN-210206,saipa,shahin,1403,3500,9,manual,no_paint,mashhad,877
+KN-210207,ikco, samand,1397,,4,manual,full_paint,tehran,306
+KN-210208,peugeot,206,1398,41800,0,MANUAL,minor_paint,isfahan,463
+KN-210209,mvm,x22,1399,88700,4,automatic,accident,tehran,512
+KN-210210,ikco,samand,1392,87000,11,manual,full_paint,mashhad,245
+KN-210211,saipa,pride,1395,92300,3,manual,no_paint,tehran,178
+KN-210212,ikco,samand,1392,93400,2,manual,accident,tehran,224
+KN-210213,peugeot,207,1403,4200,,automatic,minor_paint,mashhad,863
+KN-210214,kia,sportage,1388,223700,4,automatic,full_paint,tehran,928
+KN-210215,ikco,dena,1401,54100,2,manual,minor_paint,tehran,676
+KN-210216,peugeot,207,1397,,1,automatic,minor_paint,tehran,680
+KN-210217,saipa,pride,1394,124900,10,manual,minor_paint,tehran,166
+KN-210218,ikco,dena,1402,35500,5,manual,no_paint,tabriz,770
+KN-210219,kia,cerato,1391,230000,10,Automatic,minor_paint,shiraz,776
+KN-210220,saipa,pride,1390,266100,10,manual,accident,shiraz,103
+KN-210221,peugeot,pars,1397,95300,9,manual,no_paint,tabriz,468
+KN-210222,saipa,quick,1402,16700,7,manual,no_paint,mashhad,463
+KN-210223,saipa,shahin,1400,66500,2,automatic,accident,tehran,538
+KN-210224,peugeot,206,1392,301900,5,automatic,no_paint,tehran,297
+KN-210225,peugeot,pars,1396,211900,6,manual,no_paint,isfahan,368
+KN-210226,saipa,tiba,1394,154700,5,manual,minor_paint,shiraz,214
+KN-210227,renault,tondar,1397,112300,0,manual,no_paint,Isfahan,391
+KN-210228,ikco,samand,1397,63600,3,manual,minor_paint,mashhad,342
+KN-210229,ikco,samand,1390,205300,2, Manual ,accident,tehran,163
+KN-210230,peugeot,405,1395,145900,3,manual,full_paint,tabriz,261
+KN-210231,renault,tondar,1397,,12,manual,no_paint,tehran,446
+KN-210232,mvm,x22,1399,60600,2,automatic,minor_paint,isfahan,588
+KN-210233,mvm,x22,1400,64600,, Automatic ,full_paint,karaj,557
+KN-210234,IKCO,dena,1394,300800,8,manual,accident,tabriz,299
+KN-210235,saipa,tiba,1399,82200,7,manual,no_paint, Tehran ,318
+KN-210236,mvm,x55,1402,15300,8,automatic,no_paint,tehran,1274
+KN-210237, ikco,samand,1392,150400,9,manual,full_paint,tabriz,209
+KN-210238,toyota,corolla,1392,,12,automatic,minor_paint,tehran,1142
+KN-210239,kia,sportage,1392,100500,0,automatic,no_paint,,1498
+KN-210240,saipa,quick,1403,7100,5,automatic,minor_paint,shiraz,587
+KN-210241,renault, sandero,1394,133500,,manual,full_paint,tehran,469
+KN-210242,IKCO,dena,1401,40100,2,manual,minor_paint,tehran,631
+KN-210243,saipa,pride,1395,173800,0,manual,,shiraz,162
+KN-210244,peugeot,206,1398,,9,manual,accident,karaj,320
+KN-210245, Hyundai ,tucson,1395,237900,,automatic,minor_paint,tehran,1639
+KN-210246,peugeot,206,1401,47100,,manual,no_paint,mashhad,654
+KN-210247, Peugeot ,pars,1391,198800,1,manual,no_paint,tehran,266
+KN-210248,saipa,tiba,1390,100000,2,manual,minor_paint,tehran,190
+KN-210249,kia,sportage,1395,59500,0,automatic,minor_paint,tehran,1821
+KN-210250,hyundai,tucson,1392,248600,0,automatic,full_paint,,985
+KN-210251,saipa,pride,1392,210100,12,manual,minor_paint,tehran,135
+KN-210252,ikco,runna,1400,31100,,manual,minor_paint,Mashhad,453
+KN-210253,saipa,tiba,1394,117100,0,manual,no_paint,tehran,249
+KN-210254,mvm,x22,1400,50900,7,manual,full_paint,tehran,591
+KN-210255,saipa ,pride,1399,151500,3,manual,no_paint,tehran,220
+KN-210256,chery,tiggo7,1403,4000,,automatic,minor_paint,isfahan,1854
+KN-210257,peugeot,206,1403,7100,6,manual,no_paint,tehran,658
+KN-210258,peugeot,pars,1388,126700,6,manual,accident,tabriz,228
+KN-210259,mvm,x22,1397,141800,4,manual,full_paint,tabriz,433
+KN-210260,peugeot,pars,1401,20700,6,manual,minor_paint,isfahan,629
+KN-210261,saipa,pride,1398,116200,9,manual,full_paint,TABRIZ,222
+KN-210262,peugeot,pars,1396,124000,8,manual,full_paint,tehran,398
+KN-210263,peugeot,pars,1398,48800,3,manual,minor_paint,shiraz,478
+KN-210264, saipa,tiba,1402,13700,9,manual,no_paint,isfahan,431
+KN-210265,saipa,pride,1397,36100,3,manual,no_paint,mashhad,241
+KN-210266,toyota,camry,1391,383900,3,automatic,minor_paint,tehran,1274
+KN-210267,saipa,pride,1392,240900,3,manual,no_paint,tehran,138
+KN-210268,peugeot,207,1402,20100,11,automatic,no_paint,tabriz,949
+KN-210269,peugeot,405,1400,57200,12,manual,no_paint,karaj,433
+KN-210270,ikco,samand,1398,77600,1,manual,no_paint,tehran,362
+KN-210271,saipa ,pride,1394,135100,,manual,minor_paint,mashhad,168
+KN-210272,saipa ,pride,1391,181500,0, manual,no_paint,tehran,144
+KN-210273,saipa,shahin,1400,52700,10,manual,no_paint,tehran,693
+KN-210274,peugeot,206,1395,88600,5,manual,no_paint,tabriz,404
+KN-210275,saipa,pride,1393,185400,5,manual,minor_paint,mashhad,144
+KN-210276,saipa,pride,1389,200300,1,manual,full_paint,karaj,105
+KN-210277,ikco,DENA,1401,36000,11,automatic,minor_paint,isfahan,770
+KN-210278,peugeot,206,1399,64000,10,manual,minor_paint,tehran ,472
+KN-210279,chery,arrizo5,1401,13500,12,automatic,no_paint,mashhad,1112
+KN-210280,peugeot,207,1400,122400,,manual,full_paint,mashhad,551
+KN-210281,peugeot,pars,1396,158900,10,manual,minor_paint,shiraz,357
+KN-210282,hyundai,elantra ,1395,151800,7,automatic,,tehran,1111
+KN-210283,ikco,dena,1402,18400,6,manual,no_paint,karaj,762
+KN-210284,renault,sandero,1395,97700,12,automatic,no_paint,mashhad,597
+KN-210285,saipa,pride,1391,189500,6,manual,no_paint,isfahan,156
+KN-210286,peugeot,pars,1396,78400,12,manual,accident,mashhad ,383
+KN-210287,toyota,corolla,1393,101700,6,automatic,,tehran,1234
+KN-210288,peugeot,pars,1395,158900,8,manual,full_paint,isfahan,301
+KN-210289,chery,tiggo7,1403,2000,3,automatic,no_paint,tehran,1838
+KN-210290,peugeot,pars,1403,7800,10,manual,no_paint,mashhad,728
+KN-210291,saipa,quick,1396,96100,1,manual,full_paint,tehran,289
+KN-210292,chery,arrizo5,1402,10300,2,automatic,no_paint,karaj,1140
+KN-210293,ikco, runna,1398,85800,10,manual,full_paint,tehran,356
+KN-210294,renault,tondar,1393,,5,manual,full_paint,tehran,258
+KN-210295,peugeot,405,1400,29700,9,manual,no_paint,tehran,476
+KN-210296,saipa,pride,1394,149100,1,manual,accident,karaj,128
+KN-210297,renault,tondar,1398,63700,11,manual,no_paint,isfahan,425
+KN-210298,ikco,runna,1393,121800,6,manual,accident,tehran,234
+KN-210299,saipa,pride,1396,88600,6,manual,minor_paint,tehran,181
+KN-210300,saipa,pride,1390,134000,5,manual,,tabriz,126
+KN-210301,saipa,shahin,1401,30300,6,manual,minor_paint,tabriz,670
+KN-210302,mvm,x22,1400,50100,9,manual,full_paint,mashhad,546
+KN-210303,ikco,dena,1395,,9,manual,no_paint,tehran,469
+KN-210304,renault,sandero,1398,59300,2,automatic,no_paint,tehran,755
+KN-210305,saipa,shahin,1403,,3,manual,no_paint,tabriz,746
+KN-210306,ikco,dena,1403,4100,6,manual,no_paint,tehran ,853
+KN-210307,saipa,pride,1388,411900,2,manual,accident,,80
+KN-210308,saipa,pride,1397,,0,manual,no_paint,tabriz,207
+KN-210309, Hyundai ,elantra,1397,,3,automatic,no_paint,tehran,1383
+KN-210310,peugeot,206,1397,186600,,Manual,no_paint,tehran,422
+KN-210311, saipa,pride,1396,134900,,manual,,tabriz,181
+KN-210312,ikco,samand,1392,168200,11,manual,minor_paint,mashhad,257
+KN-210313, Peugeot ,206,1398,51000,4,manual,full_paint, Tehran ,417
+KN-210314,peugeot,207,1402,9800,11,manual,no_paint,tehran,803
+KN-210315,IKCO, dena,1403,2200,9,manual,minor_paint,karaj,786
+KN-210316,saipa,pride,1399,82200,5,manual,,tabriz,228
+KN-210317,saipa ,quick,1403,5100,,automatic,accident,Karaj,429
+KN-210318,SAIPA,pride,1399,,,manual,no_paint,mashhad,237
+KN-210319,hyundai,tucson,1396,65600,,automatic,minor_paint,tehran,1967
+KN-210320,saipa ,tiba,1393,130300,9,manual,full_paint,tehran,225
+KN-210321,mvm,x22,1400,41900,5,manual,no_paint,shiraz,642
+KN-210322,saipa,shahin,1400,32600,5,automatic,minor_paint,isfahan,694
+KN-210323,peugeot,206,1394,166800,11,manual,full_paint,tabriz,244
+KN-210324,chery,TIGGO7,1400,34900,1,automatic,no_paint,tabriz ,1382
+KN-210325,peugeot,pars,1398,69700,4,manual,no_paint,isfahan,536
+KN-210326,saipa,Pride,1395,161200,,manual,accident,tabriz,144
+KN-210327,saipa,tiba,1400,70200,9,manual,,tehran,333
+KN-210328,Hyundai,elantra,1392,85200,12,automatic,full_paint,mashhad,869
+KN-210329,peugeot,Pars,1403,6700,2,manual,minor_paint,shiraz,702
+KN-210330,peugeot,pars,1397,104500,6,manual,no_paint,tabriz,454
+KN-210331,hyundai,elantra,1397,62700,10,automatic,accident,isfahan ,1208
+KN-210332,ikco,dena,1403,6000,10,automatic,no_paint,tehran,857
+KN-210333,peugeot,pars,1397,85500,8,manual,no_paint,karaj,492
+KN-210334,chery,arrizo5,1401,56300,,automatic,no_paint,TABRIZ,1126
+KN-210335,peugeot,405,1394,152800,9,manual,no_paint,shiraz,298
+KN-210336,hyundai,tucson,1391,233800,0,automatic,full_paint,mashhad,1064
+KN-210337,mvm,x55 ,1403,6200,3,automatic,no_paint,tehran,1534
+KN-210338, saipa,tiba,1396,226500,11,manual,no_paint,tehran,218
+KN-210339,saipa,tiba,1401,50000,9,manual,minor_paint,tehran,390
+KN-210340,saipa,quick,1400,56500,12,manual,minor_paint, tabriz,406
+KN-210341,peugeot,405,1397,,8,manual,minor_paint,karaj,408
+KN-210342,toyota,camry,1389,127500,1,automatic,no_paint,karaj,1349
+KN-210343, Peugeot ,206,1393,221400,10,automatic,no_paint,shiraz,315
+KN-210344,saipa,tiba,1390,,3,manual,full_paint,shiraz,148
+KN-210345,IKCO,samand,1390,224200,11,manual,minor_paint,mashhad,201
+KN-210346,saipa,quick,1403,3400,10,automatic,no_paint,shiraz,537
+KN-210347,renault ,tondar,1390,265400,10,manual,minor_paint, Tehran ,257
+KN-210348,ikco,dena,1399,49700,3,manual,no_paint,mashhad,570
+KN-210349,Peugeot,206,1400,26500,4,manual,no_paint,karaj,523
+KN-210350, Peugeot ,pars,1403,6600,7,manual,minor_paint, Isfahan ,670
+KN-210351,ikco,samand,1398,49400,,manual,no_paint,shiraz,358
+KN-210352,peugeot,206,1396,137600,,automatic,minor_paint,karaj,413
+KN-210353, Saipa ,pride,1395,73100,6,manual,no_paint,mashhad,188
+KN-210354,saipa,shahin,1400,71500,9,manual,no_paint,tehran,660
+KN-210355,kia,cerato,1397,,5,automatic,full_paint,tehran,1163
+KN-210356,peugeot,405,1388,153600,,manual,minor_paint,isfahan,216
+KN-210357,renault,tondar,1399,48200,,automatic,no_paint,isfahan,477
+KN-210358, Renault ,tondar,1399,63500,2,manual,minor_paint,tehran,470
+KN-210359, peugeot,206,1403,4600,0,automatic,minor_paint,tehran,653
+KN-210360,peugeot,pars,1401,25100,4,manual,no_paint,tehran,638
+KN-210361,hyundai,elantra,1394,78100,8,automatic,no_paint,TEHRAN,1148
+KN-210362,Ikco,dena,1400,70100,5,automatic,no_paint,tehran,766
+KN-210363,saipa,shahin,1400,44800,8,manual,no_paint,shiraz,661
+KN-210364,ikco,samand,1398,71800,9,manual,minor_paint,tabriz,338
+KN-210365,saipa,shahin,1402,16200,7,automatic,minor_paint,tabriz,768
+KN-210366,peugeot, Pars ,1401,30900,5,manual,no_paint,mashhad,629
+KN-210367,mvm,x22,1401,32600,3,automatic,no_paint,mashhad,757
+KN-210368,mvm ,x22,1397,82600,3,manual,no_paint,shiraz,514
+KN-210369,ikco,dena,1396,130000,10,manual,,karaj ,423
+KN-210370,saipa,quick,1396,95200,, Manual ,full_paint,tehran,261
+KN-210371,saipa,shahin,1403,6700,7,manual,minor_paint,tabriz,743
+KN-210372,peugeot,pars,1400,32800,9,automatic,no_paint,shiraz,664
+KN-210373,peugeot,206,1398,48500,3,automatic,no_paint,tehran,474
+KN-210374,peugeot,405,1391,256100,9,manual,no_paint,mashhad,247
+KN-210375, hyundai,elantra,1391,112600,0,automatic,accident,karaj,705
+KN-210376,saipa ,tiba,1401,37800,4,manual,,tabriz,306
+KN-210377,peugeot,pars,1395,263900,4,manual,accident,mashhad,252
+KN-210378,hyundai,tucson,1397,62900,10,automatic,minor_paint,tehran,1892
+KN-210379,peugeot,206,1398,104500,8,manual,no_paint,tehran,440
+KN-210380,peugeot,206,1402,17100,4,manual,minor_paint,mashhad,545
+KN-210381,kia,cerato,1390,126600,5,automatic,full_paint,tehran,781
+KN-210382,saipa,quick,1396,66800,1,automatic,minor_paint,karaj,411
+KN-210383,saipa,shahin,1400,62400,2,automatic,no_paint,tehran,739
+KN-210384, Peugeot ,pars,1398,88100,12,manual,full_paint,tehran,460
+KN-210385,chery,tiggo7,1398,89000,8,automatic,no_paint,karaj,1301
+KN-210386,ikco,dena,1401,20300,8,automatic,no_paint,shiraz,740
+KN-210387,saipa,shahin,1402,14500,,manual,accident, Tehran ,601
+KN-210388,renault,tondar,1400,52600,2,manual,full_paint,mashhad,371
+KN-210389,saipa,tiba,1394,287000,0,manual,no_paint,mashhad,177
+KN-210390,peugeot,206,1388,244600,2,automatic,minor_paint,tabriz,236
+KN-210391,kia,cerato,1394,178800,2,automatic,accident,tehran,817
+KN-210392,peugeot,pars,1399,92100,2,manual,full_paint,isfahan,430
+KN-210393,peugeot,207,1401,27900,2,manual,accident,tehran,575
+KN-210394,peugeot,pars,1402,14800,,manual,no_paint,KARAJ,630
+KN-210395,Saipa,pride,1397,102100,,manual,no_paint,tehran,215
+KN-210396,saipa,tiba,1401,36200,0,manual,minor_paint,tabriz,377
+KN-210397,ikco,runna,1401,22600,9,manual,no_paint, Tehran ,483
+KN-210398,saipa,shahin,1403,6300,9,manual,no_paint,,834
+KN-210399,saipa ,pride,1399,86600,1,manual,no_paint,,248
+KN-210400,chery,arrizo5,1400,86100,1,automatic,no_paint,shiraz,869
+KN-210401,peugeot,207,1402,19700,2,manual,minor_paint,karaj,813
+KN-210402,saipa,shahin,1403,3700,11,manual,full_paint, tabriz,665
+KN-210403,peugeot,405,1400,77000,,manual,,karaj,412
+KN-210404,saipa,quick,1403,3800,6,manual,full_paint,tehran,452
+KN-210405,chery,arrizo5,1399,134400,9,automatic,no_paint,tehran,918
+KN-210406,peugeot, 206,1403,700,7,Manual,minor_paint,tehran,654
+KN-210407,renault,sandero,1398,100000,5,automatic,no_paint,tehran,797
+KN-210408,renault ,tondar,1401,25800,4,manual,no_paint,tehran,497
+KN-210409,toyota,camry,1397,56400,6,automatic,no_paint,TEHRAN,2424
+KN-210410,renault,tondar,1395,195500,12,manual,no_paint,tabriz,314
+KN-210411,saipa,pride,1391,212700,10,manual,accident,,119
+KN-210412,Saipa,shahin,1403,1300,10,automatic ,,tehran,908
+KN-210413,peugeot,206,1398,119800,5,manual,full_paint,shiraz,353
+KN-210414,peugeot,206,1401,27500,11,manual,no_paint,karaj,497
+KN-210415,peugeot,pars,1395,136200,9,manual,minor_paint,tabriz,418
+KN-210416,peugeot,206,1394,115400,12,manual,minor_paint,tehran,363
+KN-210417,peugeot,pars,1399,75000,7,manual,minor_paint,Karaj,485
+KN-210418, Ikco ,runna,1397,161500,,manual,no_paint,,329
+KN-210419,peugeot,pars,1397,114400,1,manual,no_paint,MASHHAD,448
+KN-210420,toyota,corolla,1393,131500,2,automatic,accident,,895
+KN-210421,saipa,quick,1398,97800,10,automatic,no_paint,tehran,438
+KN-210422,saipa,quick,1401,28700,,automatic,accident,tehran,416
+KN-210423,Saipa,pride,1397,89900,0,manual,full_paint,shiraz,191
+KN-210424,Peugeot,207,1401,89000,2,manual,no_paint,tehran,716
+KN-210425,Peugeot,pars,1400,23700,7,manual,no_paint,tehran,626
+KN-210426, Peugeot ,206,1397,73300,7,manual,no_paint,shiraz,417
+KN-210427,peugeot,pars,1402,32700,9,manual,accident,mashhad,524
+KN-210428,saipa,tiba,1399,55400,5,manual,no_paint,isfahan,335
+KN-210429,hyundai,elantra,1396,173600,12,automatic,accident,tehran,906
+KN-210430,RENAULT,tondar,1400,71700,8,manual,accident,isfahan,351
+KN-210431,saipa,pride,1389,140300,3,manual,minor_paint,karaj,121
+KN-210432,peugeot,405,1393,188600,,manual,no_paint,tehran,274
+KN-210433,saipa,quick,1398,185000,,automatic,minor_paint,isfahan,350
+KN-210434,mvm,x22,1403,,3,automatic,no_paint,mashhad,778
+KN-210435,peugeot,207,1396,69200,4,manual,minor_paint,karaj,500
+KN-210436,saipa,shahin,1403,200,1,manual,no_paint,karaj,806
+KN-210437,kia,cerato,1397,79500,6,automatic,full_paint,tehran,1202
+KN-210438,peugeot,206,1399,60000,8,manual,no_paint,tabriz,507
+KN-210439,kia,sportage,1395,103500,8,automatic,accident,tehran,1604
+KN-210440,saipa,pride,1396,62300,12,manual,minor_paint,isfahan,213
+KN-210441,ikco,dena,1396,76800,12,manual,no_paint,mashhad,510
+KN-210442,renault,TONDAR,1401,53400,1,manual,no_paint,isfahan,505
+KN-210443,PEUGEOT,206,1401,57800,3,manual,no_paint,isfahan,522
+KN-210444,kia,sportage,1395,116500,1,automatic,full_paint,tabriz,1370
+KN-210445,peugeot,pars,1390,,1,manual,full_paint,tabriz,274
+KN-210446,kia ,sportage,1395,113100,2,automatic,accident,shiraz,1463
+KN-210447,peugeot,405,1397,157000,,manual,accident,tehran,289
+KN-210448,saipa,pride,1390,416300,10,manual,full_paint,shiraz,90
+KN-210449,RENAULT,tondar,1400,35100,9,manual,minor_paint,tabriz,485
+KN-210450,peugeot,207,1402,11800,,manual,minor_paint,tabriz,801
+KN-210451,toyota,camry,1392,216700,5,automatic,minor_paint,karaj,1657
+KN-210452,peugeot,206,1398,84900,10,manual,accident,karaj,342
+KN-210453,saipa,pride,1395,119700,11,manual,minor_paint,mashhad,185
+KN-210454,peugeot,207,1402,8100,8,manual,no_paint,tehran,829
+KN-210455,saipa,tiba,1401,49100,6,manual,no_paint,tabriz,372
+KN-210456,saipa,pride,1389,125100,11,manual,,shiraz,148
+KN-210457, Mvm ,x55,1400,70400,2,automatic,accident,mashhad,784
+KN-210458,toyota,camry,1393,164100,,automatic,no_paint,tabriz,1698
+KN-210459,chery,arrizo5,1401,70300,7,automatic,no_paint,tehran,989
+KN-210460,peugeot,207,1401,21600,12,manual,accident,shiraz,566
+KN-210461,saipa,pride,1397,105300,6,manual,full_paint,shiraz,198
+KN-210462,peugeot,pars,1393,271500,6,manual,accident,karaj,268
+KN-210463,saipa,tiba,1400,68100,11,manual,no_paint,karaj,382
+KN-210464,kia,sportage,1397,58400,11,automatic,minor_paint,isfahan,1955
+KN-210465,chery,tiggo7,1403,,11,automatic,accident,mashhad,1506
+KN-210466,peugeot,pars,1399,71900,9,manual,no_paint,mashhad,523
+KN-210467,peugeot,pars,1402,21600,9,manual,,shiraz,702
+KN-210468,saipa,pride,1399,,,manual,accident,tehran,184
+KN-210469,saipa ,shahin,1400,66100,5,manual,no_paint,mashhad,631
+KN-210470, Mvm ,x22,1401,53200,12,manual,, Isfahan ,715
+KN-210471,peugeot,pars,1399,66600,,manual,minor_paint,tehran,502
+KN-210472,saipa,pride,1392,159800,6,manual,minor_paint,tehran,158
+KN-210473,chery,tiggo7,1399,60200,8,automatic,full_paint,shiraz,1289
+KN-210474,ikco,samand,1399,96500,9,manual,minor_paint,mashhad,362
+KN-210475,peugeot,pars,1401,18200,7,manual,no_paint,tehran,601
+KN-210476,renault,SANDERO,1397,77600,2,manual,accident,tabriz,484
+KN-210477,toyota,camry,1397,120200,,automatic,no_paint,isfahan,2574
+KN-210478,saipa,tiba,1394,100900,6,manual,accident,Tehran,192
+KN-210479,saipa,pride,1395,93600,8,manual,full_paint,tehran,159
+KN-210480,saipa ,quick,1397,192200,,manual,minor_paint,karaj,309
+KN-210481,renault,tondar,1391,216400,9,manual,accident,isfahan,224
+KN-210482,saipa,pride,1393,314500,10,manual,full_paint,tehran,115
+KN-210483,ikco,SAMAND,1397,114200,1,manual,no_paint,tehran,342
+KN-210484,saipa, pride,1393,72100,11,manual,no_paint,tehran ,173
+KN-210485,peugeot,405,1388,164900,4,manual,minor_paint,tehran,200
+KN-210486,saipa,tiba,1403,7100,9,manual,no_paint,karaj,465
+KN-210487,hyundai,elantra,1390,187500,2,automatic,accident,isfahan,622
+KN-210488,peugeot,206,1391,210900,2,manual,full_paint,tabriz,237
+KN-210489,saipa,tiba,1402,,11,manual,no_paint,shiraz,380
+KN-210490,hyundai,tucson,1390,175200,8,automatic,minor_paint,karaj,1237
+KN-210491,saipa,pride,1397,69400,0,manual,no_paint,tabriz,208
+KN-210492,saipa,tiba,1402,11300,0,manual,,tehran,426
+KN-210493,ikco,dena,1397,131300,0,manual,,mashhad,490
+KN-210494,ikco,runna,1399,,5,manual,no_paint,tabriz,426
+KN-210495,MVM, x22,1403,3600,,manual,no_paint,isfahan,794
+KN-210496,PEUGEOT,405,1395,88500,12,manual,minor_paint,tehran,348
+KN-210497,renault,sandero,1397,56300,2,manual,minor_paint,shiraz ,577
+KN-210498,saipa,pride,1399,59100,,manual,full_paint,tabriz,210
+KN-210499,peugeot,405,1388,447700,10,manual,minor_paint,shiraz,142
+KN-210500,peugeot,pars,1401,32600,,manual,minor_paint,tabriz,599
+KN-210501,saipa,tiba,1403,4500,4,manual,accident,shiraz,323
+KN-210502,ikco,dena,1398,172200,4,manual,full_paint,tehran,428
+KN-210503,saipa,quick,1397,118300,1,manual,no_paint,tehran,335
+KN-210504,peugeot,405,1396,86100,0,manual,full_paint,tehran,317
+KN-210505,ikco,samand,1399,82900,4,manual,minor_paint,isfahan,379
+KN-210506,peugeot, 206,1399,54700,4,automatic,minor_paint,tabriz,530
+KN-210507, Peugeot ,pars,1402,11100,11,manual,minor_paint,shiraz,651
+KN-210508,saipa,pride,1390,169100,7,manual,minor_paint,tabriz,145
+KN-210509,ikco,runna,1393,151800,,manual,full_paint,tehran,240
+KN-210510,hyundai,tucson,1391,270100,,automatic,full_paint,karaj,1078
+KN-210511,ikco,dena,1400,66100,7,automatic,no_paint,tabriz,740
+KN-210512,peugeot,pars,1394,284100,9,manual,minor_paint,tehran,312
+KN-210513,saipa, Tiba ,1399,50900,6,manual,no_paint, Tehran ,342
+KN-210514,saipa,pride,1395,186800,0,manual,accident,isfahan,138
+KN-210515,peugeot,207,1402,15800,,manual,minor_paint,tehran,750
+KN-210516,saipa,pride,1394,93700,0,manual,minor_paint,mashhad,149
+KN-210517, Saipa ,quick,1397,72000,3,manual ,accident, Isfahan ,307
+KN-210518,peugeot,206,1403,5500,,manual,minor_paint,tehran,604
+KN-210519,ikco,runna,1393,167000,2,manual,full_paint,tehran,217
+KN-210520,ikco,runna,1395,,5,manual,minor_paint,tehran,315
+KN-210521,saipa,quick,1403,6600,7,manual,no_paint,tehran,499
+KN-210522,saipa,pride,1395,97800,,manual,minor_paint,tehran,175
+KN-210523, Kia ,cerato,1396,75600,12,automatic,full_paint, Tehran ,1148
+KN-210524,peugeot,206,1397,121900,3,manual,accident,tehran,312
+KN-210525,renault,sandero,1398,112800,5,automatic,minor_paint, Tehran ,665
+KN-210526,peugeot,206,1403,1200,,manual,no_paint, tabriz,644
+KN-210527,ikco,runna,1399,,1,manual,minor_paint,isfahan,373
+KN-210528,hyundai,elantra,1396,70100,2,automatic,no_paint,tehran,1228
+KN-210529,saipa,tiba,1402,9900,7,manual,no_paint,tehran,412
+KN-210530,toyota,camry,1391,210900,10,automatic,accident,mashhad,1128
+KN-210531,chery,tiggo7,1403,800,,automatic,no_paint,tehran,1996
+KN-210532,ikco,dena,1398,104000,1,manual,no_paint,tabriz,597
+KN-210533,peugeot,207,1399,55100,11,manual,no_paint,tehran,692
+KN-210534,ikco,samand,1398,,1,manual,full_paint,karaj,328
+KN-210535,chery,arrizo5,1399,60400,2,automatic,no_paint,karaj,946
+KN-210536,saipa,quick,1399,96900,0,manual,full_paint,tehran,333
+KN-210537,peugeot,pars,1399,50600,2,manual,no_paint,shiraz,519
+KN-210538,ikco,dena,1396,147600,2,manual,,isfahan,440
+KN-210539,saipa,shahin,1402,18300,2,manual,accident,tehran,579
+KN-210540,kia,cerato,1392,105200,12,automatic,full_paint,tabriz,1031
+KN-210541,saipa,pride,1391,148100,,manual,accident,tehran,125
+KN-210542,saipa,shahin,1403,0,5,manual,minor_paint,karaj,681
+KN-210543,peugeot,206,1398,65100,5,manual,,tehran,397
+KN-210544,IKCO,dena,1400,47600,,manual,full_paint,mashhad,530
+KN-210545,saipa,shahin,1403,2500,1,manual,minor_paint,tehran,711
+KN-210546,ikco,dena,1401,25600,12,automatic,full_paint,isfahan,637
+KN-210547,peugeot,206,1399,52200,11,manual,full_paint,karaj,382
+KN-210548,kia,cerato,1392,169800,11,automatic,accident,tehran,848
+KN-210549,peugeot, 206,1403,1700,,manual,minor_paint,isfahan,633
+KN-210550,peugeot,207,1403,6100,1,automatic,no_paint,tabriz,892
+KN-210551, ikco,samand ,1393,148000,0,manual,minor_paint,shiraz,249
+KN-210552,peugeot,206,1397,80000,12,manual,minor_paint,TEHRAN,434
+KN-210553,hyundai,elantra,1396,162200,9,automatic,accident,KARAJ,906
+KN-210554,Saipa,tiba,1401,42900,7,manual,no_paint,tehran,386
+KN-210555,ikco ,samand,1394,154200,5,manual,full_paint,tehran,220
+KN-210556,peugeot,206,1389,220900,1,automatic,full_paint,,210
+KN-210557,chery,tiggo7,1402,25600,12,automatic,,MASHHAD,1522
+KN-210558,saipa,quick,1400,61600,3,manual,no_paint,tehran,430
+KN-210559, Ikco ,dena,1400,59300,,manual,no_paint,tehran,615
+KN-210560,ikco,dena,1401,26300,2,manual,minor_paint,mashhad,673
+KN-210561,toyota,camry,1391,167800,9,automatic,accident,shiraz,1342
+KN-210562,saipa,pride,1397,70000,10,manual,minor_paint,tehran,192
+KN-210563,HYUNDAI,tucson,1389,237300,10,automatic,accident,karaj,907
+KN-210564,saipa,pride,1398,171900,7,manual,no_paint, Tabriz ,219
+KN-210565,saipa,tiba,1398,75900,12,Manual,full_paint, Isfahan ,246
+KN-210566,saipa,shahin,1402,10600,0,manual,minor_paint,mashhad,650
+KN-210567,peugeot,207,1397,88000,,automatic,minor_paint,isfahan,591
+KN-210568,saipa,quick,1401,19400,5,manual,minor_paint,tehran,465
+KN-210569,kia,cerato,1389,338900,8,automatic,accident,mashhad,577
+KN-210570,mvm,x22,1396,134600,,automatic,minor_paint,karaj,454
+KN-210571,peugeot,pars,1388,423600,8,manual,full_paint,tehran,173
+KN-210572,saipa,pride,1398,68100,0,manual,full_paint,mashhad,179
+KN-210573,SAIPA,pride,1399,89800,,manual,no_paint,tehran,235
+KN-210574,peugeot,pars,1393,151300,, Manual ,accident,tehran,274
+KN-210575,peugeot,206,1388,248300,5,manual,minor_paint,tehran,214
+KN-210576,saipa,quick,1403,,12,manual,accident,mashhad,437
+KN-210577,chery,tiggo7,1402,23900,6,automatic,accident, tabriz,1394
+KN-210578,saipa,shahin,1403,7500,3,automatic,no_paint,,828
+KN-210579,chery,tiggo7,1400,40000,4,automatic,no_paint,tabriz,1466
+KN-210580,ikco,samand,1393,185600,12,manual,accident,isfahan,208
+KN-210581,renault,SANDERO,1398,77300,3,manual,no_paint,Karaj,679
+KN-210582,chery,tiggo7,1398,30300,3,automatic,no_paint,tabriz,1239
+KN-210583,ikco,runna,1401,33400,,manual,no_paint,tehran,464
+KN-210584,ikco,dena,1401,34200,6,automatic,no_paint,tehran,817
+KN-210585,peugeot,206,1400,77800,4,manual,minor_paint,tabriz,544
+KN-210586,Peugeot,pars,1396,90700,0,automatic,no_paint,isfahan,470
+KN-210587,saipa,tiba,1395,148300,6,manual,minor_paint,Tehran,247
+KN-210588, Ikco ,samand,1393,153200,5,manual,,tehran,258
+KN-210589,saipa,pride,1397,84600,0,manual,full_paint,isfahan,172
+KN-210590,saipa,tiba,1394,87500,10,manual,no_paint,tehran,275
+KN-210591,peugeot,pars,1390,274400,9,manual,no_paint,shiraz,284
+KN-210592,ikco,dena,1398,107600,3,automatic,full_paint,shiraz,499
+KN-210593,chery, Arrizo5 ,1399,88700,2,automatic,minor_paint,mashhad,855
+KN-210594,peugeot,405,1388,439700,,manual,no_paint,tehran ,165
+KN-210595,saipa,pride,1390,,4,manual,full_paint, karaj,112
+KN-210596,peugeot,pars,1391,147500,7,manual,minor_paint,mashhad,322
+KN-210597,renault,sandero,1398,79100,1,automatic,no_paint,karaj,702
+KN-210598,peugeot,405,1390,,,manual,accident,tabriz,197
+KN-210599,peugeot,206,1400,65500,2,manual,full_paint,shiraz,412
+KN-210600,kia,cerato,1391,146400,12,automatic,no_paint,Mashhad,914
+KN-210601,saipa,shahin,1401,26700,,manual,accident,tehran,528
+KN-210602,peugeot,206,1402,26800,3,automatic,no_paint, mashhad,628
+KN-210603,saipa,tiba,1396,59300,4,manual,accident,isfahan,237
+KN-210604,peugeot,207,1401,23100,,manual,,tehran,804
+KN-210605,chery,tiggo7,1402,11200,,automatic,no_paint,mashhad,1711
+KN-210606, Saipa ,Pride,1396,136400,8,manual,minor_paint,karaj,200
+KN-210607,saipa,pride,1398,49100,3,manual,minor_paint, Tehran ,226
+KN-210608,peugeot,405,1399,50300,0,manual,no_paint,tabriz,452
+KN-210609,kia,cerato,1395,198700,0,automatic,full_paint, tabriz,913
+KN-210610,renault,sandero,1397,89200,0,automatic,full_paint,tehran ,564
+KN-210611,ikco,runna,1397,70900,4,manual,minor_paint,isfahan,326
+KN-210612,mvm,x55,1401,,8,automatic,accident,tehran,1010
+KN-210613,toyota, Camry ,1397,62000,,automatic,full_paint,tehran,2064
+KN-210614,mvm,x22,1403,7500,5,automatic,no_paint,tehran,881
+KN-210615,chery,tiggo7,1401,,,automatic,minor_paint,tehran,1696
+KN-210616,peugeot,206,1394,189400,0,manual,minor_paint,tabriz,292
+KN-210617,saipa,pride,1396,80900,,manual,minor_paint,tehran,203
+KN-210618,Peugeot,207,1402,10800,,manual,minor_paint,tehran,708
+KN-210619, ikco,samand,1400,19400,, Manual ,minor_paint,shiraz,401
+KN-210620,saipa,tiba,1395,63100,10,manual,no_paint,tehran,310
+KN-210621,kia,cerato,1388,125800,,automatic,minor_paint,tehran,833
+KN-210622,ikco,samand,1393,239700,4,manual,minor_paint,shiraz,241
+KN-210623,peugeot ,207,1401,26800,1,automatic,minor_paint,isfahan,929
+KN-210624,saipa,pride,1393,120900,6,MANUAL,minor_paint,tehran,166
+KN-210625, ikco,samand,1393,,,manual,full_paint,isfahan,216
+KN-210626,ikco,samand,1391,146600,6, manual,no_paint,tehran,237
+KN-210627,mvm ,X22,1403,3300,1,manual,minor_paint,mashhad,766
+KN-210628,ikco,runna,1399,81200,11,manual,no_paint,tehran,420
+KN-210629,ikco,samand,1399,63900,11,manual,accident,tabriz,286
+KN-210630, Peugeot ,207,1403,2200,5,manual,full_paint,tehran,739
+KN-210631,peugeot,207,1397,42700,7,manual,no_paint,mashhad,686
+KN-210632,saipa,pride,1399,67100,1,manual,no_paint,tehran,260
+KN-210633,peugeot,206,1401,33600,10,manual,no_paint,tehran,563
+KN-210634,mvm ,x22,1399,137300,6,automatic,minor_paint,tehran,526
+KN-210635,renault,tondar,1401,22300,6,automatic,full_paint,tabriz,512
+KN-210636,mvm,x22,1403,2600,11,manual,no_paint,karaj,763
+KN-210637,hyundai,tucson,1396,87000,,automatic,minor_paint,tabriz,1957
+KN-210638,hyundai ,elantra,1388,306800,12,automatic,accident,tehran,509
+KN-210639, Saipa ,pride,1397,131600,0,manual,no_paint,mashhad,200
+KN-210640,ikco,samand,1400,46300,6,manual,no_paint, isfahan,475
+KN-210641,peugeot,206,1402,26800,0,manual,accident,tehran,485
+KN-210642,ikco,runna,1399,54600,2,manual,no_paint,karaj,395
+KN-210643,saipa,shahin,1403,1000,12,manual,no_paint,tehran,801
+KN-210644,peugeot,206,1399,52200,0,manual,no_paint,karaj,492
+KN-210645,ikco,runna,1397,76000,,manual,,tabriz,343
+KN-210646,saipa,quick,1397,75600,10,automatic,minor_paint,tehran,408
+KN-210647,peugeot,pars,1390,450000,1,manual,accident,shiraz,177
+KN-210648,saipa,pride,1388,363500,0,manual,full_paint,shiraz ,88
+KN-210649,peugeot,206,1398,106000,,MANUAL,no_paint,tehran,446
+KN-210650,ikco,dena,1397,72400,1,manual,no_paint,mashhad,562
+KN-210651,peugeot,pars,1396,205900,4,manual,no_paint,tehran,378
+KN-210652,saipa,pride,1397,62600,11,manual,no_paint,tabriz,221
+KN-210653,ikco,runna,1401,35300,5,manual,no_paint,karaj,458
+KN-210654,mvm,x22,1401,36400,0,automatic,full_paint,tehran,558
+KN-210655,hyundai,elantra,1394,152300,,automatic,minor_paint,tehran,1075
+KN-210656,ikco,dena,1394,187300,3,automatic,no_paint,mashhad,454
+KN-210657,saipa,pride,1393,142000,0,manual,minor_paint, tehran,155
+KN-210658,peugeot,206,1395,161000,11,manual,full_paint,mashhad,305
+KN-210659,mvm,x22,1402,26500,10,manual,minor_paint,karaj,711
+KN-210660,ikco,samand,1396,157500,11,manual,accident,tabriz,253
+KN-210661,mvm,x22,1401,26600,,manual,minor_paint,isfahan,609
+KN-210662,ikco,samand,1397,123500,0,manual,,shiraz,252
+KN-210663, Saipa ,pride,1391,178800,12,manual,minor_paint,isfahan,158
+KN-210664,renault,tondar,1397,,3,manual,no_paint,tabriz,363
+KN-210665,peugeot,207,1403,6600,4,manual,minor_paint,tehran,906
+KN-210666,mvm,x22,1397,101700,5,manual,minor_paint,tabriz,477
+KN-210667,saipa,quick,1403,,10,manual,no_paint,tehran,591
+KN-210668,hyundai,elantra,1392,71000,12,automatic,no_paint,karaj,1014
+KN-210669,ikco,samand,1398,71000,8,manual,minor_paint,mashhad,380
+KN-210670,ikco,runna ,1399,76700,6,manual,accident,tehran,322
+KN-210671,renault,tondar,1395,108400,4,automatic,minor_paint,tabriz,411
+KN-210672,peugeot,207,1401,29600,,manual,no_paint,isfahan,825
+KN-210673,chery,tiggo7,1398,155000,,automatic,full_paint,isfahan,1099
+KN-210674,mvm,x22,1403,900,8,automatic,no_paint,tehran,848
+KN-210675,peugeot,207,1402,23900,12,automatic,no_paint,tabriz,873
+KN-210676,saipa,pride,1399,47600,0,manual,minor_paint,karaj,221
+KN-210677,ikco,dena,1401,35500,9,manual,no_paint,isfahan,765
+KN-210678,saipa,tiba,1391,,11,manual,minor_paint,karaj,203
+KN-210679,IKCO,dena ,1393,138000,7,manual,minor_paint,mashhad,407
+KN-210680,ikco,samand,1396,149000,,manual,no_paint,mashhad,330
+KN-210681,peugeot,405,1398,82300,7,manual,no_paint,tehran,433
+KN-210682,kia,sportage,1388,404000,8,automatic,minor_paint,karaj,855
+KN-210683,peugeot,206,1398,107600,12,manual,full_paint,tehran,388
+KN-210684,peugeot,206,1403,4300,4,manual,no_paint,tabriz,610
+KN-210685,Peugeot,207,1403,,9,automatic,minor_paint,tehran,964
+KN-210686,peugeot,405,1395,132200,12,manual,,tehran,252
+KN-210687,saipa,quick,1402,12200,2,manual,minor_paint,karaj,496
+KN-210688,peugeot,pars,1402,11100,7,manual,accident,tehran,503
+KN-210689,mvm,x55,1402,16800,,automatic,no_paint,tehran,1280
+KN-210690,peugeot,pars,1395,115600,8,manual,minor_paint,shiraz,414
+KN-210691,saipa,pride,1398,111500,,manual,no_paint,tehran,229
+KN-210692,peugeot,206,1397,103900,8,manual,full_paint,tehran,362
+KN-210693,hyundai,tucson,1396,89800,6,AUTOMATIC,full_paint,shiraz,1581
+KN-210694,kia,sportage,1391,191100,3,automatic,no_paint,tehran,1396
+KN-210695,chery,arrizo5,1403,1600,8,automatic,minor_paint,isfahan,1062
+KN-210696,peugeot,pars,1398,40000,4,manual,no_paint,shiraz,548
+KN-210697,toyota,camry,1389,158500,11,automatic,accident,tabriz,1162
+KN-210698,peugeot,207,1399,95100,10,AUTOMATIC,minor_paint, tabriz,656
+KN-210699, hyundai,elantra,1392,113200,2,automatic,accident,tehran,754
+KN-210700,ikco,dena,1396,147300,11,manual,no_paint,tehran,480
+KN-210701,ikco,dena,1402,21000,10,manual,,karaj,761
+KN-210702,saipa,quick,1403,4400,9,manual,no_paint,Shiraz,504
+KN-210703,ikco,dena,1393,134400,12,automatic,accident,tehran,371
+KN-210704,saipa,pride,1397,47700,6,manual,no_paint,shiraz ,236
+KN-210705,peugeot,207,1400,55500,0,manual,no_paint,karaj,719
+KN-210706,peugeot,pars,1396,118100,5,manual,full_paint,tabriz,359
+KN-210707,ikco,samand,1398,60000,11,manual,no_paint, karaj,367
+KN-210708,saipa,pride,1395,,2,manual,full_paint, tehran,158
+KN-210709,mvm,x22,1400,49800,5,automatic,minor_paint,tabriz,629
+KN-210710,saipa,pride,1394,85400,8,manual,minor_paint,tehran,174
+KN-210711,peugeot,405,1390,224400,10,manual ,full_paint, isfahan,192
+KN-210712,peugeot,pars,1395,126500,8,manual,minor_paint,karaj,433
+KN-210713, kia,cerato,1393,179600,9,automatic,no_paint,tabriz,1023
+KN-210714,ikco,samand,1396,83300,,manual,minor_paint,mashhad,310
+KN-210715,saipa,pride,1399,58800,7,manual,minor_paint,shiraz,214
+KN-210716,kia,cerato,1394,130200,12,automatic,no_paint,shiraz,1238
+KN-210717,saipa ,tiba,1393,225000,12,manual,no_paint,isfahan,192
+KN-210718,peugeot,pars,1392,110200,,manual,minor_paint,tabriz,337
+KN-210719,saipa,pride,1396,137200,8,manual,minor_paint,shiraz,187
+KN-210720,renault,tondar,1393,121300,,automatic,no_paint,tehran,352
+KN-210721,renault,sandero,1397,59500,5,automatic,minor_paint,karaj,650
+KN-210722,renault,tondar,1400,62000,3,manual,no_paint,mashhad,470
+KN-210723,kia,cerato,1397,124800,9,automatic,minor_paint,isfahan,1355
+KN-210724,Saipa,pride,1397,82200,,manual,minor_paint,isfahan,200
+KN-210725,saipa,tiba,1403,400,4,manual,no_paint,shiraz,435
+KN-210726,Ikco,dena,1398,85000,8,manual,minor_paint,tehran,601
+KN-210727,peugeot,pars,1390,186300,8,manual,no_paint,karaj,307
+KN-210728,peugeot,206,1398,144300,10,manual,full_paint,tehran,395
+KN-210729,renault,sandero,1394,190800,3,manual,accident,TABRIZ,391
+KN-210730, chery,arrizo5,1398,66900,1,automatic,no_paint,mashhad,833
+KN-210731,renault,sandero,1397,78500,,manual,full_paint,tehran,532
+KN-210732,mvm,x22,1397,113200,6,manual,no_paint,isfahan,522
+KN-210733,peugeot,pars,1399,69700,4,manual,no_paint,tehran,532
+KN-210734,ikco,dena,1400,45500,8,automatic,no_paint,mashhad,800
+KN-210735,mvm,x55,1402,13800,4,automatic,no_paint,tehran,1404
+KN-210736,peugeot,206,1390,181000,,automatic,minor_paint,shiraz,291
+KN-210737,ikco,runna,1397,146000,1,manual,minor_paint,,343
+KN-210738,peugeot,207,1402,11200,0,manual,minor_paint,tabriz,778
+KN-210739,ikco,samand,1393,149700,0,manual,no_paint,tehran,262
+KN-210740,saipa, pride,1397,,1,manual,no_paint,tehran,233
+KN-210741,peugeot,207,1399,76700,,manual,no_paint,karaj,648
+KN-210742,ikco,runna,1399,40100,5,manual,no_paint,karaj,445
+KN-210743,peugeot,405,1392,218400,,manual,minor_paint,shiraz,228
+KN-210744,peugeot,405,1390,233900,,manual,minor_paint,mashhad,207
+KN-210745,saipa,pride,1391,187900,9,manual,full_paint,TEHRAN,122
+KN-210746,ikco,samand,1392,105100,5,manual,minor_paint,mashhad,261
+KN-210747, Saipa ,shahin,1402,,5,manual,no_paint, Isfahan ,760
+KN-210748,saipa,shahin,1403,2800,12,MANUAL,no_paint,tehran,887
+KN-210749,peugeot,207,1403,7200,6,manual,no_paint,tehran ,826
+KN-210750,peugeot,206,1391,96200,0,manual,no_paint,karaj,308
+KN-210751,peugeot,206,1400,,2,automatic,no_paint,shiraz,583
+KN-210752,peugeot,405,1395,248500,4,manual,no_paint,tehran,288
+KN-210753,ikco,runna,1401,55100,8,manual,,tabriz,467
+KN-210754,IKCO,samand,1397,84400,3,manual,no_paint,karaj,352
+KN-210755,chery,arrizo5,1402,37500,8,automatic,minor_paint,mashhad,983
+KN-210756,toyota,corolla,1396,,4,automatic,minor_paint, shiraz,1397
+KN-210757,saipa,quick,1402,,3,manual,minor_paint,shiraz,456
+KN-210758,peugeot,405,1391,269000,3,manual,minor_paint,mashhad,214
+KN-210759,kia,cerato,1393,146200,0,automatic,accident,isfahan,776
+KN-210760,peugeot,207,1399,115600,8,automatic,minor_paint,tabriz,666
+KN-210761,peugeot,206,1397,133100,9,manual,minor_paint, Mashhad ,342
+KN-210762, Renault ,tondar,1400,71500,12,manual,no_paint,Tehran,472
+KN-210763,peugeot,405,1392,91100,0,manual,full_paint,tehran,252
+KN-210764,ikco,samand,1399,47500,6,manual,minor_paint,isfahan,397
+KN-210765,Saipa,tiba,1394,172700,1,manual,accident,karaj,182
+KN-210766,saipa,quick,1401,57500,5,manual,no_paint,tehran,432
+KN-210767,saipa,Shahin,1401,47400,8,manual,,isfahan,562
+KN-210768,renault,sandero,1396,62600,,automatic,no_paint,tehran,649
+KN-210769,ikco,dena,1400,35900,2,manual,accident,shiraz,520
+KN-210770,peugeot,pars,1389,290800,0,manual,no_paint,isfahan,263
+KN-210771,ikco,dena,1402,17900,8,automatic,no_paint,shiraz,810
+KN-210772,saipa,shahin,1400,,0,manual,no_paint,tehran,564
+KN-210773,chery,tiggo7,1402,13400,12,automatic,accident,mashhad,1424
+KN-210774,hyundai,elantra,1393,182000,9,automatic,minor_paint,tehran,1016
+KN-210775,HYUNDAI,elantra,1390,231400,,automatic,minor_paint,isfahan,766
+KN-210776,saipa,pride,1394,148800,6,manual,no_paint,shiraz,169
+KN-210777,saipa,shahin,1401,37300,,automatic,no_paint,tehran,755
+KN-210778,saipa,tiba,1400,49400,12,manual,minor_paint,tabriz,362
+KN-210779,saipa,quick,1398,90400,,manual,accident,tabriz,272
+KN-210780,renault,sandero,1397,118500,12,manual,no_paint,isfahan,633
+KN-210781,peugeot ,405,1398,57000,8,manual,accident,tehran,338
+KN-210782,saipa,pride,1390,373200,5,manual,minor_paint,karaj,106
+KN-210783,peugeot,206,1399,,6,manual,no_paint,karaj,460
+KN-210784,mvm,x22,1398,74600,2,manual,no_paint,,497
+KN-210785,renault,tondar,1397,100800,2,manual,full_paint,isfahan,356
+KN-210786,peugeot,206,1400,32700,5,manual,minor_paint, Tehran ,546
+KN-210787,peugeot,pars,1401,23300,9,manual,full_paint,,480
+KN-210788,peugeot,207,1396,94000,5,manual,full_paint,tehran,497
+KN-210789,ikco, Samand ,1393,183400,11,manual,no_paint,tehran,255
+KN-210790,ikco,samand,1401,46300,4,manual,minor_paint,tabriz ,417
+KN-210791,peugeot,206,1399,85800,12,manual,minor_paint,karaj,490
+KN-210792,peugeot,207,1400,96100,9,automatic,minor_paint,tehran,720
+KN-210793,ikco,dena,1399,57900,9,manual,no_paint,tehran,715
+KN-210794,saipa,quick ,1402,14300,2,manual,full_paint,tehran,418
+KN-210795,saipa,pride,1397,116000,7,manual,minor_paint,isfahan,203
+KN-210796,renault,tondar,1394,194800,4,manual,no_paint,tehran,316
+KN-210797,saipa,pride,1394,181300,7,manual,accident,shiraz,108
+KN-210798,saipa,pride,1398,,5,manual,full_paint,mashhad,188
+KN-210799, Saipa ,pride,1390,326000,6,manual,full_paint,tabriz,100
+KN-210800,hyundai,elantra,1394,150100,9,automatic,minor_paint,tabriz,1024
+KN-210801,saipa,shahin,1401,40800,8,manual,no_paint,tehran,675
+KN-210802,kia,cerato,1395,99000,12,automatic,, mashhad,1329
+KN-210803,peugeot,206,1400,50600,7,manual,,shiraz,420
+KN-210804,saipa,tiba,1401,,,manual,no_paint,shiraz,404
+KN-210805,peugeot,207,1399,64700,6,manual,full_paint,,550
+KN-210806,peugeot,pars,1399,61300,11,manual,accident,tehran,457
+KN-210807,chery,tiggo7,1398,65300,0,automatic,full_paint,shiraz,1239
+KN-210808,peugeot,207,1402,13900,2,automatic,minor_paint,karaj,773
+KN-210809,saipa,pride,1396,55400,,manual,full_paint,tehran,178
+KN-210810,hyundai,tucson,1395,,2,automatic,full_paint,,1558
+KN-210811,hyundai,elantra,1397,87200,5,automatic,full_paint,tehran,1151
+KN-210812,hyundai,tucson,1393,109800,7,automatic,minor_paint,karaj,1502
+KN-210813,chery,tiggo7,1399,45300,,automatic,minor_paint,tehran,1416
+KN-210814,IKCO,dena,1396,104700,2,automatic,,shiraz,525
+KN-210815,saipa,shahin,1401,48400,12,manual,no_paint,tehran,677
+KN-210816,mvm,x22,1398,83100,7,automatic,no_paint,Tehran,612
+KN-210817,saipa,quick,1402,13000,3,automatic,minor_paint,tehran,500
+KN-210818,peugeot,pars,1403,6700,,manual,minor_paint,tehran,737
+KN-210819,peugeot,206,1399,,12,automatic,no_paint,isfahan ,576
+KN-210820,renault,sandero,1398,63800,,automatic,,mashhad,493
+KN-210821,saipa,shahin,1403,1900,7,automatic,minor_paint,tehran,882
+KN-210822,hyundai ,tucson,1397,66700,8,automatic,no_paint,Tehran,2023
+KN-210823,peugeot,405,1388,207500,8,manual,minor_paint,karaj,190
+KN-210824,peugeot,207,1400,61500,,automatic,no_paint,tehran,731
+KN-210825,ikco,samand,1397,48100,7,manual,full_paint,shiraz,302
+KN-210826,saipa,pride,1399,45200,11,manual,no_paint,mashhad,235
+KN-210827,Kia,cerato,1397,106900,6,automatic,no_paint,karaj ,1267
+KN-210828,peugeot,206,1402,16000,,manual,no_paint,tehran,630
+KN-210829,saipa,pride,1397,58500,,manual,full_paint,isfahan,199
+KN-210830,peugeot,207,1400,61500,8,automatic,accident,isfahan,594
+KN-210831,saipa,pride,1388,170400,1,manual,full_paint,shiraz,97
+KN-210832,mvm,x22,1403,5200,,manual,no_paint, tehran,772
+KN-210833,saipa,tiba,1389,,0,manual,,tehran,141
+KN-210834,peugeot,pars,1399,80900,8,manual,no_paint,karaj,522
+KN-210835,peugeot,pars,1395,137700,5,manual,full_paint,shiraz,328
+KN-210836,hyundai,tucson,1393,100500,2,automatic,minor_paint,karaj,1429
+KN-210837,peugeot,206 ,1402,11500,10,manual,no_paint,tehran,590
+KN-210838,toyota,corolla,1389,271500,0,automatic,minor_paint,karaj,781
+KN-210839,saipa,pride,1397,100000,12,manual,no_paint,isfahan,189
+KN-210840,peugeot, 207,1397,103900,,manual,minor_paint,karaj,518
+KN-210841,ikco,samand,1397,123700,0,manual,,tehran,322
+KN-210842,saipa,shahin,1400,49100,8,automatic,full_paint,shiraz,623
+KN-210843,ikco,dena,1398,112200,0,manual,,tehran,538
+KN-210844,saipa,tiba,1400,30300,6,manual,no_paint,mashhad,336
+KN-210845,peugeot,206,1402,15700,10,manual,no_paint,TABRIZ,612
+KN-210846,peugeot, 206,1400,,4,manual,no_paint,mashhad,509
+KN-210847,peugeot, 405,1394,153700,4,manual,no_paint,tabriz,282
+KN-210848,saipa,tiba,1396,92100,12,manual,accident,tabriz,217
+KN-210849,ikco,runna,1399,68300,1,manual,full_paint,tehran,360
+KN-210850,saipa,pride,1394,143500,,manual,accident,karaj,133
+KN-210851, Saipa , pride,1394,109500,12,manual,minor_paint,tehran,175
+KN-210852,toyota,camry,1393,158600,,automatic,full_paint,shiraz,1436
+KN-210853,peugeot,pars,1396,138300,12,manual,accident,karaj,310
+KN-210854,peugeot,207,1403,4500,6,manual,no_paint,karaj,920
+KN-210855,saipa,quick,1398,66000,12,automatic,minor_paint,tabriz,391
+KN-210856,ikco,runna,1397,113800,,manual,minor_paint,,349
+KN-210857,saipa,shahin,1402,14800,5,manual,minor_paint,tehran,664
+KN-210858,kia,cerato,1393,252500,,automatic,accident,karaj,832
+KN-210859,saipa,quick,1396,47400,10,manual,,mashhad,334
+KN-210860,saipa,quick,1402,17100,3,manual,minor_paint,tehran,496
+KN-210861,ikco,dena,1399,64700,10,automatic,no_paint,mashhad,700
+KN-210862,ikco,dena,1402,14800,12,MANUAL,accident,shiraz,611
+KN-210863,saipa,shahin,1401,31600,,manual,no_paint,tehran,619
+KN-210864,ikco,dena,1397,98100,, automatic,no_paint,tabriz,601
+KN-210865,saipa,tiba,1400,22600,,manual,accident,tehran,330
+KN-210866,ikco,dena,1400,32200,3,manual,no_paint,tehran,745
+KN-210867,ikco,samand,1400,57300,0,manual,full_paint,karaj,316
+KN-210868,peugeot,pars,1397,81800,9,manual,accident,tabriz,349
+KN-210869,saipa,tiba,1396,128300,5,manual,no_paint,tehran,271
+KN-210870,peugeot,207,1402,11900,6,automatic,minor_paint,mashhad,889
+KN-210871,saipa,pride,1396,156800,6,manual,no_paint,tehran,178
+KN-210872,ikco, runna,1394,179700,12,manual,no_paint,shiraz,293
+KN-210873,peugeot,405,1397,132200,0,manual,no_paint,tehran,336
+KN-210874,peugeot ,pars,1397,34800,3,manual,no_paint,tabriz,528
+KN-210875,toyota,corolla,1388,,12,automatic,minor_paint,karaj,863
+KN-210876, peugeot,pars,1396,95900,2,manual,minor_paint,tehran,395
+KN-210877,peugeot,206,1401,28100,1,automatic,full_paint,shiraz,469
+KN-210878,ikco,runna,1397,,5,manual,no_paint,mashhad,354
+KN-210879,saipa,shahin,1402,24800,0,manual,, tehran,784
+KN-210880,renault,sandero,1397,128000,10,manual,no_paint,tehran,645
+KN-210881,KIA,cerato,1393,168100,7,automatic,full_paint,karaj,835
+KN-210882,ikco,dena,1397,76700,5,manual,no_paint,tehran,497
+KN-210883,PEUGEOT,405,1395,121000,2,manual,accident,tehran,251
+KN-210884,peugeot,pars,1391,183500,6,manual,minor_paint,tehran,309
+KN-210885,peugeot,pars,1401,21900,,manual,accident,karaj,507
+KN-210886,saipa,quick,1397,171700,7,manual,no_paint,isfahan,318
+KN-210887,saipa,PRIDE,1397,45800,2,manual,no_paint,tabriz,210
+KN-210888,renault,tondar,1398,66800,6,manual,no_paint,tabriz,480
+KN-210889,ikco,runna,1394,134700,8,manual,accident,tehran,248
+KN-210890, Kia ,sportage,1391,,8,automatic,full_paint,tabriz,947
+KN-210891,kia,cerato,1390,149400,,automatic,minor_paint,tehran,878
+KN-210892,renault,tondar,1395,238800,12, Manual ,full_paint,tehran,297
+KN-210893,chery,arrizo5,1399,48400,0,automatic,minor_paint,isfahan,894
+KN-210894,peugeot,207,1397,73800,10,manual,minor_paint,tehran,556
+KN-210895,hyundai, elantra,1397,140700,6,automatic,no_paint,,1221
+KN-210896,Peugeot,207,1402,7700,,manual,no_paint,Mashhad,860
+KN-210897,renault,tondar,1392,98200,2,automatic,,mashhad,301
+KN-210898,saipa,quick,1402,23200,10,manual,accident,mashhad,429
+KN-210899,ikco,dena,1398,111700,,manual,full_paint,tehran,442
+KN-210900,saipa,pride,1395,98100,3,manual,accident,tehran,152
+KN-210901,saipa,quick,1398,45300,0,manual,minor_paint,mashhad,355
+KN-210902,peugeot,405,1399,82900,,manual,no_paint,Karaj,436
+KN-210903,peugeot,206,1390,109100,2,automatic,no_paint,tabriz,322
+KN-210904,peugeot,206,1401,53700,7,manual,no_paint,tehran,570
+KN-210905,Ikco,dena,1403,4700,11,manual,no_paint,tehran,871
+KN-210906,saipa,tiba,1403,7800,6,manual,full_paint,karaj,361
+KN-210907,saipa, Tiba ,1398,93800,11,manual,accident,mashhad,227
+KN-210908,saipa,shahin,1401,47100,11,automatic,minor_paint,tabriz,682
+KN-210909,saipa,shahin,1402,16000,3,manual,no_paint,shiraz,774
+KN-210910,peugeot,405,1396,137000,2,manual,accident,tehran,300
+KN-210911,saipa,tiba,1401,37500,1,manual,no_paint,tehran,397
+KN-210912,saipa, Pride ,1393,130100,12,manual,,mashhad,182
+KN-210913,kia,cerato,1392,170500,11,automatic,minor_paint,ISFAHAN,888
+KN-210914,ikco,samand,1395,,11,manual,no_paint,karaj,302
+KN-210915,ikco,runna,1393,407900,5,manual,minor_paint,tehran,213
+KN-210916,peugeot,207,1403,4000,10,automatic,no_paint,shiraz,918
+KN-210917,chery,tiggo7,1403,1500,,automatic,no_paint,tehran,1834
+KN-210918,peugeot,207,1396,114000,,manual,minor_paint,tabriz,533
+KN-210919,peugeot,405 ,1398,70100,12,manual,no_paint, tehran,417
+KN-210920,ikco,runna,1400,87100,6,manual,minor_paint,karaj,431
+KN-210921,peugeot,206,1390,329100,,manual,minor_paint,tehran,247
+KN-210922,hyundai,elantra,1394,115300,12,automatic,,shiraz,946
+KN-210923,saipa,quick,1401,24100,8, manual,no_paint,tehran,468
+KN-210924,peugeot ,206,1398,48200,4,manual,minor_paint,isfahan,450
+KN-210925,Peugeot,206,1400,37700,4,automatic,accident,tehran,477
+KN-210926,mvm,x55,1400,71700,3,automatic,no_paint,tabriz,957
+KN-210927,chery,arrizo5,1403,4500,4,automatic,no_paint,isfahan,1071
+KN-210928,saipa,tiba ,1396,78200,,manual,no_paint, Tabriz ,276
+KN-210929,peugeot,207,1397,131400,4,automatic,no_paint,isfahan,573
+KN-210930,peugeot,pars,1396,125100,,manual,minor_paint,tehran,383
+KN-210931,peugeot,pars,1400,55200,10,manual,minor_paint,mashhad,485
+KN-210932, kia,Cerato,1390,147900,,automatic,full_paint,mashhad,807
+KN-210933,saipa,shahin,1400,38300,5,automatic,accident,shiraz,538
+KN-210934,peugeot,206,1403,7600,12,manual,accident,tehran,443
+KN-210935,kia,sportage,1390,155900,5,automatic,minor_paint,mashhad,1147
+KN-210936,chery,tiggo7,1403,4400,1,automatic,no_paint,mashhad,1716
+KN-210937,renault,tondar,1395,88900,,manual,no_paint, tehran,368
+KN-210938,peugeot,207,1403,,,automatic,minor_paint,tehran,926
+KN-210939,saipa,shahin,1403,7100,7,automatic,no_paint,mashhad,804
+KN-210940, Toyota ,camry,1388,195200,6,automatic,full_paint,mashhad,999
+KN-210941,peugeot,pars,1403,2000,10,manual,minor_paint,tabriz,614
+KN-210942,peugeot,pars,1390,,11, Manual ,accident,mashhad,271
+KN-210943,ikco,runna,1397,139600,11,manual,full_paint,,292
+KN-210944,mvm,x55,1401,62800,12,automatic,no_paint,mashhad,1222
+KN-210945,kia ,cerato,1397,62500,8,automatic,no_paint,tehran,1387
+KN-210946,peugeot,206,1391,180400,,manual,full_paint,karaj,219
+KN-210947,hyundai,elantra,1391,227200,2, Automatic ,no_paint,KARAJ,801
+KN-210948,saipa,pride,1389,,8,manual,full_paint,tehran,118
+KN-210949,peugeot,pars,1391,203700,9,manual,full_paint, Tehran ,291
+KN-210950,saipa,pride,1399,92300,11,manual,minor_paint,tehran,208
+KN-210951,peugeot,206,1389,123600,1,manual,minor_paint,mashhad,277
+KN-210952, Peugeot ,207,1402,14700,3,manual,no_paint,mashhad,810
+KN-210953,peugeot,405,1400,57000,9,manual,minor_paint,,443
+KN-210954,hyundai,elantra,1397,78300,,automatic,no_paint,shiraz,1398
+KN-210955,mvm,x22,1400,83400,3,automatic,minor_paint,tehran,600
+KN-210956,peugeot,pars,1400,45900,5,manual,no_paint,karaj,550
+KN-210957,peugeot,206,1393,352800,11,automatic,no_paint,,312
+KN-210958,peugeot,206,1397,93600,3,manual,accident,tehran,362
+KN-210959,mvm,x55,1401,23200,10,automatic,minor_paint,karaj,1167
+KN-210960,renault,sandero,1397,62800,,automatic,no_paint, tehran,711
+KN-210961,peugeot, 206 ,1402,14600,4,manual,accident, shiraz,475
+KN-210962,saipa,pride,1395,,1,manual,minor_paint,tehran ,200
+KN-210963,ikco,samand,1394,109400,11,manual,no_paint,karaj,327
+KN-210964,saipa,quick,1401,,0,automatic,no_paint,tehran,468
+KN-210965,peugeot,207,1402,15300,10,automatic,no_paint, Tabriz ,922
+KN-210966,saipa,quick,1397,83700,,manual,full_paint,isfahan,301
+KN-210967,saipa,tiba,1401,17800,9,manual,no_paint,mashhad,392
+KN-210968,saipa,pride,1398,87400,7,MANUAL,full_paint,isfahan,202
+KN-210969,peugeot,405,1390,342900,9,manual,,tehran,179
+KN-210970,kia,cerato,1397,123500,9,automatic,no_paint,mashhad,1260
+KN-210971,kia,sportage,1394,167700,5,automatic,minor_paint,tehran,1510
+KN-210972,toyota,corolla,1397,131200,0,automatic,minor_paint,isfahan,1503
+KN-210973,saipa,tiba,1400,52200,11,manual,minor_paint,tehran,358
+KN-210974,saipa,tiba,1392,313200,,manual,accident,tehran,149
+KN-210975,toyota,Camry,1395,48500,7,automatic,no_paint, tehran,2198
+KN-210976,peugeot,207,1396,147100,2,manual,no_paint,mashhad,575
+KN-210977,peugeot,207,1402,,1,manual,accident,tehran,619
+KN-210978,peugeot,207,1399,46900,4,automatic,no_paint,tehran,683
+KN-210979,saipa,pride,1396,86200,10,manual,no_paint,tabriz,201
+KN-210980,toyota,corolla,1391,194300,5,automatic,accident,tehran,826
+KN-210981,peugeot,405,1395,132600,1,manual,minor_paint,karaj,310
+KN-210982,mvm,x55,1400,55500,10,automatic,no_paint,mashhad,1106
+KN-210983,saipa,shahin,1401,19800,,manual,minor_paint,tehran,638
+KN-210984,ikco,dena,1397,134300,8,manual,minor_paint,isfahan,503
+KN-210985,ikco,runna,1395,136600,6,manual,no_paint,tehran,324
+KN-210986,saipa,tiba,1402,18100,5,manual,no_paint,tehran,423
+KN-210987,mvm,x22,1401,38300,10,manual,no_paint,tabriz,694
+KN-210988,saipa,shahin,1401,39800,1,manual,,tehran,632
+KN-210989, kia,cerato,1390,205300,12,automatic,full_paint,tabriz,732
+KN-210990,peugeot,207,1403,5000,7,manual,minor_paint,mashhad,867
+KN-210991,kia,cerato,1392,188300,9,automatic,no_paint,mashhad,974
+KN-210992,peugeot,207,1400,,4,manual,full_paint,mashhad,623
+KN-210993,peugeot,207,1403,8000,8,manual,,tehran,873
+KN-210994,ikco,samand,1388,229900,9,manual,minor_paint,mashhad,180
+KN-210995,ikco,runna,1399,56200,,manual,no_paint,mashhad,386
+KN-210996,ikco,dena ,1401,29900,3,automatic,no_paint,isfahan,736
+KN-210997,saipa,quick,1401,39600,,automatic,minor_paint,isfahan,500
+KN-210998,saipa,tiba,1399,66000,8,manual,no_paint,isfahan,330
+KN-210999,renault,Sandero,1398,75300,12, Automatic ,full_paint,karaj,607
+KN-211000,Peugeot,pars,1397,59200,11,manual,, isfahan,477
+KN-211001,peugeot,206,1390,248700,12,manual,full_paint,isfahan,215
+KN-211002,peugeot,405,1399,,7,manual,minor_paint,isfahan,414
+KN-211003, saipa,pride,1392,196500,12,manual,minor_paint,tehran,147
+KN-211004,peugeot,206,1403,1500,,automatic,full_paint,tehran,588
+KN-211005,ikco,runna,1400,75200,4,manual,no_paint,isfahan,453
+KN-211006,renault,sandero,1398,49300,,automatic,minor_paint,mashhad,692
+KN-211007,peugeot,206,1398,,,manual,no_paint,mashhad,415
+KN-211008,kia,cerato,1394,149700,3,automatic,full_paint,tehran,1028
+KN-211009,hyundai,elantra,1392,173900,8,automatic ,minor_paint,TEHRAN,920
+KN-211010,peugeot,206,1397,88100,7,manual,minor_paint,mashhad,407
+KN-211011,renault ,tondar,1394,113900,9,manual,no_paint,mashhad,340
+KN-211012,saipa,quick,1402,10900,7,manual,no_paint, Karaj ,481
+KN-211013,chery,arrizo5,1397,65300,4,automatic,no_paint,,845
+KN-211014,ikco,dena,1402,19000,11,manual,no_paint,karaj,765
+KN-211015, toyota, camry,1388,328200,0,automatic,accident,tabriz,834
+KN-211016,TOYOTA,camry,1397,108600,9,automatic,full_paint,tehran,2008
+KN-211017,peugeot,206,1400,28600,4,manual,no_paint,tehran,523
+KN-211018,Toyota,camry,1397,55000,9,automatic,accident,tabriz,1981
+KN-211019,peugeot,pars,1400,99700,8,manual,no_paint,TEHRAN,489
+KN-211020,ikco,samand,1399,81700,6,manual,,isfahan,364
+KN-211021,ikco,runna,1397,,1,manual,no_paint,Tehran,315
+KN-211022,saipa ,shahin,1400,49400,4,automatic,minor_paint,tehran,666
+KN-211023,saipa,tiba,1398,46500,5,manual,,mashhad,242
+KN-211024,mvm,x22,1400,40700,7,automatic,no_paint,tabriz,673
+KN-211025, Renault ,sandero,1396,128700,, Manual ,minor_paint,mashhad,562
+KN-211026,peugeot,405,1396,100300,,manual,minor_paint,shiraz,285
+KN-211027,peugeot,206 ,1403,7400,7,manual,minor_paint,mashhad,606
+KN-211028,peugeot,206,1403,1800,7,automatic,,tehran,605
+KN-211029,ikco,runna,1400,37700,,manual,minor_paint,tabriz ,447
+KN-211030,peugeot,207,1400,72400,9,MANUAL,no_paint,tehran,673
+KN-211031,saipa,tiba,1397,151700,6,manual,no_paint,tehran,302
+KN-211032,saipa,pride,1398,84600,4,manual,accident,tabriz,169
+KN-211033,peugeot,206,1400,53500,10,manual,no_paint,shiraz,481
+KN-211034,peugeot,207,1398,78600,9,manual,minor_paint,,614
+KN-211035,renault,tondar,1392,194800,4,manual,minor_paint,shiraz,256
+KN-211036,peugeot,405,1389,139000,,manual,accident,mashhad,174
+KN-211037,mvm,x22,1396,74600,5,manual,no_paint,shiraz,434
+KN-211038,peugeot,405,1395,185400,1,manual,,tehran,283
+KN-211039,peugeot,405,1395,179800,11,manual,accident,karaj,274
+KN-211040,kia,sportage,1394,154300,,automatic,minor_paint,tehran,1575
+KN-211041,mvm,x22,1399,43300,2,manual,minor_paint,tehran,612
+KN-211042,peugeot,pars,1397,78100,0,manual,minor_paint, Tehran ,452
+KN-211043,ikco,samand,1400,42200,10,manual,full_paint,tehran,374
+KN-211044,toyota,corolla,1396,149300,10,automatic,minor_paint,tehran,1382
+KN-211045,peugeot,206,1399,34300,,manual,full_paint,tabriz ,443
+KN-211046,peugeot,405,1398,126900,,manual,no_paint,tabriz,419
+KN-211047,toyota,camry,1396,150900,9,automatic,full_paint, Shiraz ,1861
+KN-211048,ikco,dena,1398,106100,,automatic,minor_paint,tehran,652
+KN-211049,peugeot,207,1398,46500,1,manual,full_paint,mashhad,570
+KN-211050,peugeot,pars,1393,229200,10,manual,full_paint,karaj,315
+KN-211051,ikco,samand,1397,58600,0,manual,no_paint,shiraz,354
+KN-211052,saipa,quick,1403,6600,1,automatic,no_paint,tabriz,514
+KN-211053,ikco ,samand,1395,162500,,manual,minor_paint,tehran,285
+KN-211054,ikco,dena,1397,99900,12,manual,no_paint,karaj,540
+KN-211055,ikco,samand,1389,,8,manual,accident,isfahan,162
+KN-211056, saipa,pride,1391,221100,,manual,minor_paint,tehran,138
+KN-211057,hyundai ,elantra,1391,234400,5,automatic,no_paint,tehran,841
+KN-211058,saipa,quick,1399,43400,11,manual,minor_paint,shiraz,388
+KN-211059,peugeot,pars,1402,,4,manual,no_paint,tehran,644
+KN-211060,PEUGEOT,pars,1399,91700,4,manual,no_paint,TEHRAN,573
+KN-211061,hyundai,elantra,1391,236500,5,automatic,minor_paint,tehran,827
+KN-211062,saipa,tiba,1403,7000,0,manual,full_paint,isfahan,381
+KN-211063,ikco,samand,1394,78000,12,manual,minor_paint, shiraz,280
+KN-211064,saipa,quick,1397,73800,8,automatic,no_paint,tehran,402
+KN-211065,saipa,quick,1396,128800,,manual,no_paint, Karaj ,324
+KN-211066,ikco,dena,1397,,6,manual,minor_paint,,516
+KN-211067,kia,sportage,1392,83000,,automatic,minor_paint,tabriz,1502
+KN-211068,peugeot,pars,1400,46500,6,manual,no_paint,karaj,624
+KN-211069,peugeot,405,1397,116200,11,manual,no_paint,tehran,352
+KN-211070,PEUGEOT,207,1400,34900,,automatic,full_paint,tehran,669
+KN-211071,saipa,pride,1398,62900,11,manual,minor_paint,isfahan,229
+KN-211072,saipa,quick,1399,49600,12,automatic,no_paint,tehran,490
+KN-211073,peugeot,206,1402,21000,9,manual,no_paint,tehran,619
+KN-211074,peugeot,405,1398,91200,3,MANUAL,minor_paint,tehran,347
+KN-211075,saipa,quick,1400,27300,,manual,minor_paint,karaj,407
+KN-211076,peugeot,pars,1402,13600,,automatic,minor_paint,isfahan,693
+KN-211077,mvm,x22,1398,71400,1,automatic,minor_paint,isfahan,563
+KN-211078,chery,tiggo7,1403,7100,7,automatic,full_paint,tehran,1606
+KN-211079,Renault,sandero,1398,44100,4,automatic,no_paint,tehran,795
+KN-211080,saipa,tiba,1400,55900,11,manual,minor_paint,shiraz,342
+KN-211081,PEUGEOT,206,1400,63600,7,automatic,no_paint,tehran,585
+KN-211082,ikco,runna,1400,53000,2,manual,minor_paint,isfahan,418
+KN-211083,ikco,samand,1396,,1,manual,no_paint,tehran,284
+KN-211084,toyota,corolla,1397,101600,0,automatic,minor_paint,mashhad,1384
+KN-211085,peugeot,pars,1403,3900,12,manual,no_paint,mashhad,704
+KN-211086,toyota,corolla,1389,338900,3,automatic,full_paint,karaj,716
+KN-211087,peugeot,207,1400,43100,0,manual,full_paint,karaj,587
+KN-211088, Peugeot ,pars,1397,86900,,manual,no_paint,shiraz,488
+KN-211089,ikco,samand,1399,85200,,manual ,no_paint,isfahan ,377
+KN-211090,peugeot,pars,1392,211600,0,manual,full_paint, tehran,269
+KN-211091,mvm,x55,1399,76500,1,automatic,minor_paint,tabriz,972
+KN-211092,saipa,pride,1389,401300,10,manual,no_paint,tehran,108
+KN-211093,PEUGEOT,pars ,1398,114400,7,manual,no_paint,tehran,515
+KN-211094,ikco,samand,1394,212100,8,manual,no_paint,tehran,275
+KN-211095,peugeot,207,1403,4300,7,manual,no_paint,tabriz,893
+KN-211096,PEUGEOT,206,1402,18000,4,manual,no_paint,tehran,624
+KN-211097,saipa,tiba,1392,401000,9,manual,accident,mashhad,122
+KN-211098,saipa,shahin,1401,41900,7,manual,no_paint,tehran,675
+KN-211099,peugeot,206,1398,77300,0,manual,minor_paint,tehran,452
+KN-211100,mvm,x22,1401,29300,,automatic,minor_paint,tehran,725
+KN-211101,peugeot,206,1403,5200,1,manual,no_paint,isfahan,607
+KN-211102,saipa ,pride,1399,34400,10,manual,no_paint,tehran ,230
+KN-211103,peugeot,206,1389,170100,8,MANUAL,no_paint,,270
+KN-211104,PEUGEOT,405,1400,81500,3,manual,minor_paint,Isfahan,407
+KN-211105,saipa,quick,1397,82700,,automatic,no_paint, Shiraz ,380
+KN-211106,IKCO,dena ,1401,,4,automatic,no_paint,shiraz,747
+KN-211107,ikco,dena,1403,2500,7,manual,accident,shiraz,608
+KN-211108,renault,tondar,1400,45000,0,manual,minor_paint,tehran,446
+KN-211109,renault,sandero,1398,72800,,automatic,minor_paint,tehran,731
+KN-211110,ikco,samand,1393,109400,7,manual,no_paint,tehran,285
+KN-211111,saipa,quick,1400,53100,,automatic,no_paint,shiraz,479
+KN-211112,peugeot,207,1401,49100,12,manual,minor_paint,tehran,739
+KN-211113,peugeot,206,1393,87400,8,manual,minor_paint,isfahan,346
+KN-211114,renault,tondar,1397,85300,1,manual,accident,tehran,307
+KN-211115,saipa,shahin,1403,7400,5,manual,minor_paint,shiraz,758
+KN-211116,peugeot,207,1403,3200,10,manual,minor_paint,tehran,818
+KN-211117,ikco,SAMAND,1392,,6,manual,full_paint,isfahan,214
+KN-211118,saipa,pride,1399,39800,10,manual,no_paint,mashhad,241
+KN-211119,saipa,pride,1395,64800,0,manual,full_paint,karaj,164
+KN-211120,mvm,x22,1398,93100,9,manual,no_paint,tehran,526
+KN-211121,RENAULT,tondar,1400,25600,10,manual,minor_paint,,473
+KN-211122,chery,tiggo7,1398,121700,,automatic,minor_paint,Tehran,1214
+KN-211123,ikco,dena,1403,7000,3,manual,minor_paint,tehran,771
+KN-211124,saipa,shahin,1401,28000,7,manual,minor_paint,tehran,647
+KN-211125,ikco,samand,1400,49900,11,manual,no_paint,Karaj,421
+KN-211126,saipa,tiba,1399,62200,11,manual,no_paint,,355
+KN-211127,hyundai,elantra,1392,108600,10,automatic,no_paint,karaj,1030
+KN-211128,mvm,x22,1403,900,11,automatic,minor_paint,tehran,812
+KN-211129,peugeot,207,1402,19000,6,automatic,no_paint,tehran,888
+KN-211130, saipa, Pride ,1388,347800,3,manual,,isfahan,100
+KN-211131,saipa,shahin,1401,21900,6,automatic,accident,mashhad ,612
+KN-211132,peugeot,206,1395,78800,12,MANUAL,no_paint,tabriz,384
+KN-211133,peugeot,pars,1401,19000,12,manual,,tehran,530
+KN-211134,hyundai,tucson,1393,138100,12,automatic,minor_paint,tabriz,1602
+KN-211135,peugeot,207,1403,3900,6, automatic,no_paint,ISFAHAN,973
+KN-211136,saipa,quick,1402,39800,0,manual,accident,tehran,372
+KN-211137,hyundai,tucson,1396,,0,automatic,no_paint,tabriz,1799
+KN-211138,saipa,pride,1393,113000,8,manual,accident,isfahan,139
+KN-211139,peugeot,207,1397,54700,6,manual,no_paint,tehran,617
+KN-211140,peugeot,206,1403,3700,10,manual,no_paint,tehran,635
+KN-211141,ikco,samand,1397,,1,manual,accident,tehran,281
+KN-211142,peugeot,206,1402,15200,6,automatic,no_paint,mashhad,620
+KN-211143,chery,tiggo7,1401,19500,9,automatic,accident,tehran,1478
+KN-211144,saipa,pride,1398,40900,0,manual,minor_paint,tehran,242
+KN-211145,kia,sportage,1395,132700,3,automatic,no_paint,tehran,1874
+KN-211146,saipa,tiba,1401,31800,4,manual,accident,tehran ,305
+KN-211147,mvm,x55,1401,42400,,automatic,no_paint,isfahan,1196
+KN-211148,saipa,pride,1389,155600,11,MANUAL,accident,shiraz,107
+KN-211149,ikco,dena,1398,75800,11,manual,accident,tabriz,485
+KN-211150,chery,tiggo7,1398,87300,5,automatic,minor_paint,shiraz,1316
+KN-211151,peugeot,206,1401,43300,2,manual,,tehran,539
+KN-211152,toyota,corolla,1388,299300,7,automatic,full_paint,tehran,630
+KN-211153,Saipa,pride,1395,,1,manual,no_paint,tehran,167
+KN-211154,peugeot,207,1397,157600,10,automatic,full_paint,tehran,524
+KN-211155,peugeot,405,1393,123400,10,manual,accident,tehran,229
+KN-211156,saipa,pride,1397,106600,10,manual,no_paint,tehran,216
+KN-211157,saipa,tiba,1400,44200,9,manual,full_paint,TEHRAN,335
+KN-211158,renault,tondar,1397,207800,1,automatic,no_paint,tehran,417
+KN-211159,hyundai,elantra,1397,71500,3,automatic,no_paint,MASHHAD,1299
+KN-211160,ikco,runna,1397,68500,12,manual,minor_paint,Tehran,389
+KN-211161,renault,sandero,1398,,5,manual,minor_paint,,612
+KN-211162,saipa,shahin,1400,,4,automatic,full_paint,tehran,598
+KN-211163,toyota,corolla,1397,102200,,automatic,minor_paint,tehran,1348
+KN-211164,toyota,corolla,1391,285100,11,automatic,full_paint,mashhad,793
+KN-211165,mvm, x55,1401,29500,11,AUTOMATIC,minor_paint,tehran,1240
+KN-211166,peugeot,405,1394,150500,10,manual,minor_paint,shiraz,288
+KN-211167,Kia,sportage,1397,89100,,automatic,minor_paint, karaj,1733
+KN-211168,ikco,dena,1398,106600,12,manual,accident,tehran,470
+KN-211169,peugeot,206,1399,75200,10,manual,no_paint,SHIRAZ,501
+KN-211170,peugeot,pars,1401,37700,1,manual,no_paint,isfahan,616
+KN-211171,saipa,pride,1392,,6,manual,no_paint,isfahan,150
+KN-211172,chery,arrizo5,1401,39800,12,automatic,full_paint, isfahan,889
+KN-211173,ikco,samand,1391,206200,9,manual,minor_paint,karaj,204
+KN-211174, Hyundai ,elantra,1395,142200,10,automatic,full_paint,tehran,1005
+KN-211175,saipa,shahin,1400,114500,6,manual,minor_paint,mashhad,560
+KN-211176,saipa,pride,1388,178400,0,manual,accident,,93
+KN-211177,saipa, Quick ,1397,57000,8,manual,,karaj,372
+KN-211178,ikco,SAMAND,1396,104400,,manual,no_paint,tehran,293
+KN-211179,peugeot,405,1393,96900,4,manual,full_paint,tehran,264
+KN-211180,Peugeot,206,1402,,10,manual,minor_paint,mashhad,607
+KN-211181, ikco,samand,1399,93000,11,manual,no_paint,tehran,416
+KN-211182,peugeot,206,1389,249400,2,manual,minor_paint,tehran,215
+KN-211183,saipa,tiba,1393,197100,1,manual,minor_paint,mashhad,172
+KN-211184,saipa,quick,1401,31100,2,manual,no_paint,karaj,456
+KN-211185,mvm,x22,1400,31000,8,automatic,,isfahan,569
+KN-211186,toyota,corolla,1394,129900,4,automatic,minor_paint,isfahan,1122
+KN-211187,saipa,shahin,1400,33700,9,manual,no_paint,tehran,571
+KN-211188,peugeot,206,1401,59500,11,manual,full_paint,karaj,482
+KN-211189,ikco,dena,1400,31000,,manual,no_paint,isfahan,753
+KN-211190,chery,tiggo7,1403,5800,2,automatic,no_paint,tehran,1810
+KN-211191,peugeot,207,1401,,2,automatic,no_paint,tehran,809
+KN-211192,saipa,pride,1394,106600,,manual,no_paint,isfahan,172
+KN-211193,peugeot,pars,1393,137500,0,manual,no_paint,karaj,372
+KN-211194,mvm,x55,1399,54000,3,automatic,full_paint,isfahan,895
+KN-211195,peugeot,206,1400,53100,8,manual,accident,tehran,438
+KN-211196,ikco,samand,1396,77900,8,manual,no_paint,tehran,347
+KN-211197,saipa,quick,1403,3600,,automatic,minor_paint,tehran,569
+KN-211198,kia,cerato,1394,242000,11,automatic,minor_paint,karaj,969
+KN-211199,ikco,samand,1396,148100,7,manual,full_paint,tabriz,256
+KN-211200,saipa,quick,1399,52900,2,manual,no_paint,mashhad,427
+KN-211201,saipa, Shahin ,1403,6500,10,manual,no_paint,tehran,883
+KN-211202, Saipa ,pride,1396,149000,8,manual,no_paint,karaj,182
+KN-211203,saipa,pride,1399,58700,4,manual,no_paint,tehran,287
+KN-211204,peugeot,207,1400,71900,5, manual,no_paint,karaj,704
+KN-211205,peugeot,pars,1402,9300,5,manual,minor_paint,isfahan,695
+KN-211206,saipa,tiba,1399,61500,12,manual,no_paint,tehran,365
+KN-211207,saipa,tiba,1393,227700,0,manual,no_paint,tehran,197
+KN-211208,peugeot,207,1397,,3,manual,minor_paint,tehran,593
+KN-211209,saipa,pride,1397,195600,2,manual,minor_paint,tehran,174
+KN-211210,renault,tondar,1400,27000,2,manual,minor_paint,tabriz,490
+KN-211211,kia,sportage,1393,,11,automatic,accident,tehran,1141
+KN-211212,saipa,pride,1398,,9,manual,no_paint,mashhad,222
+KN-211213,ikco,samand,1401,34500,6,manual,minor_paint,tabriz,419
+KN-211214,saipa,tiba,1398,109300,9,manual,no_paint,karaj,316
+KN-211215,peugeot,206,1390,132400,1,manual,minor_paint,tehran,284
+KN-211216,ikco,dena,1394,123900,,manual,no_paint,mashhad,431
+KN-211217,peugeot,207,1399,63400,12,automatic,no_paint,tehran,712
+KN-211218,kia, sportage,1396,87000,0,automatic,,,1871
+KN-211219,peugeot,405,1398,57300,3,manual,accident,MASHHAD,317
+KN-211220,chery,tiggo7,1399,,0,automatic,no_paint,mashhad,1451
+KN-211221,peugeot,pars,1389,160800,3,manual,no_paint,tabriz,278
+KN-211222,peugeot,pars,1391,200900,3,manual,no_paint,tehran,303
+KN-211223,peugeot,206,1398,,9,automatic,no_paint,isfahan,547
+KN-211224,saipa,pride,1397,51300,2, manual,,tehran,221
+KN-211225,renault,tondar,1397,,7,manual,full_paint,tabriz,383
+KN-211226,hyundai,elantra,1396,168200,,automatic,minor_paint,mashhad,1030
+KN-211227,kia, Cerato ,1390,244200,8,automatic,full_paint,mashhad,730
+KN-211228,toyota,corolla,1393,154600,1,automatic,minor_paint,karaj,1120
+KN-211229,saipa,pride,1390,,3,manual,full_paint,isfahan,121
+KN-211230,kia,cerato,1390,239200,1,automatic,minor_paint, mashhad,700
+KN-211231,peugeot,pars,1397,73700,6,manual,no_paint, tehran,473
+KN-211232,peugeot, 206 ,1392,139500,7,manual,no_paint,tehran,324
+KN-211233,peugeot, pars,1403,3100,,manual,accident,tehran,528
+KN-211234,peugeot,207,1402,14800,8,manual,full_paint,tabriz,730
+KN-211235,saipa ,pride,1396,97500,3,manual,full_paint,tehran,170
+KN-211236,peugeot,206,1401,,3,automatic,minor_paint,karaj,592
+KN-211237,peugeot,207,1403,6000,4,automatic,full_paint,tehran,799
+KN-211238,renault,sandero,1398,,6,manual,no_paint,shiraz,685
+KN-211239,ikco, runna,1400,12500,6,manual,no_paint,tehran,439
+KN-211240,peugeot,pars,1397,82500,9,manual,no_paint,shiraz ,437
+KN-211241,saipa,quick,1402,15700,12,manual,minor_paint,tehran,502
+KN-211242,ikco,runna,1399,,,manual,no_paint,tehran,427
+KN-211243,ikco,runna,1397,56200,3,manual,full_paint,shiraz,323
+KN-211244,mvm,x22,1399,,2,manual,no_paint, tehran,608
+KN-211245, Hyundai ,tucson,1388,206100,2,automatic,minor_paint,tehran,1215
+KN-211246,peugeot,206,1394,99600,3,manual,accident,mashhad,281
+KN-211247,peugeot,206,1395,207600,4,manual,minor_paint,tehran,308
+KN-211248,ikco,runna,1399,40900,3,manual,no_paint,mashhad,425
+KN-211249,peugeot,pars,1398,62200,5,manual,,tehran,405
+KN-211250,mvm,x55,1401,21400,7,automatic,no_paint,,1367
+KN-211251,renault,sandero,1394,133600,7,automatic,minor_paint,tabriz,533
+KN-211252,saipa,pride,1393,183500,11,manual,minor_paint,,163
+KN-211253,peugeot,405,1393,236100,10,manual,full_paint,isfahan,208
+KN-211254,peugeot,206,1399,73100,7,manual,full_paint,tehran,371
+KN-211255,saipa,pride,1394,114800,7,manual,full_paint,tehran,162
+KN-211256,ikco,dena,1395,144700,5,automatic ,no_paint,tehran,492
+KN-211257,peugeot,207,1401,37900,8,manual,minor_paint,tehran,679
+KN-211258,peugeot,405,1394,144700,,manual,accident,tabriz,271
+KN-211259,kia,sportage,1397,60200,6,automatic,minor_paint,tabriz,1858
+KN-211260, Renault ,tondar,1399,104600,6,manual,,mashhad,440
+KN-211261,renault,tondar,1397,,11,manual,full_paint,isfahan,371
+KN-211262,ikco,samand,1395,149300,0,manual ,,karaj,260
+KN-211263,peugeot,207,1402,13400,11,automatic,full_paint,mashhad,768
+KN-211264,saipa,pride,1396,227300,9, Manual ,no_paint,Tehran,195
+KN-211265,peugeot,206,1399,62100,,manual,no_paint,isfahan,475
+KN-211266,ikco,samand,1397,128600,12,manual,full_paint,tehran,287
+KN-211267,hyundai,elantra,1396,72300,8,automatic,minor_paint,,1216
+KN-211268,peugeot,206,1391,325700,11,manual,full_paint,tehran,194
+KN-211269,mvm,x22,1403,6500,8,automatic,minor_paint,Karaj,826
+KN-211270,kia,sportage,1393,64600,9,automatic,minor_paint,mashhad,1694
+KN-211271,peugeot,405,1400,47200,,manual,no_paint,tehran,449
+KN-211272,kia,cerato,1395,241800,7,AUTOMATIC,full_paint,isfahan,875
+KN-211273,peugeot,206,1395,49600,6,manual,minor_paint,tabriz,409
+KN-211274,PEUGEOT,207,1403,3500,8,automatic,minor_paint,tehran,1029
+KN-211275,ikco,dena,1400,37600,3,manual,minor_paint,tehran,581
+KN-211276,renault,tondar,1399,,4,manual,no_paint,tehran ,429
+KN-211277,ikco, dena,1398,46500,0,manual,no_paint,karaj,545
+KN-211278,saipa,shahin,1403,700,,automatic,minor_paint, tehran,835
+KN-211279,saipa,tiba,1402,20800,3,manual,no_paint,karaj,418
+KN-211280,renault,tondar,1395,195000,6,manual,full_paint,tehran,277
+KN-211281,peugeot,206,1402,13300,9,manual,minor_paint,tehran,525
+KN-211282,saipa,tiba,1403,5300,7,manual,minor_paint,MASHHAD,395
+KN-211283,peugeot,pars,1398,124200,,manual,no_paint,karaj,453
+KN-211284,peugeot,206,1395,61900,12,manual,no_paint,tabriz,414
+KN-211285,peugeot,pars,1403,3000,5,manual,no_paint,tehran,750
+KN-211286,peugeot,405,1399,69100,0,manual,no_paint,tehran,474
+KN-211287,mvm,x22,1401,22100,7,automatic,minor_paint, Isfahan ,735
+KN-211288,saipa,pride,1396,80500,6,manual,no_paint,mashhad,205
+KN-211289,chery,arrizo5,1402,,0,automatic,minor_paint,,1029
+KN-211290,peugeot,207,1400,46700,12,manual,no_paint,tabriz,720
+KN-211291,saipa,pride,1394,124600,0,manual,minor_paint,,166
+KN-211292,saipa,quick,1399,67000,1,manual,minor_paint,shiraz,378
+KN-211293,peugeot,206,1396,93600,4,manual,minor_paint,tabriz,370
+KN-211294,kia,sportage,1394,140000,2,automatic,full_paint,tabriz,1530
+KN-211295,toyota,corolla,1393,265000,,automatic,no_paint,shiraz,987
+KN-211296,ikco,dena,1401,,10,manual,minor_paint,shiraz,703
+KN-211297,IKCO,runna,1398,65000,3,manual,minor_paint,tehran,384
+KN-211298,saipa,shahin,1401,35500,,manual,minor_paint,tehran,637
+KN-211299,PEUGEOT,pars,1400,,10,manual,accident,tehran,486
+KN-211300,hyundai,elantra,1391,252000,,automatic,no_paint,tabriz,834
+KN-211301,peugeot,207,1402,14700,4,manual,minor_paint,isfahan,845
+KN-211302,ikco,dena ,1398,84100,12,automatic,full_paint,tehran,553
+KN-211303,saipa,pride,1389,123400,7,manual,full_paint,tabriz,126
+KN-211304,chery,tiggo7,1402,16000,11,automatic,,isfahan,1827
+KN-211305,saipa,shahin,1401,27800,10,manual,no_paint,tehran,794
+KN-211306, kia,cerato,1389,234300,6,automatic,minor_paint,tehran,727
+KN-211307,peugeot ,pars,1390,153500,12,manual,accident,tehran,233
+KN-211308,peugeot,pars,1388,296400,2,manual,no_paint,isfahan,255
+KN-211309,chery,tiggo7,1400,40500,12,automatic,no_paint,mashhad,1594
+KN-211310,peugeot,206,1398,45300,7,manual,full_paint,karaj,399
+KN-211311,peugeot,405,1398,92200,9,manual,full_paint,tehran,334
+KN-211312,peugeot,207,1397,66600,1,automatic,minor_paint,tehran,649
+KN-211313,peugeot,206,1393,306500,,MANUAL,minor_paint,Tehran,269
+KN-211314,peugeot,206,1393,231300,3,manual,accident,,217
+KN-211315,saipa,quick,1403,6100,11,manual,accident, tehran,423
+KN-211316,kia,cerato,1391,229700,0,automatic,accident,mashhad,708
+KN-211317,peugeot,207,1401,23300,6,manual,no_paint,shiraz,789
+KN-211318,hyundai,elantra,1391,321600,1,automatic,full_paint, tehran,683
+KN-211319,peugeot,206,1396,153700,1,automatic,accident,,303
+KN-211320,ikco,samand,1391,114500,9,manual,accident,tabriz,191
+KN-211321,peugeot,206,1391,325200,12,manual,full_paint,shiraz,202
+KN-211322,peugeot,207,1398,132300,9,manual,accident,karaj ,451
+KN-211323,mvm, X55 ,1401,36000,0,automatic,full_paint,tehran,1105
+KN-211324,chery,tiggo7,1400,69400,0,automatic,minor_paint,isfahan,1498
+KN-211325,chery,arrizo5,1397,110300,6,automatic,minor_paint,isfahan,799
+KN-211326,kia,cerato,1394,143500,1,automatic,no_paint,,1097
+KN-211327,peugeot,206 ,1392,297600,12,manual,no_paint,karaj,287
+KN-211328,saipa,shahin,1402,,10,automatic,no_paint,isfahan,837
+KN-211329,ikco,dena,1395,119100,12,automatic,no_paint,tehran,500
+KN-211330,peugeot,405,1390,153700,5,manual,full_paint,karaj,209
+KN-211331,hyundai,elantra,1395,119800,,automatic,accident,karaj,861
+KN-211332,ikco,dena,1400,105000,9,manual,no_paint,isfahan,617
+KN-211333,mvm,x55,1400,65900,3,automatic,no_paint,tehran,1099
+KN-211334,peugeot,206,1403,2300,7,manual,no_paint,tehran,667
+KN-211335,kia,cerato,1394,254800,6,automatic,minor_paint,tehran,1033
+KN-211336,kia,cerato,1395,126500,3,automatic,accident,tabriz,888
+KN-211337,saipa,PRIDE,1396,216300,11,manual,no_paint,tehran,191
+KN-211338,chery,tiggo7,1401,44300,7,automatic,no_paint,isfahan,1721
+KN-211339,Peugeot,207,1401,38000,8,manual,,mashhad,672
+KN-211340,ikco,samand,1397,,4,manual,accident,tehran,268
+KN-211341,peugeot,206,1393,170700,9,manual,no_paint,tehran,353
+KN-211342,kia,sportage,1388,314800,5,automatic,full_paint,tabriz,864
+KN-211343, hyundai,tucson,1391,176100,10,automatic,accident,karaj,1121
+KN-211344,mvm,X22,1397,110800,,manual,no_paint,mashhad,500
+KN-211345,saipa,Pride,1391,332400,6,manual,no_paint,tehran,116
+KN-211346,ikco,samand,1400,50800,6,manual,full_paint,tehran,349
+KN-211347,kia,sportage,1395,61000,12,automatic,full_paint, karaj,1597
+KN-211348,saipa,shahin,1403,4900,,manual,no_paint,tabriz,786
+KN-211349,mvm,x55 ,1403,1500,,automatic,no_paint,tehran,1411
+KN-211350,peugeot,pars,1393,170400,3,manual,minor_paint,karaj,352
+KN-211351,chery,arrizo5,1403,2000,,automatic,,,1212
+KN-211352,Peugeot, 206,1403,2600,2,manual,minor_paint,karaj,588
+KN-211353,saipa,shahin,1400,40500,9,automatic,no_paint,ISFAHAN,705
+KN-211354,saipa,quick,1396,118700,6,manual,full_paint,tabriz,267
+KN-211355,saipa,pride,1399,76200,10,manual,minor_paint,mashhad ,215
+KN-211356,hyundai,TUCSON,1393,81600,6,automatic,,tehran,1701
+KN-211357,mvm,x22,1398,74500,6,automatic,no_paint, Tehran ,631
+KN-211358,mvm,x55,1400,60800,6,automatic,full_paint,tabriz,890
+KN-211359,saipa,tiba,1395,134900,8,manual,full_paint,mashhad,214
+KN-211360,Hyundai,elantra,1397,105500,7,automatic,no_paint,tehran,1293
+KN-211361,peugeot,206,1400,76000,10,manual,minor_paint,isfahan,479
+KN-211362,PEUGEOT,207,1399,71900,11,automatic,no_paint,mashhad,737
+KN-211363,chery,tiggo7,1399,72500,4,automatic,minor_paint,tabriz,1380
+KN-211364,kia,sportage,1397,75200,,automatic,no_paint,karaj,2055
+KN-211365,peugeot,206,1400,78200,11,automatic,no_paint,tehran,533
+KN-211366,saipa,shahin,1401,,12,automatic,no_paint,tehran,736
+KN-211367,ikco,dena,1399,80400,3,manual,,tehran,638
+KN-211368,ikco,dena,1403,900,6,automatic,minor_paint,tehran,856
+KN-211369,peugeot, 207 ,1396,98800,7,automatic,,isfahan,617
+KN-211370,Kia,sportage,1394,213800,2,automatic,no_paint,isfahan,1479
+KN-211371,chery, Tiggo7 ,1399,55300,4,automatic,no_paint,tehran,1540
+KN-211372,peugeot,206,1398,76000,3,automatic,full_paint,tehran,438
+KN-211373,peugeot,405,1395,155200,4,Manual,no_paint,tehran,328
+KN-211374,peugeot,405,1396,138900,5,manual,no_paint,tabriz,349
+KN-211375,peugeot,206,1400,86300,11,manual,minor_paint,TEHRAN,518
+KN-211376, peugeot,pars,1398,94700,7,manual,minor_paint,tehran,509
+KN-211377,peugeot,207,1399,56100,8,manual,accident,mashhad,518
+KN-211378,kia,cerato,1396,82100,3,automatic,no_paint,karaj,1370
+KN-211379,saipa,pride,1390,222900,7,manual,minor_paint,isfahan,121
+KN-211380, saipa,pride,1399,71800,3,manual,no_paint,tehran,231
+KN-211381,hyundai,elantra ,1397,64200,2,automatic,full_paint,tehran,1234
+KN-211382,peugeot,207,1400,37400,2,manual,full_paint,Tabriz,612
+KN-211383,renault ,sandero,1398,66300,7,automatic,no_paint,Isfahan,772
+KN-211384,saipa,tiba,1394,114700,2,manual,minor_paint,shiraz,246
+KN-211385,saipa,pride,1392,242400,9,manual,accident,tehran,118
+KN-211386,chery,tiggo7,1402,15100,5,automatic,minor_paint,tehran,1839
+KN-211387,ikco,samand,1396,102900,0,manual,full_paint,tabriz,246
+KN-211388,peugeot,207,1401,25300,9,manual,,shiraz,793
+KN-211389,peugeot,206,1392,288800,5,manual,full_paint,SHIRAZ,218
+KN-211390,mvm,x22,1401,30100,12,manual,minor_paint,mashhad,647
+KN-211391,peugeot,207,1397,55200,6,automatic,no_paint,karaj,675
+KN-211392,saipa,quick,1398,49600,12,manual,no_paint,tabriz,415
+KN-211393,saipa,pride,1390,213900,2,manual,full_paint,tehran,108
+KN-211394,hyundai,elantra,1390,342000,3,automatic,full_paint,tehran,550
+KN-211395,mvm,x22,1400,32700,12,manual,minor_paint,isfahan,575
+KN-211396,chery,tiggo7,1398,43800,9,automatic,minor_paint,tehran,1398
+KN-211397,saipa,pride,1399,,1,manual,minor_paint,karaj,246
+KN-211398,Saipa,pride,1398,67800,11,manual,accident,tehran,189
+KN-211399,saipa,shahin,1403,4000,2,manual,no_paint,mashhad,716
+KN-211400,peugeot,207,1403,800,,manual,no_paint,mashhad,1011
+KN-211401,peugeot,206,1391,245300,9,manual,, isfahan,258
+KN-211402,peugeot,pars,1396,217200,2,manual,full_paint,tehran,335
+KN-211403,peugeot ,pars,1402,15800,7,automatic,no_paint,tabriz,652
+KN-211404,Peugeot,206,1399,46800,12,manual,no_paint,MASHHAD,484
+KN-211405,ikco,dena,1397,74000,4,automatic,minor_paint,karaj,566
+KN-211406,peugeot,405,1399,84600,4,manual,no_paint,shiraz,397
+KN-211407,saipa,pride,1392,142300,,manual,no_paint,tehran,159
+KN-211408,renault,sandero,1395,167000,8,automatic,minor_paint,mashhad,489
+KN-211409,hyundai ,tucson,1397,61400,3,automatic,full_paint,isfahan,1829
+KN-211410,ikco,samand,1400,43600,12,manual,minor_paint,isfahan,405
+KN-211411,peugeot,206,1402,9500,7,manual,no_paint,shiraz,643
+KN-211412,Peugeot,206,1395,103500,,manual,minor_paint,shiraz,334
+KN-211413,ikco,dena,1395,169500,3,automatic,,tabriz,451
+KN-211414,ikco,samand,1398,80200,6,manual,minor_paint,tehran ,354
+KN-211415,peugeot,206,1398,135400,4,manual,full_paint,tehran,333
+KN-211416,saipa,pride,1392,252800,0,manual,full_paint,tehran,118
+KN-211417,peugeot, 206,1394,,9,manual,minor_paint,tehran,334
+KN-211418,peugeot ,405,1395,253800,2,manual,full_paint,mashhad,233
+KN-211419,saipa,tiba,1393,189400,9,manual,no_paint,tehran,228
+KN-211420,ikco,samand,1401,27200,9,manual,no_paint,tehran,504
+KN-211421, Ikco ,samand,1389,243600,5,manual,no_paint,tehran,218
+KN-211422,kia,sportage,1397,93100,12,automatic,full_paint,shiraz,1813
+KN-211423,saipa,tiba,1403,6700,11,manual,minor_paint,shiraz,404
+KN-211424,peugeot,207,1399,69800,12,automatic,no_paint,tehran,697
+KN-211425,ikco, Dena ,1403,100,,automatic,accident,tehran,656
+KN-211426,peugeot,206,1400,45400,,manual,accident,,425
+KN-211427,saipa,quick,1400,32300,8,manual,minor_paint,,433
+KN-211428,kia,sportage,1393,302400,9,automatic,minor_paint,tehran,1205
+KN-211429,peugeot,206,1401,32400,9,manual,minor_paint,tehran,558
+KN-211430,mvm,x22,1402,14200,8,Manual,no_paint,tehran,726
+KN-211431,peugeot,405,1396,103700,9,manual,minor_paint,tehran,352
+KN-211432,kia,sportage,1393,144400,12,automatic,minor_paint,shiraz,1399
+KN-211433,peugeot,206,1402,12000,6,manual,no_paint,tehran,555
+KN-211434,peugeot,206,1397,258800,12,manual,no_paint,shiraz,365
+KN-211435,saipa,quick,1402,11600,0,manual,accident,tabriz,398
+KN-211436,peugeot,405,1393,125600,1,manual,minor_paint,mashhad,272
+KN-211437,saipa,tiba,1392,115800,9,manual,accident,tehran,190
+KN-211438,peugeot,pars,1390,197600,5,manual,minor_paint,tehran,281
+KN-211439,peugeot,405,1390,168000,,manual,,karaj,201
+KN-211440,peugeot,pars,1396,69300,5,manual,no_paint,tehran,498
+KN-211441,peugeot,206,1394,157500,,manual,full_paint,tehran,285
+KN-211442,mvm,x55,1400,46300,12,automatic,no_paint,isfahan,1209
+KN-211443,saipa,pride,1397,,10,manual,full_paint,isfahan,183
+KN-211444,hyundai,tucson,1396,131600,,automatic,accident,tehran,1522
+KN-211445,ikco,runna,1398,74200,,manual,no_paint,tehran,375
+KN-211446,ikco,SAMAND,1400,66700,6,manual,accident,tehran,312
+KN-211447,peugeot,206,1393,105800,,manual,minor_paint,Isfahan,337
+KN-211448,ikco,samand,1398,80300,10,manual,full_paint,shiraz,325
+KN-211449,saipa,shahin,1402,12800,,automatic,minor_paint,mashhad,757
+KN-211450,peugeot,pars,1398,90900,1,manual,,tehran,441
+KN-211451,peugeot,207,1398,84100,0,manual,no_paint,tabriz,592
+KN-211452,saipa,pride,1389,424200,0,manual,accident,tabriz,76
+KN-211453,peugeot, pars,1395,,10,automatic,accident,tabriz,367
+KN-211454,peugeot,206,1389,192000,1,automatic,full_paint, shiraz,213
+KN-211455,peugeot,206,1392,102900,,manual,minor_paint,tehran,323
+KN-211456,peugeot,pars,1390,237100,,manual,no_paint,mashhad,309
+KN-211457,ikco,dena,1395,130400,10,automatic,full_paint,mashhad,414
+KN-211458,renault,sandero,1398,110800,,manual,minor_paint, tehran,587
+KN-211459,saipa,tiba,1397,78000,,manual,no_paint,shiraz,319
+KN-211460,saipa,quick,1403,0,5,Automatic,no_paint,karaj,558
+KN-211461,saipa,pride,1397,64700,12,manual,minor_paint,isfahan,225
+KN-211462,mvm,x55,1401,62100,4,automatic,no_paint,mashhad,1178
+KN-211463,toyota,corolla,1395,199800,3,automatic,minor_paint,mashhad,1185
+KN-211464,saipa,pride,1390,335900,7,manual,minor_paint,tehran,116
+KN-211465,renault,sandero,1396,133300,11,manual,minor_paint,tehran,533
+KN-211466, saipa,tiba,1402,15200,11,manual,full_paint,tabriz,332
+KN-211467,ikco,dena,1398,97900,12,automatic,accident,tehran,527
+KN-211468,peugeot,405,1398,60000,0,manual,accident,Mashhad,318
+KN-211469,peugeot,405,1396,117300,0,manual,no_paint,karaj,328
+KN-211470,hyundai,elantra,1393,116200,5,automatic,full_paint,tehran,787
+KN-211471, peugeot,405,1400,46800,0,manual,no_paint,tehran,459
+KN-211472,peugeot,405,1399,53100,10,manual,no_paint,tehran,452
+KN-211473,saipa,pride,1389,227700,9,manual,no_paint,isfahan,119
+KN-211474,saipa,tiba,1398,41900,5,manual,accident,tehran,283
+KN-211475,peugeot,405,1393,152100,1,manual,no_paint,tehran,294
+KN-211476,ikco,dena,1403,5500,6,automatic,no_paint,mashhad,891
+KN-211477,saipa,shahin,1403,900,5,manual,full_paint,isfahan,647
+KN-211478,toyota,corolla,1394,271200,,automatic,full_paint,tehran,869
+KN-211479,saipa,tiba,1394,191700,8,MANUAL,minor_paint,mashhad,217
+KN-211480,saipa,quick,1403,5700,,manual,no_paint,shiraz,556
+KN-211481,ikco,dena,1397,120800,0,manual,no_paint,tabriz,491
+KN-211482,mvm ,x22,1403,4800,4,manual,no_paint,tabriz,716
+KN-211483,saipa,tiba,1393,119500,4,manual,,tehran,243
+KN-211484,peugeot,pars,1396,91300,0,manual,accident, tabriz,370
+KN-211485,saipa,shahin,1402,14500,8,automatic,no_paint, tehran,812
+KN-211486,ikco,dena,1403,5500,7,manual,no_paint,tehran,780
+KN-211487,peugeot,pars,1401,24700,10,manual,accident,,523
+KN-211488,saipa,tiba,1397,93300,,manual,accident,tehran,240
+KN-211489,peugeot,206,1398,82900,11,manual,accident,Tehran,357
+KN-211490,peugeot,405,1398,61800,11,manual,accident,karaj,354
+KN-211491,kia,cerato,1397,131200,0,automatic,no_paint,tehran,1349
+KN-211492,saipa,pride,1397,80600,2,manual,,tehran,215
+KN-211493,saipa,quick,1401,23700,2,manual,no_paint,tehran,491
+KN-211494, renault,tondar,1398,77500,11,manual,accident,tabriz,370
+KN-211495,saipa,quick,1403,,4,manual,minor_paint, Tehran ,514
+KN-211496,saipa,quick,1399,90000,7,manual,minor_paint,tehran,386
+KN-211497,peugeot,206,1399,52700,,MANUAL,no_paint,tehran,502
+KN-211498,peugeot,405,1400,37500,9,manual,no_paint,tehran,496
+KN-211499,ikco,samand,1400,34000,8,manual,no_paint,isfahan,434
+KN-211500,peugeot,206,1389,163100,4,manual,minor_paint,isfahan,268
+KN-211501,saipa,pride,1393,233800,4,manual,minor_paint,tehran,134
+KN-211502,chery,tiggo7,1399,77300,0,automatic,minor_paint,karaj,1248
+KN-211503,saipa,shahin,1401,24100,10,automatic,no_paint,karaj,734
+KN-211504,saipa,tiba,1397,77700,5,manual,no_paint,mashhad,298
+KN-211505,saipa,tiba,1401,32700,5,manual,no_paint,tabriz,398
+KN-211506,renault,sandero,1396,113400,4,automatic,accident,mashhad,508
+KN-211507,renault,tondar,1397,47100,4,manual,no_paint,isfahan,440
+KN-211508,hyundai,elantra,1397,51800,,automatic,no_paint,tehran,1332
+KN-211509,saipa,shahin,1402,12500,0,manual,accident,karaj,512
+KN-211510,peugeot,pars,1401,55500,5,manual,minor_paint,tehran,547
+KN-211511,peugeot,405,1392,,11,manual,no_paint,karaj,296
+KN-211512,ikco,dena,1401,22700,0,manual,accident,mashhad,552
+KN-211513,peugeot,405,1394,181200,1,manual,full_paint, Tehran ,248
+KN-211514,peugeot,207,1400,39600,,manual,no_paint,KARAJ,705
+KN-211515,peugeot,pars,1402,,4,manual,no_paint,isfahan,681
+KN-211516, hyundai,tucson,1397,68600,11,automatic,minor_paint,karaj ,2140
+KN-211517,saipa,quick,1398,152100,9,automatic,,isfahan,322
+KN-211518,chery,arrizo5,1400,36100,9,automatic,no_paint,mashhad,1130
+KN-211519,peugeot,207,1398,72900,3,manual,no_paint,shiraz,582
+KN-211520,saipa,Tiba,1393,132000,2,manual,,tehran,221
+KN-211521, Peugeot ,pars,1403,1800,4,automatic,no_paint,tabriz,731
+KN-211522,hyundai,elantra,1389,200900,9,automatic,minor_paint,tehran,735
+KN-211523,ikco,runna,1399,71900,9,manual,no_paint,tehran,392
+KN-211524,renault,sandero,1397,63500,9,automatic,no_paint,karaj,694
+KN-211525,saipa,pride,1393,318900,9,manual,accident,tehran,103
+KN-211526,saipa,pride,1394,150000,7,manual,no_paint,tehran,175
+KN-211527,peugeot, 206 ,1389,257800,10,manual,,tehran,192
+KN-211528,saipa,pride,1396,105100,,manual,no_paint,ISFAHAN,202
+KN-211529, Saipa ,pride,1398,78500,10,manual,minor_paint,tabriz,209
+KN-211530,ikco,samand,1399,78400,10,manual,minor_paint,tabriz,380
+KN-211531,toyota,corolla,1391,207100,,automatic,full_paint,tehran,888
+KN-211532,HYUNDAI,tucson,1391,226500,9,automatic,full_paint,mashhad,1167
+KN-211533,peugeot,pars,1399,71200,9,manual,full_paint,tehran,481
+KN-211534,ikco,dena,1403,6300,9,manual,no_paint,,864
+KN-211535,saipa,pride,1394,173800,6,manual,minor_paint,mashhad,153
+KN-211536,kia,sportage,1397,60100,5,automatic,minor_paint,shiraz,1770
+KN-211537,ikco, samand,1398,45200,4,manual,no_paint,shiraz,410
+KN-211538,hyundai,elantra,1397,144900,8,automatic,full_paint,karaj,1061
+KN-211539,ikco,samand,1393,225100,7,manual ,minor_paint,tabriz,236
+KN-211540,saipa,shahin,1403,3900,8,manual,no_paint,isfahan,790
+KN-211541,toyota,corolla,1388,213700,0,automatic,accident,tehran,699
+KN-211542,IKCO,runna,1398,142400,12,manual,accident,tabriz,263
+KN-211543,peugeot,207,1398,108000,9, automatic,no_paint,tehran,681
+KN-211544,kia,sportage,1392,,10,automatic,,mashhad,1187
+KN-211545,peugeot,207,1403,,5,automatic,no_paint,tehran,889
+KN-211546,ikco,dena,1403,1000,6,automatic,minor_paint,mashhad,812
+KN-211547,saipa,quick,1401,20000,,automatic,no_paint,MASHHAD,515
+KN-211548,peugeot,207,1397,151500,,manual,no_paint,isfahan,535
+KN-211549,ikco ,dena,1400,,,automatic,full_paint,,687
+KN-211550,peugeot,206,1397,169200,0,manual,full_paint,tehran,304
+KN-211551,peugeot, 206 ,1390,174700,0,automatic,minor_paint,tehran,290
+KN-211552,saipa,tiba,1394,,1,manual ,accident,tehran,188
+KN-211553,saipa,quick,1398,,2,manual,full_paint,Tabriz,304
+KN-211554,mvm,x22,1396,71600,7,manual,,karaj,520
+KN-211555,peugeot,206,1399,49500,12,manual,minor_paint,tehran,526
+KN-211556,saipa,pride,1388,249900,5,manual,,tabriz,94
+KN-211557,saipa,shahin,1403,7700,10,manual,minor_paint,TEHRAN,866
+KN-211558, Mvm ,x55,1401,17000,8,automatic,,tehran,1258
+KN-211559,ikco,runna,1399,66800,6,manual,minor_paint,tabriz,368
+KN-211560,ikco,dena,1398,,4,manual,minor_paint,mashhad,509
+KN-211561,saipa,tiba,1399,,6,manual,no_paint,tehran,320
+KN-211562,saipa,pride,1395,,5,manual,no_paint,tehran,195
+KN-211563,toyota,camry,1393,212100,,automatic ,minor_paint,isfahan,1578
+KN-211564,peugeot,207,1399,56600,,manual,no_paint,tehran,682
+KN-211565,peugeot,206,1400,45800,4,automatic,no_paint,tehran,557
+KN-211566,peugeot,207,1403,300,5,automatic,no_paint,tehran,959
+KN-211567,RENAULT,tondar,1393,,2,manual,minor_paint,isfahan,311
+KN-211568,saipa,shahin,1403,5400,5,manual,no_paint,tehran,768
+KN-211569,peugeot,405,1400,73900,0,manual,minor_paint,tehran,450
+KN-211570,mvm,x22,1403,5100,,manual,no_paint,tabriz,764
+KN-211571,peugeot,206,1399,67500,6,manual,no_paint,isfahan,488
+KN-211572,mvm,x22,1402,20300,11,automatic,full_paint,shiraz,695
+KN-211573,saipa,shahin,1400,27800,8,manual,no_paint,tehran,724
+KN-211574,saipa,PRIDE,1397,106200,2,manual,,karaj,209
+KN-211575,peugeot,207,1400,79400,3,manual,no_paint,tehran,718
+KN-211576,peugeot, 207 ,1400,32000,12,automatic,no_paint,tabriz,777
+KN-211577,saipa,pride,1394,255700,,manual,minor_paint,mashhad,150
+KN-211578,saipa,shahin,1401,27400,7,manual,accident,shiraz,490
+KN-211579,ikco ,dena,1402,33000,3,automatic,minor_paint,tehran,833
+KN-211580,saipa,quick,1403,2400,9,automatic,accident,mashhad,475
+KN-211581,mvm,x55,1401,,2,automatic,minor_paint,mashhad,1042
+KN-211582,PEUGEOT,206,1390,199400,8,manual,minor_paint,tehran,259
+KN-211583,saipa,tiba,1402,28600,1,manual,minor_paint,tehran,354
+KN-211584,peugeot,207,1400,67400,3,manual,full_paint,isfahan,578
+KN-211585,peugeot,207,1400,,8,manual,no_paint,isfahan,694
+KN-211586,peugeot,207,1402,,12,automatic,,isfahan,827
+KN-211587,peugeot,207,1398,76000,7,automatic,accident,tehran,563
+KN-211588,ikco,samand,1400,68800,2,manual,no_paint,mashhad,370
+KN-211589,peugeot,206,1402,13700,4,manual,no_paint,karaj,640
+KN-211590,Peugeot,206,1390,231600,3,manual,full_paint,tehran,216
+KN-211591,peugeot,pars,1396,114000,8,automatic,no_paint,tehran,459
+KN-211592,saipa,quick,1398,93000,2,MANUAL,no_paint,ISFAHAN,358
+KN-211593,saipa,shahin,1401,21400,,automatic,accident,karaj,554
+KN-211594,ikco,runna,1398,127700,7,manual,accident,tehran,291
+KN-211595,kia,sportage,1392,130200,2,automatic,full_paint,tabriz,1236
+KN-211596,saipa,shahin,1401,22900,,automatic,no_paint,isfahan,774
+KN-211597,saipa,tiba,1396,68600,12,manual,minor_paint,tehran,283
+KN-211598,chery,tiggo7,1401,28000,11,automatic,no_paint,Karaj,1609
+KN-211599,saipa, quick,1399,158800,1,manual,minor_paint,isfahan,341
+KN-211600,peugeot,207,1398,85400,1,manual,minor_paint,tehran,626
+KN-211601,saipa,pride,1391,139800,1,manual,accident,tabriz,119
+KN-211602,ikco, Samand ,1390,170600,2,manual,minor_paint,shiraz,208
+KN-211603,peugeot,206,1398,49300,6,manual,accident,isfahan,343
+KN-211604,peugeot,207,1400,45700,7,automatic,no_paint,tabriz,738
+KN-211605,hyundai,elantra,1392,118700,8,automatic,minor_paint,TEHRAN,996
+KN-211606,saipa,pride,1394,212700,6,manual,full_paint,karaj,134
+KN-211607,saipa,tiba,1398,,8,manual,full_paint,karaj,277
+KN-211608,saipa,pride,1399,44700,6,manual,no_paint,tabriz,232
+KN-211609,peugeot,207,1398,152400,11,manual,minor_paint,tehran,579
+KN-211610,saipa,pride,1397,172400,3,manual,full_paint, Tehran ,177
+KN-211611,peugeot,207,1400,39900,4,automatic,no_paint,tehran,842
+KN-211612,ikco,runna,1399,97800,8,manual,full_paint,tehran ,372
+KN-211613,saipa,pride,1399,118100,,manual,no_paint,karaj,241
+KN-211614,peugeot,206,1395,95400,12,manual,no_paint,tehran,397
+KN-211615,saipa,pride,1398,143600,2,manual,accident,,158
+KN-211616,hyundai,elantra,1394,135000,1,automatic,minor_paint,tehran,1131
+KN-211617,saipa,pride,1390,182600,6,manual,minor_paint,tehran,135
+KN-211618,peugeot ,206,1395,170500,0,manual,full_paint,tehran,295
+KN-211619,saipa,tiba,1400,43700,9,manual,full_paint,tehran,307
+KN-211620,ikco,runna,1394,147500,,manual,no_paint,isfahan,317
+KN-211621,mvm,x55,1403,,10,automatic,minor_paint,tabriz,1566
+KN-211622,mvm,x22,1403,7600,,manual,no_paint,karaj,779
+KN-211623,kia,cerato,1393,233200,5,automatic,full_paint,tehran,838
+KN-211624,peugeot,pars,1394,267200,0,manual,no_paint,tehran,327
+KN-211625,saipa,pride,1396,217100,1,manual,minor_paint, tehran,170
+KN-211626, Saipa ,quick,1403,1700,5,manual,no_paint,tehran,524
+KN-211627,saipa,pride,1396,111000,12,manual,full_paint,SHIRAZ,170
+KN-211628,peugeot ,405,1400,50100,6,manual,minor_paint,karaj,418
+KN-211629,peugeot,206,1400,45000,4,automatic,,karaj,558
+KN-211630,saipa,quick,1401,31300,8,automatic,no_paint, Isfahan ,516
+KN-211631,peugeot,pars,1391,214000,0,manual,minor_paint,mashhad,258
+KN-211632,ikco,runna,1399,60500,1,manual,no_paint, Isfahan ,414
+KN-211633,ikco,dena,1397,126700,3,automatic,no_paint,tehran,603
+KN-211634, peugeot,207,1396,105800,0,automatic,,shiraz,506
+KN-211635,peugeot,207,1400,34400,3,automatic,minor_paint,tehran,787
+KN-211636,renault,sandero,1394,,5,manual,full_paint, Isfahan ,411
+KN-211637,saipa,pride ,1396,153900,5,manual,no_paint,tehran,211
+KN-211638,peugeot,206,1388,183300,0,manual,full_paint,karaj,207
+KN-211639,hyundai,tucson,1390,210400,4,automatic,full_paint,karaj,1018
+KN-211640,renault,sandero,1395,133800,8,manual,full_paint,tehran,522
+KN-211641,saipa,tiba,1396,85800,8,manual,accident,tehran,238
+KN-211642,hyundai,tucson,1388,173500,4,automatic,minor_paint,tehran,1130
+KN-211643,saipa,pride,1396,92900,8,manual,accident,mashhad,161
+KN-211644,ikco,dena,1397,130800,12,manual,full_paint,tehran,412
+KN-211645,ikco,runna,1397,98700,7,manual,no_paint,mashhad,338
+KN-211646,peugeot,405,1396,,2,manual,accident,Tehran,298
+KN-211647,ikco,dena,1403,2000,11,manual,,shiraz,884
+KN-211648,renault,tondar,1396,66700,,manual,accident,,308
+KN-211649,Peugeot,206,1395,127700,5,manual,full_paint,mashhad,308
+KN-211650,saipa,tiba,1389,239600,3,manual,accident,tehran,133
+KN-211651,peugeot,207,1402,18900,9,manual,,isfahan,706
+KN-211652,toyota,camry,1394,174500,3,automatic,minor_paint,tehran,1670
+KN-211653,saipa,shahin,1403,100,1,manual,no_paint,tehran,836
+KN-211654,saipa,quick,1401,36800,4,manual,accident,tehran,356
+KN-211655,ikco,samand,1396,,1,manual,no_paint, Tehran ,340
+KN-211656,Renault,sandero,1398,74700,,manual,minor_paint,tehran,663
+KN-211657,chery,arrizo5,1401,30200,,automatic,no_paint,karaj,1089
+KN-211658,saipa,tiba,1400,46200,4,manual,no_paint, tabriz,322
+KN-211659,saipa,tiba,1397,40100,5,manual,full_paint,tehran,283
+KN-211660, Saipa ,quick,1399,65600,1,manual ,no_paint,tehran,418
+KN-211661,peugeot,pars,1402,22800,6,manual,no_paint,tehran,666
+KN-211662,peugeot,206,1398,146200,11,automatic,no_paint,tehran,480
+KN-211663,peugeot,207,1400,115600,0,manual,minor_paint,tehran,632
+KN-211664,peugeot,206,1403,0,4,automatic,minor_paint,tehran,631
+KN-211665,saipa,shahin,1403,,9,manual,accident,tehran,613
+KN-211666,peugeot,207,1401,33000,9,automatic,no_paint,shiraz,790
+KN-211667,peugeot,405,1398,72200,12,manual,accident,TEHRAN,345
+KN-211668,peugeot,405,1400,86500,3,manual,full_paint,tehran,368
+KN-211669,renault,tondar,1396,103200,12,manual,minor_paint,tabriz,359
+KN-211670,RENAULT,sandero,1394,220200,7,automatic,no_paint,shiraz,555
+KN-211671,PEUGEOT,pars,1400,57200,7,manual,no_paint,tehran,617
+KN-211672,mvm,x22,1397,59300,,automatic,, Tabriz ,601
+KN-211673,chery,Tiggo7,1400,66500,5,automatic,no_paint,mashhad,1458
+KN-211674,saipa,quick,1401,47000,1,manual,minor_paint,shiraz,393
+KN-211675,saipa,pride,1397,137200,2,manual,minor_paint,tehran,230
+KN-211676, Saipa ,quick,1400,29100,,automatic,minor_paint,shiraz,489
+KN-211677,renault,tondar,1395,131200,8,manual,full_paint,tehran,309
+KN-211678,peugeot,206,1401,24900,, Manual ,no_paint,tabriz,608
+KN-211679,saipa,tiba,1400,36300,1,manual,accident,mashhad,267
+KN-211680,saipa,tiba,1403,7100,4,manual,minor_paint,shiraz,435
+KN-211681,saipa,pride,1399,71200,,manual,accident, Isfahan ,205
+KN-211682,hyundai,tucson,1395,249400,,automatic,full_paint,tabriz,1305
+KN-211683,toyota,corolla,1395,201300,,automatic,full_paint,tehran,1146
+KN-211684,peugeot,206,1401,24400,6,automatic,minor_paint,SHIRAZ,586
+KN-211685,SAIPA,pride,1399,75200,3,manual,no_paint,mashhad,246
+KN-211686,saipa,quick,1401,27200,3,manual,no_paint,isfahan,445
+KN-211687,peugeot, 405 ,1400,36300,10,manual,minor_paint,tabriz,438
+KN-211688,peugeot,206,1401,34300,10,manual,accident,karaj,440
+KN-211689,peugeot,pars,1395,,0,manual,minor_paint,tehran,401
+KN-211690,ikco,samand,1389,292000,11,manual,no_paint,tehran,188
+KN-211691, saipa,quick,1401,26000,5,manual,accident,TEHRAN,388
+KN-211692,TOYOTA,corolla,1393,95400,2,automatic,no_paint,mashhad,1238
+KN-211693,peugeot,207,1398,79700,8,manual,no_paint,mashhad,647
+KN-211694,peugeot,206,1395,113600,12,manual,no_paint, karaj,352
+KN-211695,saipa,pride,1395,136400,11,manual,no_paint,tehran,211
+KN-211696,renault,sandero,1397,54200,7,automatic,minor_paint,mashhad,636
+KN-211697, ikco,samand,1400,,2,manual,no_paint,shiraz,426
+KN-211698,chery,tiggo7,1403,1700,11,automatic,minor_paint,tabriz,1836
+KN-211699,ikco,samand,1395,109900,6,manual,minor_paint,tehran,282
+KN-211700,ikco,dena,1394,178400,12,automatic,accident,mashhad,382
+KN-211701,peugeot,206,1400,68200,5,manual,no_paint,tehran ,565
+KN-211702,peugeot,206,1398,,10,manual,full_paint,isfahan,416
+KN-211703,peugeot,405,1396,134500,3,manual,,mashhad,287
+KN-211704,peugeot,pars,1388,,10,manual,no_paint,shiraz,252
+KN-211705,toyota,corolla,1396,,10,automatic,,tehran,1263
+KN-211706,peugeot,pars,1398,55500,, manual,minor_paint,tehran,535
+KN-211707,peugeot,206,1400,46400,0,manual,,mashhad,483
+KN-211708,saipa,tiba,1400,29400,4,manual,full_paint,karaj,307
+KN-211709,peugeot,206,1401,,,manual,minor_paint,tehran,563
+KN-211710,ikco,samand,1397,79700,5,manual,minor_paint,tehran,362
+KN-211711,chery,arrizo5,1403,1800,8,automatic,accident,KARAJ,874
+KN-211712,kia,sportage,1391,350000,1,automatic,,tabriz,1025
+KN-211713,peugeot,206,1401,39600,11,manual,minor_paint,isfahan,553
+KN-211714,mvm,x55,1402,,4,automatic,full_paint,shiraz,1218
+KN-211715,ikco,Runna,1395,116700,8,manual,no_paint, Karaj ,326
+KN-211716,SAIPA, pride,1396,211500,6,manual,,tehran,180
+KN-211717,peugeot,pars,1398,115100,,manual,full_paint,tehran,431
+KN-211718,peugeot,pars,1394,338400,5,manual,full_paint,tabriz,252
+KN-211719,renault,tondar,1397,,9, manual,minor_paint,mashhad,396
+KN-211720,saipa,pride,1396,157600,2,manual,no_paint,tehran,186
+KN-211721,saipa ,pride,1389,410100,12,manual,full_paint,mashhad,91
+KN-211722, saipa,pride,1388,159400,1,manual,minor_paint,isfahan,123
+KN-211723,peugeot,405,1393,227300,5,manual,accident,tehran,210
+KN-211724,saipa,pride,1398,43100,,manual,accident,mashhad,196
+KN-211725,peugeot,pars,1402,,,manual,,tehran,633
+KN-211726,ikco,dena,1395,192100,2,manual,minor_paint,tabriz,463
+KN-211727,Kia,sportage,1397,77800,1,automatic,no_paint,,2272
+KN-211728, peugeot,405,1390,300300,,MANUAL,minor_paint,karaj,215
+KN-211729,ikco,runna,1401,47900,12,manual,minor_paint,tabriz,460
+KN-211730,saipa,pride,1391,112900,,manual,minor_paint,isfahan,154
+KN-211731,renault,tondar,1396,,2,manual,minor_paint,tehran,373
+KN-211732,SAIPA,quick,1403,600,,manual,no_paint,tabriz,514
+KN-211733,saipa,tiba,1396,178200,12,manual,minor_paint,isfahan ,253
+KN-211734,saipa,quick,1403,7600,12,manual,minor_paint,,545
+KN-211735,peugeot,405,1400,38900,,manual,minor_paint,tehran,451
+KN-211736, Saipa ,pride,1399,145000,10,manual,minor_paint,karaj,216
+KN-211737,peugeot,pars,1403,2900,6,manual,minor_paint,tehran,653
+KN-211738,renault,tondar,1395,190400,,manual,no_paint,mashhad,286
+KN-211739,renault,tondar,1396,113000,1,manual,minor_paint,mashhad,362
+KN-211740,Toyota,corolla,1397,73300,4,Automatic,no_paint,tabriz,1574
+KN-211741,mvm,x22,1400,45200,5,automatic,accident,mashhad,521
+KN-211742,saipa,pride,1397,77200,7,manual,no_paint,tehran,210
+KN-211743,renault,tondar,1401,38400,8,manual,no_paint,karaj,502
+KN-211744,saipa,tiba,1403,5400,9,manual,minor_paint,tehran,475
+KN-211745,ikco,dena,1402,18400,4,manual,minor_paint,Mashhad,637
+KN-211746,ikco,dena,1403,6700,12,manual,,mashhad,826
+KN-211747,chery,arrizo5,1403,6700,7,automatic,no_paint,tehran,1219
+KN-211748,hyundai,elantra,1397,72700,9,automatic,full_paint,mashhad,1082
+KN-211749,peugeot,206,1389,,9,manual,accident,shiraz,195
+KN-211750, Saipa ,quick,1400,31800,9,manual,minor_paint,karaj,408
+KN-211751,kia,sportage,1392,169900,,automatic,full_paint,shiraz,1158
+KN-211752,saipa,quick,1399,56300,3,manual,minor_paint,tehran,409
+KN-211753,toyota,camry,1395,177200,,automatic,no_paint,mashhad,1840
+KN-211754,peugeot,207,1403,,,automatic,full_paint,tehran,741
+KN-211755,toyota,camry,1396,,6,automatic,no_paint,tehran,2233
+KN-211756,saipa,tiba,1403,3200,5,manual,accident,tehran,306
+KN-211757,peugeot,405,1390,146800,8,manual,accident,karaj ,206
+KN-211758,kia,sportage,1388,357100,7,automatic,accident,tehran,794
+KN-211759,saipa ,pride,1395,144000,4,manual,no_paint,tabriz,196
+KN-211760,Saipa,tiba,1399,29500,0,manual,accident,tabriz,244
+KN-211761,Ikco,dena,1399,76600,,manual,no_paint,tehran,674
+KN-211762,peugeot,206,1402,16000,9,automatic,minor_paint,tehran,604
+KN-211763,chery,tiggo7,1403,2500,,automatic,no_paint,tehran,1786
+KN-211764,mvm,x22,1403,6500,7,manual,no_paint,mashhad,755
+KN-211765,saipa,tiba,1395,140300,,manual,accident,tehran,195
+KN-211766,ikco,samand,1400,38400,1,manual,minor_paint,karaj,392
+KN-211767,hyundai,elantra,1396,106800,4,automatic,,mashhad,1359
+KN-211768,ikco,samand,1401,28700,12,manual,no_paint,tehran,447
+KN-211769,ikco,dena,1399,55300,12,automatic,full_paint,tehran,587
+KN-211770,hyundai ,elantra,1395,99800,0,automatic,accident,tehran,963
+KN-211771,peugeot ,206,1397,96600,0,manual,full_paint,tehran,389
+KN-211772,peugeot ,pars,1398,,3,manual,minor_paint,mashhad,446
+KN-211773,ikco,samand,1400,31400,6,manual,minor_paint,karaj,404
+KN-211774,saipa,tiba,1398,71600,3,manual ,minor_paint,tehran,287
+KN-211775,kia,cerato,1397,137100,,automatic,no_paint,Tehran,1372
+KN-211776,saipa,tiba,1402,24000,5,manual,no_paint,isfahan,423
+KN-211777,saipa,pride,1394,137400,5,manual,minor_paint,mashhad,160
+KN-211778,PEUGEOT,207,1403,2800,6,manual,no_paint,karaj,834
+KN-211779,ikco,runna,1398,89700,5,manual,minor_paint,tehran,401
+KN-211780,saipa,pride,1398,67200,0,manual,no_paint,karaj ,224
+KN-211781,saipa,pride,1391,,9,manual,minor_paint,tehran,130
+KN-211782,chery,tiggo7,1402,10300,9,automatic,accident,tehran,1399
+KN-211783,saipa,pride,1399,40200,9,manual,full_paint,shiraz,211
+KN-211784,kia,cerato,1391,301400,8,automatic,no_paint,shiraz,740
+KN-211785,ikco,dena,1401,,1,manual,accident,shiraz,636
+KN-211786,peugeot,207,1399,104400,11,manual,full_paint,karaj,520
+KN-211787,saipa,shahin,1402,26200,,manual,,shiraz,703
+KN-211788,saipa,quick,1399,56800,6,manual,no_paint,tehran,419
+KN-211789,saipa, Pride ,1397,59300,11,manual,,mashhad,227
+KN-211790,ikco,runna,1400,67400,8,manual,minor_paint,tehran,427
+KN-211791,peugeot,pars,1401,53200,6,manual,accident,tehran,505
+KN-211792,saipa,quick,1397,94500,0,manual,minor_paint,tehran,392
+KN-211793,saipa,pride,1390,292800,0,manual,,,120
+KN-211794,peugeot,405,1395,193100,8,manual,minor_paint,tehran,279
+KN-211795,peugeot,206,1397,109400,11,manual,no_paint,mashhad,436
+KN-211796,peugeot, 206 ,1393,,,manual,full_paint,isfahan,257
+KN-211797,hyundai,tucson,1388,270100,1,automatic,no_paint,tabriz,940
+KN-211798,saipa,shahin,1401,23000,1,automatic,,mashhad,761
+KN-211799,peugeot,206,1390,168600,1,manual,full_paint,karaj,226
+KN-211800,saipa,tiba,1402,16700,,manual,no_paint,tehran,421
+KN-211801,saipa,shahin,1401,27700,8,automatic,no_paint,karaj,769
+KN-211802,peugeot,pars,1400,107800,12,manual,no_paint,tabriz,535
+KN-211803,saipa,pride,1398,146000,1,manual,minor_paint, tehran,200
+KN-211804,saipa,pride,1392,131900,10,manual,accident,tehran,132
+KN-211805,saipa,pride,1394,120500,3,manual,no_paint,tehran,182
+KN-211806,saipa,quick,1401,32200,7,manual,no_paint,tehran,493
+KN-211807,peugeot,pars,1394,110300,12,manual,no_paint,karaj,418
+KN-211808,saipa,pride,1398,82500,2,manual,minor_paint,mashhad,201
+KN-211809,HYUNDAI,elantra,1396,76900,10,automatic,full_paint,karaj,1045
+KN-211810,renault,tondar,1395,117400,12,manual,full_paint,tehran,294
+KN-211811,peugeot,405,1392,140700,,manual,no_paint,mashhad,268
+KN-211812,peugeot,pars,1399,67300,12,manual,minor_paint,mashhad,532
+KN-211813,peugeot,pars,1399,137700,5,manual,accident,,402
+KN-211814,peugeot,pars,1400,,1,manual,no_paint,tehran,567
+KN-211815,ikco,runna,1398,,6,manual,,karaj,404
+KN-211816,peugeot,206,1394,87000,11,manual,no_paint,isfahan,375
+KN-211817,saipa,tiba,1403,6800,,manual,no_paint,tehran,462
+KN-211818,mvm,x22,1401,,2,manual,minor_paint,karaj,688
+KN-211819,saipa,pride,1389,450000,0,manual,minor_paint,karaj,92
+KN-211820, Saipa ,shahin,1402,10700,4,automatic,full_paint,mashhad,678
+KN-211821,hyundai,elantra,1396,65800,3,automatic,full_paint,tehran,1176
+KN-211822,ikco ,samand,1396,136400,11,manual,no_paint,mashhad,285
+KN-211823,saipa,pride,1394,226000,0,manual,minor_paint,mashhad,151
+KN-211824,saipa,pride,1396,93100,6,manual,no_paint,tehran,198
+KN-211825,saipa,pride,1399,42200,,manual,minor_paint,tabriz,236
+KN-211826,Toyota, corolla,1394,172800,3,automatic,minor_paint,karaj,1152
+KN-211827,peugeot,206,1394,132900,3,manual,accident,tehran,293
+KN-211828,saipa,tiba,1398,47200,5,manual,no_paint,mashhad,305
+KN-211829,renault,tondar,1401,23500,7,manual,no_paint,tehran,573
+KN-211830,mvm,x22,1403,5000,0,manual,,mashhad ,789
+KN-211831,saipa,pride,1391,125100,5,manual,minor_paint,shiraz,154
+KN-211832,hyundai,tucson,1394,197300,,automatic,,tehran,1319
+KN-211833,peugeot,207,1401,,9,automatic,no_paint,tehran,947
+KN-211834,Peugeot,207,1401,46700,,manual,minor_paint,tehran,732
+KN-211835,peugeot,PARS,1401,39000,,manual,no_paint,tehran,641
+KN-211836,mvm,x55,1401,15600,6,automatic,no_paint,TABRIZ,1223
+KN-211837,peugeot,206,1402,10500,0,manual,no_paint,tehran,635
+KN-211838,peugeot,405,1390,267700,7,manual,no_paint,tabriz,213
+KN-211839,ikco,samand,1398,,,manual,,tabriz,275
+KN-211840,ikco,samand,1391,234300,3,manual,minor_paint,tehran,190
+KN-211841,toyota,camry,1391,142600,11,automatic,no_paint,tehran,1738
+KN-211842,saipa,quick,1403,7700,3,automatic,no_paint,mashhad,559
+KN-211843,saipa,tiba,1391,,8,manual,full_paint,tehran,157
+KN-211844,saipa,tiba,1389,169900,10,manual,full_paint,isfahan,137
+KN-211845,IKCO,runna,1397,65700,5,manual,,tehran,374
+KN-211846,peugeot,206,1393,78500,2,manual,full_paint,mashhad,278
+KN-211847,ikco,dena,1398,68900,6,manual,full_paint,tehran,524
+KN-211848,chery,arrizo5 ,1399,55300,10,automatic,,tehran,801
+KN-211849,peugeot,206,1396,96800,8,manual,full_paint,isfahan,365
+KN-211850,peugeot,pars,1396,151100,1,manual,no_paint,shiraz,398
+KN-211851,kia,cerato,1395,199800,6,automatic,no_paint,karaj,977
+KN-211852,chery,arrizo5,1397,95300,12,automatic,minor_paint,tabriz,698
+KN-211853,saipa,shahin,1403,6300,12,manual,no_paint,tehran,747
+KN-211854,hyundai,tucson,1395,132200,1,automatic,minor_paint,tabriz,1680
+KN-211855,peugeot,206,1399,60200,7,manual,no_paint,isfahan,483
+KN-211856,peugeot,206,1403,7400,12,manual,minor_paint,KARAJ,578
+KN-211857,ikco,dena,1398,57000,2,manual,no_paint,tehran,608
+KN-211858,ikco,samand,1393,74100,,manual,full_paint,isfahan,244
+KN-211859,peugeot,207,1402,,4,manual,full_paint,tabriz ,761
+KN-211860, renault,tondar,1395,127200,8,manual,full_paint,tehran,307
+KN-211861,Saipa,pride,1399,61500,0,manual,no_paint,tabriz,240
+KN-211862,saipa,quick,1402,14100,0,automatic,no_paint,tehran,515
+KN-211863,chery,tiggo7,1402,34400,,automatic,no_paint,tehran,1754
+KN-211864,saipa,quick,1399,98500,8,manual,no_paint,,398
+KN-211865,peugeot,405,1398,40100,8,manual,minor_paint,karaj,375
+KN-211866,saipa,tiba,1392,166400,11,manual,accident,tehran,174
+KN-211867,ikco ,runna,1401,51100,10,manual,full_paint, Tehran ,416
+KN-211868, Hyundai ,tucson,1394,,9,automatic,,mashhad,1384
+KN-211869,renault,tondar,1401,25300,11,manual,no_paint,ISFAHAN,518
+KN-211870,chery,tiggo7,1403,7000,1,automatic,no_paint,tehran,1946
+KN-211871,saipa,pride,1388,253300,,manual,minor_paint,shiraz,108
+KN-211872,saipa,tiba,1399,123700,11,manual,full_paint,karaj,275
+KN-211873,ikco,dena,1400,54300,0,manual,minor_paint,tehran,649
+KN-211874,chery,tiggo7,1403,4500,,automatic,no_paint,tehran,1924
+KN-211875,chery,arrizo5,1397,56600,10,automatic,,Tabriz,817
+KN-211876,ikco,dena,1402,10800,7,manual,no_paint, Karaj ,740
+KN-211877,ikco,runna,1396,126400,1,manual,minor_paint,tabriz,307
+KN-211878,saipa,pride,1395,101300,10,manual,no_paint,tehran,190
+KN-211879,ikco,dena,1401,23800,12,manual,no_paint, karaj,722
+KN-211880,hyundai,elantra,1396,87800,7,automatic,full_paint,tabriz,1016
+KN-211881,ikco,runna,1394,166400,10,manual,minor_paint,tehran,286
+KN-211882,saipa,pride,1393,129000,3,manual,minor_paint,karaj,166
+KN-211883,IKCO,dena,1402,23400,4,manual,no_paint,tehran,752
+KN-211884,saipa,pride,1395,87700,7,manual,no_paint, mashhad,198
+KN-211885,ikco,samand,1401,27200,,manual,minor_paint,tehran,415
+KN-211886,ikco,dena,1396,,8,automatic,full_paint,tehran,466
+KN-211887,renault,sandero,1397,103100,5,automatic,no_paint,tehran,683
+KN-211888,peugeot,206,1400,57000,8,manual,full_paint,tehran,466
+KN-211889,mvm,x22,1399,43500,11,manual,no_paint,tehran,648
+KN-211890,peugeot , pars,1394,116200,12,automatic,minor_paint,mashhad,392
+KN-211891,ikco,runna,1400,41900,12,manual,no_paint,,462
+KN-211892,ikco,dena,1402,,6,manual,minor_paint,tehran,672
+KN-211893,kia,cerato,1390,284000,3,automatic,minor_paint,tabriz,749
+KN-211894,peugeot,pars,1388,329200,6, Manual ,full_paint,isfahan,194
+KN-211895,ikco,samand,1393,160900,10,manual,minor_paint,Tehran,238
+KN-211896,peugeot,207,1400,16100,0,manual,minor_paint,tehran,708
+KN-211897,renault,sandero,1397,149600,5,automatic,full_paint,isfahan,538
+KN-211898,peugeot,405,1391,99800,4,manual,minor_paint,tehran,260
+KN-211899,saipa,pride,1390,132200,,manual,minor_paint,tehran,130
+KN-211900,peugeot,405,1394,256800,12,manual,full_paint,mashhad,249
+KN-211901,ikco ,runna,1398,108900,0,manual,full_paint,tehran,317
+KN-211902,kia,cerato,1395,141900,9,automatic,minor_paint,tehran,1114
+KN-211903, Mvm ,x22,1397,181600,12,automatic,minor_paint,mashhad,500
+KN-211904,saipa,tiba,1402,,3,manual,no_paint,karaj,415
+KN-211905,saipa,shahin,1400,49300,6,automatic,no_paint,,680
+KN-211906,peugeot,405,1392,150300,,manual,accident,mashhad,200
+KN-211907,peugeot,pars,1390,250300,6,manual,minor_paint,karaj,251
+KN-211908,saipa,quick,1403,6500,11,manual,minor_paint,tehran,514
+KN-211909,peugeot,405,1394,101000,0,manual,minor_paint,tehran,306
+KN-211910,PEUGEOT,207,1403,1300,5,manual,minor_paint,mashhad,870
+KN-211911,renault,tondar,1400,66300,10,MANUAL,no_paint,isfahan,461
+KN-211912,kia,cerato,1397,114800,,Automatic,no_paint,tehran ,1362
+KN-211913,peugeot,405,1389,288300,11,manual,,tabriz,195
+KN-211914,peugeot,207,1399,29200,2,manual,no_paint,tehran,695
+KN-211915,ikco,samand,1394,91600,11,manual,no_paint,,297
+KN-211916,peugeot,405,1388,225200,9,manual,accident,tehran,176
+KN-211917,kia,cerato,1391,368600,0,automatic,accident,shiraz,570
+KN-211918,ikco,dena,1402,11700,8,manual,no_paint,isfahan,807
+KN-211919,saipa,pride,1399,70700,3,manual,minor_paint,tehran,217
+KN-211920,peugeot,207,1397,42600,6,automatic,no_paint,mashhad,727
+KN-211921,PEUGEOT,206,1389,282800,9,manual,no_paint,tehran,237
+KN-211922,peugeot,pars,1402,10400,5,manual,no_paint,tehran,676
+KN-211923, renault,sandero,1398,91000,,manual,no_paint,mashhad,729
+KN-211924,saipa,pride,1397,103900,8,manual,minor_paint,shiraz,198
+KN-211925,saipa,pride,1390,384300,11,manual,full_paint,mashhad,87
+KN-211926, Saipa ,shahin,1403,7100,0,automatic,,tehran,767
+KN-211927,renault,tondar,1400,66700,12,manual,no_paint,tehran,485
+KN-211928,ikco,Samand,1401,25900,,manual,full_paint,mashhad,368
+KN-211929,hyundai,tucson,1390,111200,0,automatic,no_paint,Isfahan,1335
+KN-211930,ikco,runna,1397,85000,0,manual,minor_paint,tehran,373
+KN-211931,saipa,pride,1392,111200,4,manual,minor_paint,tehran,165
+KN-211932,saipa,pride,1399,30800,,manual,accident,karaj,173
+KN-211933,saipa, Tiba ,1394,165600,3,manual,,karaj,172
+KN-211934,toyota,camry,1392,144700,1,automatic,no_paint,tehran,1689
+KN-211935,peugeot,206,1399,79800,,automatic,no_paint,shiraz,505
+KN-211936,saipa,tiba,1403,4300,0,manual,accident,tehran,364
+KN-211937,hyundai,tucson,1391,209900,10,automatic,,karaj,1305
+KN-211938,SAIPA,pride,1396,201000,10,manual,minor_paint,tehran,178
+KN-211939,peugeot,pars,1401,27400,6,manual,minor_paint,karaj,548
+KN-211940,peugeot,pars,1397,106400,9,manual,no_paint,shiraz,466
+KN-211941,saipa,shahin,1403,,11,automatic,minor_paint,mashhad,778
+KN-211942,peugeot,207,1398,,5,manual,minor_paint,tehran,555
+KN-211943,Peugeot,PARS,1388,266700,11,manual,no_paint,isfahan,248
+KN-211944,peugeot,405,1390,,4,manual,full_paint,tehran,202
+KN-211945,mvm,x22,1402,15500,4,manual,minor_paint,Karaj,647
+KN-211946,peugeot,206,1399,97100,,manual,minor_paint,karaj,476
+KN-211947,renault,tondar,1390,196500,7,manual,full_paint,tabriz,240
+KN-211948,saipa,quick,1399,62800,12, manual,,Tehran,402
+KN-211949,ikco ,samand,1394,160300,4,manual,no_paint,tabriz ,277
+KN-211950,hyundai,elantra,1390,,11,automatic,minor_paint,tehran,736
+KN-211951,ikco,samand,1399,79000,7,manual,minor_paint,,370
+KN-211952,saipa,tiba,1402,30900,2,manual,,karaj,343
+KN-211953,renault,tondar,1390,159100,2,manual,minor_paint,tehran,257
+KN-211954,ikco,samand,1394,132500,0,manual,minor_paint,mashhad,248
+KN-211955,saipa,tiba,1394,165600,2,manual,minor_paint,shiraz,218
+KN-211956,renault,sandero,1396,98900,2,automatic,no_paint,tehran,648
+KN-211957,chery,arrizo5,1402,13000,,automatic,,isfahan,828
+KN-211958,ikco,samand,1396,72100,0,manual,,tehran,321
+KN-211959,chery,tiggo7,1400,30000,7,automatic,no_paint,tehran,1532
+KN-211960,hyundai,elantra,1390,198000,10,automatic,full_paint,tehran,690
+KN-211961,peugeot,pars,1401,22000,,manual,accident,tehran,536
+KN-211962,hyundai, elantra,1397,107300,8,automatic,minor_paint,tehran,1400
+KN-211963,saipa,pride,1392,113400,0,manual,full_paint,tehran,145
+KN-211964, Saipa , Shahin ,1403,,2,automatic,minor_paint,tehran,822
+KN-211965,peugeot,206,1398,135100,,manual,minor_paint,karaj,407
+KN-211966, saipa,pride,1399,129400,1,manual,no_paint,tabriz,203
+KN-211967,saipa,pride,1397,149400,6,manual,full_paint,tehran,175
+KN-211968,saipa,quick,1402,13500,,manual,no_paint,tehran,488
+KN-211969,peugeot,206,1395,106900,11,manual,minor_paint,karaj,383
+KN-211970,chery,arrizo5,1402,32200,9,AUTOMATIC,no_paint,tehran,1199
+KN-211971,saipa,pride,1399,119900,9,manual,no_paint,tehran,224
+KN-211972,peugeot,405,1399,32000,6,manual,no_paint,tehran,494
+KN-211973,saipa,shahin,1403,6700,8,manual,no_paint,shiraz,809
+KN-211974,peugeot,207,1401,29600,8,manual,accident,tehran,613
+KN-211975,peugeot,pars,1398,60500,4,manual,no_paint,tehran,543
+KN-211976,peugeot,pars,1397,79800,5,manual,no_paint,mashhad,476
+KN-211977,saipa,tiba,1397,110900,11,MANUAL,minor_paint, Mashhad ,302
+KN-211978,saipa,pride,1389,450000,5,manual,full_paint,tehran,86
+KN-211979,saipa,quick,1399,128400,9,manual,no_paint,mashhad,383
+KN-211980,saipa,pride,1392,363300,10,manual,no_paint,tehran,120
+KN-211981,saipa,quick,1397,92700,4,automatic,accident,mashhad,290
+KN-211982,renault,tondar,1398,48300,4,manual,no_paint,,456
+KN-211983,saipa,pride,1395,75400,5,manual,no_paint,mashhad,191
+KN-211984,Saipa,tiba,1398,83200,3,manual,minor_paint,Shiraz,295
+KN-211985,PEUGEOT,207,1396,134200,9,automatic,minor_paint,isfahan,537
+KN-211986,ikco,dena,1402,17600,2,manual,full_paint,shiraz,606
+KN-211987,peugeot,206,1398,83300,10,manual,minor_paint,mashhad,449
+KN-211988,ikco,samand,1399,51800,2,manual,no_paint,tabriz,409
+KN-211989,peugeot ,206,1391,195900,2,automatic,full_paint,shiraz,245
+KN-211990,peugeot,207,1396,101600,1,manual,, karaj,388
+KN-211991, toyota,corolla,1391,239500,5,automatic,minor_paint,isfahan,908
+KN-211992,kia,CERATO,1394,212700,7,automatic,accident,,840
+KN-211993,mvm,x22,1402,17400,8,manual,no_paint,mashhad,708
+KN-211994,peugeot,405,1391,133000,5,manual,full_paint,tehran ,222
+KN-211995,saipa,pride,1399,56400,9,manual,minor_paint,karaj,239
+KN-211996,peugeot,206,1392,150400,10,manual,full_paint,shiraz,278
+KN-211997,peugeot,207,1400,63800,12,automatic,minor_paint,shiraz,732
+KN-211998,saipa,pride,1389,244900,6,manual,accident,karaj,98
+KN-211999,peugeot,206,1393,177400,0,manual,no_paint,mashhad,287
+KN-212000,peugeot, 207,1403,1700,4,manual,no_paint,isfahan ,893
+KN-212001,Ikco,dena,1399,35700,,manual,accident,tehran,547
+KN-212002,mvm,x55,1402,14800,3,automatic,minor_paint,tehran,1254
+KN-212003,ikco,dena,1393,172200,0,manual,full_paint,tabriz,301
+KN-212004,ikco,runna,1399,82700,0,manual,accident,tabriz,324
+KN-212005,mvm,x22,1399,47000,5,automatic,full_paint, tehran,560
+KN-212006,peugeot,405,1398,70000,9,manual,full_paint,tehran,362
+KN-212007,ikco,runna,1399,56800,0,manual,accident,isfahan,318
+KN-212008,ikco,samand,1400,65600,9,manual,no_paint,tabriz,390
+KN-212009,peugeot ,207,1401,37800,0,manual,minor_paint,tehran,786
+KN-212010,peugeot,405,1390,192900,,manual,no_paint,shiraz,239
+KN-212011,saipa,quick,1402,11500,2,manual,no_paint,tehran,485
+KN-212012,peugeot ,206,1395,132300,5,manual,minor_paint,karaj,350
+KN-212013,saipa,pride,1391,104800,12,manual,no_paint,tehran,159
+KN-212014,ikco,samand,1401,24300,0,manual,full_paint,shiraz,335
+KN-212015,renault,tondar,1394,,6,manual,minor_paint,shiraz,274
+KN-212016,PEUGEOT,206,1397,108400,8,manual,minor_paint,tehran,403
+KN-212017,kia,cerato,1395,102600,6,automatic,minor_paint,shiraz,1194
+KN-212018,peugeot,pars,1393,108300,0,manual,accident,tehran,293
+KN-212019,chery,arrizo5,1400,47500,7,automatic,minor_paint,tabriz,1013
+KN-212020,saipa,pride,1397,124800,8,manual,,TEHRAN,221
+KN-212021,chery,arrizo5,1397,102900,7,automatic,minor_paint,Shiraz,899
+KN-212022,peugeot,405,1389,238800,,manual,full_paint,tabriz,187
+KN-212023,chery,tiggo7,1403,7400,3,automatic,full_paint,mashhad,1660
+KN-212024,peugeot,405,1394,164700,5,manual,,mashhad ,263
+KN-212025,toyota,corolla,1392,336000,10,automatic,accident,tehran,751
+KN-212026,peugeot,pars,1394,177500,7,manual,minor_paint,Tehran,345
+KN-212027,kia,Cerato,1396,101300,7,automatic,full_paint,tabriz,1134
+KN-212028,saipa ,quick,1397,73500,9,manual,accident,tabriz,289
+KN-212029,hyundai,tucson,1397,95700,3,automatic,minor_paint,isfahan,2025
+KN-212030,toyota,corolla,1393,221400,9,automatic,accident,isfahan,839
+KN-212031,peugeot,pars,1400,48000,0,manual,full_paint,isfahan,478
+KN-212032,ikco,samand,1394,203600,11,manual,minor_paint,isfahan,240
+KN-212033,ikco,dena,1400,76900,3,manual,no_paint,,598
+KN-212034,hyundai,tucson,1397,96700,4,automatic,full_paint,mashhad,1758
+KN-212035,kia,sportage,1389,184800,0,automatic,minor_paint,tehran,1060
+KN-212036,renault,tondar,1397,125300,9,manual,no_paint,tehran,434
+KN-212037,ikco,runna,1399,74600,8,manual,minor_paint,tehran,414
+KN-212038,saipa,tiba,1401,,0,manual,full_paint,tehran,327
+KN-212039,Peugeot,207,1401,20900,,manual,minor_paint,shiraz,687
+KN-212040, chery,arrizo5,1400,38700,7,automatic,no_paint,shiraz,997
+KN-212041,ikco,samand,1401,36800,5,manual,no_paint,shiraz,428
+KN-212042,ikco,samand,1391,140500,7,manual ,minor_paint,tehran,234
+KN-212043,mvm,x22,1403,2900,,manual,minor_paint,karaj,684
+KN-212044,peugeot,206,1400,,0,manual,minor_paint,tabriz,477
+KN-212045,peugeot,405,1399,31700,5,manual,,mashhad,431
+KN-212046,peugeot,207,1397,85900,0,manual,no_paint,tehran,613
+KN-212047,saipa,tiba,1395,147100,2,manual,,tehran,234
+KN-212048,peugeot,PARS,1401,26400,9,manual,minor_paint,isfahan,588
+KN-212049,kia,cerato,1389,260700,6,automatic,minor_paint,tabriz,713
+KN-212050,ikco,samand,1400,31500,4,manual,no_paint,tehran,447
+KN-212051,ikco,samand,1397,109000,7,manual,minor_paint,Mashhad,286
+KN-212052,mvm,x22,1397,137400,1,automatic,minor_paint,mashhad,475
+KN-212053,renault,tondar,1398,76000,9,manual,accident,tehran,351
+KN-212054,peugeot,pars,1402,21000,11,manual,no_paint,tehran,641
+KN-212055,peugeot,207,1401,31900,4,manual,full_paint,tehran,610
+KN-212056,saipa,SHAHIN,1402,17600,0,manual,minor_paint,isfahan,751
+KN-212057, saipa, shahin,1403,7400,3,automatic,no_paint,isfahan,841
+KN-212058,peugeot,405,1399,,,manual,full_paint, tehran,383
+KN-212059, ikco,samand,1390,136900,11,manual,full_paint,mashhad,191
+KN-212060,peugeot,pars,1401,21900,10,manual,accident,isfahan,515
+KN-212061,peugeot, 207 ,1402,17600,3,automatic,no_paint, Isfahan ,942
+KN-212062,hyundai,elantra,1396,97900,3,automatic,no_paint,karaj,1166
+KN-212063,saipa,quick,1402,20200,,manual,no_paint,mashhad ,515
+KN-212064,peugeot,pars,1400,39300,3,manual,no_paint,isfahan,558
+KN-212065,peugeot,405,1398,53900,10,manual,no_paint,,408
+KN-212066,saipa,pride,1388,297700,7,manual,minor_paint,shiraz,100
+KN-212067,peugeot,206,1398,119500,8,manual,full_paint,mashhad,396
+KN-212068,renault,sandero,1396,52100,,automatic,full_paint,,622
+KN-212069,peugeot,405,1388,200100,,manual,minor_paint,tabriz,204
+KN-212070,peugeot,pars,1396,164500,,manual,minor_paint,tehran,372
+KN-212071,saipa,pride,1391,,12,manual,no_paint,tehran,110
+KN-212072,saipa,shahin,1402,11200,1,automatic,no_paint, tehran,724
+KN-212073,saipa,quick,1399,85500,,manual,minor_paint,mashhad,334
+KN-212074,ikco,runna,1397,92400,3,manual,minor_paint,isfahan,343
+KN-212075,peugeot,206,1397,95600,12,manual,minor_paint,mashhad,433
+KN-212076,mvm,x55,1399,44100,1,automatic,no_paint,karaj,1118
+KN-212077,saipa,quick,1403,6400,5,manual,no_paint,tehran,498
+KN-212078,peugeot,206,1402,19200,,manual,no_paint,tabriz,613
+KN-212079,peugeot,405,1396,79800,1,manual,no_paint,karaj,368
+KN-212080,toyota,camry,1392,233100,,automatic,accident,isfahan,1307
+KN-212081,saipa,TIBA,1398,137300,11,manual,no_paint,tehran,325
+KN-212082,kia ,sportage,1397,139400,3,automatic,no_paint,karaj,1900
+KN-212083,hyundai,elantra,1388,450000,10,automatic,minor_paint,karaj,487
+KN-212084,chery,arrizo5,1401,32600,8,automatic,accident,tehran,811
+KN-212085,peugeot,pars,1403,7000,5,manual,minor_paint,tehran,702
+KN-212086,peugeot,207,1403,7100,11,automatic,no_paint,Isfahan,995
+KN-212087,hyundai,tucson,1396,128500,0,automatic,minor_paint,mashhad,1710
+KN-212088,chery,arrizo5,1401,49000,8,automatic,no_paint,tehran,1064
+KN-212089,peugeot,206,1399,92900,,automatic,minor_paint,karaj,465
+KN-212090,kia,sportage,1392,125500,,automatic,full_paint,tehran,1375
+KN-212091,peugeot,206,1397,88400,8,manual,no_paint,shiraz,454
+KN-212092,peugeot,207,1402,14800,9,manual,minor_paint,tabriz,721
+KN-212093,saipa,pride,1392,213100,7,manual,full_paint,tehran,137
+KN-212094,renault ,sandero,1394,128600,2,automatic,full_paint,karaj,470
+KN-212095,ikco,runna,1397,98000,7,manual,no_paint,isfahan,380
+KN-212096,peugeot,pars,1399,71100,9,automatic,no_paint,shiraz,635
+KN-212097,SAIPA,tiba,1396,145000,1,manual,minor_paint,tabriz,244
+KN-212098,saipa,shahin,1403,3300,,manual,no_paint,tabriz,795
+KN-212099,peugeot,206,1395,165400,,manual,no_paint,tabriz,363
+KN-212100,peugeot,pars,1396,88400,5,manual,no_paint,tehran,414
+KN-212101,peugeot,pars,1395,143500,9,manual,minor_paint,shiraz,360
+KN-212102,peugeot,405,1400,76500,,manual,,tehran,436
+KN-212103,saipa,tiba,1390,192800,11,manual,full_paint,tehran,173
+KN-212104,peugeot,pars,1394,163500,4,manual,no_paint,karaj,373
+KN-212105,saipa,quick,1399,36800,6,manual,full_paint, Tabriz ,361
+KN-212106,peugeot, 206 ,1398,,,manual,minor_paint,karaj,435
+KN-212107,peugeot,pars,1401,30700,,manual,no_paint,tehran,626
+KN-212108,Peugeot,pars,1402,6700,3,manual,minor_paint,isfahan,618
+KN-212109,renault,tondar,1398,103600,9,manual,minor_paint,isfahan,396
+KN-212110,RENAULT,sandero,1398,47000,,automatic,no_paint,isfahan,737
+KN-212111,peugeot,405,1393,105600,4,manual,accident,tabriz,215
+KN-212112, Saipa ,quick,1403,5800,2,manual,no_paint, tabriz,534
+KN-212113,chery,tiggo7,1403,5100,5,automatic,no_paint,tehran,1892
+KN-212114,mvm,x55,1402,14500,11,automatic,,mashhad,1284
+KN-212115,peugeot,206,1400,70400,1,automatic,no_paint,tehran,603
+KN-212116,saipa,quick,1403,5000,12,automatic,minor_paint,tehran,554
+KN-212117,peugeot,207,1402,10100,10,manual,full_paint,isfahan,836
+KN-212118,hyundai,tucson,1391,196100,5,automatic,minor_paint,tehran,1230
+KN-212119,hyundai,tucson,1395,383400,,automatic,no_paint,tehran,1369
+KN-212120,peugeot,206,1397,90900,2,automatic,no_paint,tabriz,517
+KN-212121,peugeot,207,1401,38600,7,manual,no_paint,mashhad,674
+KN-212122,kia,cerato,1390,190200,3,automatic,minor_paint,tabriz,789
+KN-212123,saipa,pride,1398,68100,7,manual,no_paint, tehran,245
+KN-212124,kia,sportage,1390,153500,11,automatic,minor_paint,tabriz,1260
+KN-212125,peugeot,206,1390,169700,,manual,minor_paint, tehran,261
+KN-212126,ikco,dena,1403,2700,9,automatic,minor_paint,shiraz,811
+KN-212127,renault, Sandero ,1394,106700,2,automatic,minor_paint,shiraz,550
+KN-212128,peugeot,pars,1400,34700,1,manual,no_paint,tehran,619
+KN-212129,peugeot,pars,1402,19000,0,manual,minor_paint,Tehran,650
+KN-212130,ikco, Runna ,1400,63800,7,manual,full_paint,tehran,393
+KN-212131,saipa,tiba,1393,280100,9,manual,minor_paint,tehran,180
+KN-212132,peugeot,206,1396,88600,8,manual,minor_paint, Tehran ,417
+KN-212133,mvm,x22,1403,3500,7,manual,minor_paint,tabriz,680
+KN-212134,kia,sportage,1397,142700,10,automatic,no_paint,mashhad,1881
+KN-212135,peugeot,pars,1402,14200,2,manual,accident,Karaj,494
+KN-212136,saipa,quick,1401,21200,4,manual,no_paint, tabriz,461
+KN-212137,Peugeot,206,1403,1000,12,Manual,no_paint,tabriz,621
+KN-212138,ikco,samand,1393,181400,9,MANUAL,full_paint,tehran,233
+KN-212139,peugeot,pars,1399,,10,manual,no_paint,tabriz,512
+KN-212140,toyota,camry,1392,,12,automatic,full_paint,MASHHAD,1330
+KN-212141,saipa,tiba,1400,50800,,manual,no_paint,Shiraz,310
+KN-212142,peugeot,pars,1401,24200,7,manual,no_paint,isfahan,608
+KN-212143,toyota,camry,1397,97900,1,automatic,no_paint,tehran,2300
+KN-212144,ikco,runna,1396,123600,11,manual,full_paint,isfahan,289
+KN-212145,saipa,Pride,1396,116300,2,manual,,shiraz,206
+KN-212146,renault,tondar,1398,123700,0,manual,minor_paint,Tehran,367
+KN-212147,peugeot,206,1392,163500,11,manual,full_paint,tehran,275
+KN-212148, ikco,runna,1400,42300,11,manual,no_paint,mashhad,473
+KN-212149,ikco,samand,1396,132000,9,manual,,shiraz,241
+KN-212150,saipa,shahin,1400,17400,,manual,,mashhad,639
+KN-212151,peugeot,pars,1395,186100,6,manual,accident,mashhad,330
+KN-212152,toyota,corolla,1397,65600,11,automatic,no_paint,tehran,1697
+KN-212153,saipa,pride,1392,,,manual,full_paint,mashhad,116
+KN-212154,hyundai,tucson,1397,89600,8,automatic,no_paint,tehran,1907
+KN-212155,peugeot,405,1391,98400,12,manual,no_paint,mashhad,264
+KN-212156,peugeot,207,1401,23800,10,manual,accident,tehran,628
+KN-212157,ikco,samand,1395,85300,7,manual,minor_paint,mashhad,301
+KN-212158,saipa,pride,1393,112200,12,manual,full_paint,isfahan,150
+KN-212159,peugeot,207,1403,4000,0,automatic,no_paint,karaj,914
+KN-212160,saipa,quick,1402,13300,8,automatic,no_paint,isfahan,556
+KN-212161,toyota,camry,1396,,11,automatic,minor_paint,,1924
+KN-212162,hyundai,tucson,1397,98700,6,automatic,minor_paint,tehran,1964
+KN-212163,peugeot,206,1392,287800,8,manual,no_paint,mashhad,259
+KN-212164,mvm,x22,1400,46400,2,manual,minor_paint,mashhad,573
+KN-212165,hyundai,elantra,1397,52500,0,automatic,minor_paint,isfahan,1395
+KN-212166,saipa,tiba,1401,29700,,manual,no_paint,karaj,372
+KN-212167,peugeot,206,1401,73600,7,manual,minor_paint,tabriz,534
+KN-212168,saipa,quick,1397,91100,,manual,no_paint,shiraz,340
+KN-212169,toyota,camry,1393,335800,3,automatic,accident,mashhad,1083
+KN-212170,renault,tondar,1394,147400,0,manual,minor_paint,isfahan,310
+KN-212171,saipa,pride,1396,89800,9,manual,no_paint,tehran,200
+KN-212172,ikco,dena,1403,5300,6,manual,no_paint,tehran,896
+KN-212173,renault,tondar,1398,103100,,manual,minor_paint,isfahan,377
+KN-212174,chery,arrizo5,1402,15500,2,automatic,no_paint,tehran,1074
+KN-212175,ikco,samand,1391,267800,9,manual,minor_paint,tehran,198
+KN-212176,mvm,x22,1402,13800,10,manual,no_paint,shiraz,681
+KN-212177,peugeot,206 ,1401,,2,automatic,accident,tehran,459
+KN-212178,hyundai,elantra,1395,64000,11,automatic,full_paint,tehran,1118
+KN-212179,peugeot,206,1403,3800,11,manual,no_paint,karaj,639
+KN-212180,saipa,pride,1394,206800,7,manual,no_paint,tehran,163
+KN-212181,ikco,samand,1398,108600,5,manual,,isfahan,373
+KN-212182,saipa,tiba,1395,107800,11,manual ,minor_paint,,245
+KN-212183,renault,tondar,1397,63200,0,automatic,accident,karaj,341
+KN-212184,peugeot,207,1400,42200,10,automatic,no_paint,tehran,757
+KN-212185,saipa,pride,1395,115200,6,manual,full_paint,shiraz,154
+KN-212186,toyota,corolla,1396,156700,11,Automatic,accident,tabriz,1056
+KN-212187,ikco,runna,1393,110300,12,manual,accident,tehran,226
+KN-212188,saipa,pride,1390,,,manual,accident,tehran,120
+KN-212189,saipa,shahin,1403,2000,3,automatic,minor_paint,ISFAHAN,816
+KN-212190,peugeot,207,1398,116500,,automatic,full_paint,tehran,576
+KN-212191,kia,cerato,1394,148600,0,automatic,no_paint,tabriz,1163
+KN-212192,saipa, Pride ,1399,93600,1,manual,full_paint,tehran,192
+KN-212193,peugeot,206,1389,231900,10,automatic,full_paint,karaj,223
+KN-212194,saipa,shahin,1403,5400,2,automatic,no_paint,tehran,800
+KN-212195,ikco,samand,1400,36100,5,manual,no_paint,karaj ,398
+KN-212196,hyundai,tucson,1391,150000,,automatic,no_paint,shiraz,1449
+KN-212197,chery, arrizo5,1400,81600,2,automatic,no_paint,karaj,876
+KN-212198,ikco,runna,1396,95900,6,manual,no_paint,mashhad,353
+KN-212199,saipa,pride,1390,369700,,manual,minor_paint,tehran,101
+KN-212200,ikco,dena,1397,64800,6,manual,no_paint,shiraz,566
+KN-212201,mvm,x55,1398,75400,3,automatic,minor_paint,isfahan,983
+KN-212202,renault,sandero,1396,154900,12,manual,minor_paint,TEHRAN,560
+KN-212203,saipa,shahin,1401,27400,3,manual,no_paint,tabriz,612
+KN-212204,saipa,shahin,1400,43700,4,automatic,minor_paint,tabriz,599
+KN-212205,saipa,shahin,1403,500,,manual,no_paint,karaj,791
+KN-212206,peugeot ,207,1401,25200,2,automatic,no_paint,tabriz,804
+KN-212207,mvm,x55,1403,4200,8,automatic,minor_paint,tabriz ,1331
+KN-212208,peugeot,405,1395,108400,8,manual,minor_paint,Tehran,309
+KN-212209,mvm,x22,1401,21500,,manual,full_paint,karaj,576
+KN-212210,peugeot,206,1403,6800,,manual,no_paint,tehran,628
+KN-212211,chery,arrizo5,1401,23900,,automatic,minor_paint,tabriz,954
+KN-212212,peugeot,206,1393,198700,9,manual,full_paint,tehran,266
+KN-212213,peugeot,206,1396,47800,5, Manual ,minor_paint,tabriz,405
+KN-212214,toyota,corolla,1388,270100,4,automatic,,mashhad,648
+KN-212215,peugeot,pars,1396,120000,0,manual,minor_paint,mashhad,400
+KN-212216, mvm,x22,1403,7800,9,manual,full_paint, Tehran ,622
+KN-212217,peugeot,206,1398,94600,3,manual,full_paint,shiraz,345
+KN-212218,ikco,dena,1403,4900,,manual,no_paint,tehran,877
+KN-212219,saipa,tiba,1394,131200,,manual,no_paint,tehran,262
+KN-212220,ikco,samand,1398,112600,11,manual,full_paint,mashhad,323
+KN-212221,chery,arrizo5,1400,40600,3,Automatic,minor_paint,shiraz,957
+KN-212222,kia ,sportage,1392,231600,3,automatic,no_paint,tabriz,1124
+KN-212223, Mvm ,x55,1403,700,,automatic,no_paint,tehran,1623
+KN-212224,saipa,shahin,1400,34300,,automatic,full_paint,mashhad,569
+KN-212225,peugeot,207,1396,158800,,automatic,no_paint,karaj,571
+KN-212226,kia,sportage,1394,70200,8,automatic,minor_paint,tehran,1690
+KN-212227,peugeot,207,1400,49800,4,manual,no_paint,tehran,820
+KN-212228,peugeot,206,1397,220000,,automatic,minor_paint, tehran,384
+KN-212229,saipa,pride,1394,133600,0,MANUAL,accident,mashhad,144
+KN-212230,saipa, Shahin ,1403,7900,,manual,full_paint, isfahan,663
+KN-212231,RENAULT,sandero,1396,188900,6,automatic,minor_paint,Tehran,571
+KN-212232,ikco,dena,1394,172800,6,automatic,accident,tehran,405
+KN-212233,saipa,shahin,1401,32600,9,automatic,no_paint,shiraz,671
+KN-212234,renault,Tondar,1393,85700,5,manual,minor_paint,tehran,322
+KN-212235,mvm,x22,1403,4400,,manual,no_paint,karaj,765
+KN-212236,ikco,samand,1395,163700,8,manual,no_paint,tehran,290
+KN-212237,ikco,dena,1399,174500,11,manual,no_paint,isfahan,589
+KN-212238,peugeot,207,1403,4500,10,manual,minor_paint,tabriz,905
+KN-212239,toyota ,corolla,1392,180200,8,automatic,minor_paint,karaj,1164
+KN-212240,kia,sportage,1391,190000,9,automatic,no_paint,tehran,1308
+KN-212241,peugeot,207,1399,79600,4,automatic,minor_paint,shiraz,684
+KN-212242,peugeot,206,1392,223700,,automatic,full_paint, Tabriz ,266
+KN-212243,peugeot,206,1389,,6,manual,full_paint,karaj,212
+KN-212244,chery,arrizo5,1402,14500,2,automatic,no_paint,isfahan,1124
+KN-212245,saipa,quick,1402,21500,7,automatic,minor_paint,isfahan,489
+KN-212246,saipa, shahin,1401,32500,,automatic,no_paint,tehran,769
+KN-212247,saipa,quick,1402,16600,5,manual,minor_paint,isfahan,442
+KN-212248,renault,sandero,1398,43400,6,automatic,full_paint,tehran,650
+KN-212249,ikco,runna,1401,22300,4,manual,,mashhad,490
+KN-212250,peugeot,405,1396,109600,11,manual,no_paint,tehran,356
+KN-212251,ikco,dena,1402,21900,10,automatic,,shiraz,815
+KN-212252,peugeot,405,1393,142300,2,manual,no_paint,isfahan,317
+KN-212253,ikco,samand,1391,296800,1,manual,accident,isfahan,164
+KN-212254,toyota,corolla,1391,137800,5,automatic,accident,karaj,812
+KN-212255,ikco,samand,1401,18700,8,manual,full_paint,tehran,361
+KN-212256,peugeot,pars,1399,79800,5,manual,no_paint,,506
+KN-212257,peugeot,207,1399,43900,11,manual,no_paint,isfahan,692
+KN-212258,renault,sandero,1398,94200,3,automatic,no_paint,tehran,720
+KN-212259, Peugeot ,206,1403,3700,6,manual,minor_paint,isfahan,552
+KN-212260,toyota,COROLLA,1393,183800,5,automatic,minor_paint,tabriz,1027
+KN-212261,ikco,dena,1402,26400,,manual,no_paint,tehran,768
+KN-212262,toyota,corolla,1391,135000,2,automatic,no_paint,karaj,1024
+KN-212263,renault,tondar,1401,26200,3,manual,minor_paint,karaj,501
+KN-212264,peugeot,207,1396,61200,8,manual,full_paint,tehran ,504
+KN-212265,toyota,corolla,1396,74000,5,automatic,minor_paint,shiraz,1268
+KN-212266,peugeot,206,1400,51600,12,manual,accident,isfahan,417
+KN-212267, saipa,pride,1399,49500,6,manual,no_paint,tabriz,267
+KN-212268,saipa,quick,1400,79100,0,automatic,full_paint,tehran,376
+KN-212269,ikco ,dena,1403,5800,1,automatic,no_paint,tabriz,872
+KN-212270,saipa,pride,1397,100900,5,manual,no_paint,tabriz,202
+KN-212271,peugeot,206,1401,22800,6,manual,minor_paint,shiraz,518
+KN-212272,MVM,x22,1403,1800,9,Automatic,minor_paint,shiraz,855
+KN-212273,saipa,quick,1400,82600,,manual,full_paint,karaj,322
+KN-212274,peugeot,206,1394,131200,,manual,accident, Karaj ,252
+KN-212275,peugeot,206,1400,65300,6,manual,minor_paint,tabriz,477
+KN-212276,saipa,tiba,1395,123100,9,manual,no_paint,tehran,253
+KN-212277,IKCO,dena,1403,6500,11,manual,full_paint,mashhad,676
+KN-212278,peugeot,405,1395,73200,3,manual,accident,tehran,281
+KN-212279,peugeot,405,1400,,,manual,full_paint,karaj,351
+KN-212280,peugeot,pars,1399,,7,automatic,no_paint,mashhad,639
+KN-212281,hyundai,tucson,1389,,5,automatic,accident,tehran,969
+KN-212282,peugeot,207,1396,138200,5,automatic,minor_paint,shiraz,542
+KN-212283,peugeot,405,1392,160000,5,manual,no_paint,shiraz,269
+KN-212284,hyundai,elantra,1397,106200,1,automatic,accident,,995
+KN-212285,peugeot,206,1402,17600,7,manual,no_paint,tehran,518
+KN-212286,chery,arrizo5,1397,58100,3,automatic,minor_paint,shiraz,755
+KN-212287,ikco,runna,1400,60000,,manual,accident,tehran,325
+KN-212288,mvm, x22,1399,37200,2,automatic,accident,tehran,534
+KN-212289,mvm,x22,1402,,9,manual,full_paint,tehran,622
+KN-212290,peugeot,pars,1401,,5,automatic,no_paint,tabriz,666
+KN-212291,peugeot,206,1403,5700,6,manual,no_paint,tehran,732
+KN-212292,mvm,x55,1400,54000,,automatic ,minor_paint,mashhad,1097
+KN-212293,saipa,pride,1396,94200,4,manual,full_paint,tehran,170
+KN-212294,peugeot,PARS,1400,60800,11,manual,no_paint,tehran,553
+KN-212295,Peugeot,pars,1391,237900,6,manual,no_paint,,296
+KN-212296,kia,sportage,1390,332700,12,automatic,no_paint,isfahan,1063
+KN-212297,hyundai,elantra,1389,264200,1,automatic,minor_paint,tehran,674
+KN-212298,saipa,tiba,1401,46200,8,manual,no_paint,tabriz,405
+KN-212299,peugeot,206,1396,59400,,manual,no_paint,tehran,419
+KN-212300,peugeot,405,1399,66200,2,manual,no_paint,tehran,417
+KN-212301,peugeot,207,1399,,2,manual,full_paint,tehran,590
+KN-212302,ikco,runna,1397,41800,9,manual,no_paint,mashhad,398
+KN-212303,chery,arrizo5,1403,2500,,automatic,no_paint,tehran,1096
+KN-212304,saipa,quick,1397,61000,2,manual,no_paint,mashhad,359
+KN-212305,mvm,x22,1403,1400,6,automatic,no_paint,tehran,812
+KN-212306,saipa, Quick ,1399,80300,10,manual,no_paint,shiraz,391
+KN-212307,ikco,dena,1398,70200,0,manual,full_paint,tehran,536
+KN-212308,saipa,quick,1401,26300,,manual,no_paint,isfahan,494
+KN-212309,peugeot,206,1401,23200,,manual,minor_paint,mashhad,533
+KN-212310,saipa,shahin,1403,5900,7,automatic,no_paint,tabriz,876
+KN-212311,saipa,tiba,1401,,2,manual,minor_paint,,359
+KN-212312,saipa,tiba,1403,7800,8,manual,accident, tabriz,327
+KN-212313,kia,cerato,1396,99300,,automatic,no_paint,karaj,1436
+KN-212314,saipa,quick,1403,2100,0,manual,no_paint,shiraz,548
+KN-212315,peugeot,pars,1400,58100,4,manual,no_paint,tehran,549
+KN-212316,mvm, x22,1402,7900,3,manual,no_paint,tabriz,645
+KN-212317,saipa,pride,1392,257000,0,manual ,no_paint,tehran,142
+KN-212318,ikco,runna,1401,26800,,manual,no_paint,shiraz,498
+KN-212319,peugeot,pars,1392,146800,2,manual,minor_paint,isfahan,318
+KN-212320, Saipa ,pride,1399,55800,,manual,no_paint,karaj,217
+KN-212321,ikco,dena,1398,85700,9,manual,minor_paint,tehran,581
+KN-212322,mvm,x22,1400,45800,3,manual,full_paint,MASHHAD,454
+KN-212323,saipa,shahin,1402,13500,12,manual,full_paint,shiraz,664
+KN-212324,kia ,cerato,1397,216700,,automatic,full_paint,mashhad,1049
+KN-212325,renault, Sandero ,1396,107200,,automatic,no_paint,tehran,683
+KN-212326,SAIPA,pride,1394,132800,4,manual,minor_paint,mashhad,165
+KN-212327,ikco,runna,1400,45400,12,manual,no_paint,mashhad,437
+KN-212328,peugeot,206,1389,303200,2,manual,accident,isfahan,175
+KN-212329,peugeot,pars,1403,3400,9,manual,no_paint,tehran,691
+KN-212330,ikco,samand,1401,46800,,manual,no_paint,mashhad ,442
+KN-212331,peugeot,pars,1399,51100,4,manual,no_paint,karaj,515
+KN-212332,peugeot,pars,1398,42700,,manual,minor_paint,shiraz,540
+KN-212333,saipa,tiba,1399,80500,8,manual ,accident,karaj,271
+KN-212334,hyundai,tucson,1396,145100,2,automatic,accident,tehran,1523
+KN-212335, Renault ,tondar,1396,139100,11,manual,minor_paint, Mashhad ,334
+KN-212336,ikco,dena,1402,10200,4,automatic,minor_paint, Tabriz ,760
+KN-212337,saipa,tiba ,1398,74600,,manual,full_paint,mashhad,244
+KN-212338,renault,sandero,1396,86500,3,manual,no_paint, mashhad,608
+KN-212339,saipa,pride,1396,92200,9,manual,no_paint,karaj,202
+KN-212340,mvm,x22,1402,15000,9,automatic,no_paint,tehran,766
+KN-212341,ikco,dena,1398,75300,11,automatic,full_paint,tehran,543
+KN-212342,saipa,Quick,1402,11300,0,manual,full_paint,tehran,409
+KN-212343,chery,arrizo5,1400,55700,9, automatic,no_paint,tehran,1034
+KN-212344,toyota,corolla,1395,57800,4,automatic,full_paint,tabriz,1227
+KN-212345,kia,cerato,1394,118600,1,automatic,accident,tehran,864
+KN-212346,saipa,pride,1398,141100,2,manual,full_paint,tabriz,184
+KN-212347,Mvm,x22,1401,20000,0,manual,no_paint,isfahan,709
+KN-212348,peugeot,206,1394,137300,,manual,no_paint,tehran,381
+KN-212349,chery,tiggo7,1403,900,1,automatic,,tehran,1758
+KN-212350,peugeot,206,1403,3600,,manual,no_paint,tehran,639
+KN-212351,peugeot,207,1402,9100,4, manual,accident,mashhad,635
+KN-212352,peugeot,405,1394,147000,,manual,full_paint,tehran,275
+KN-212353,peugeot,206,1389,325600,2,manual ,no_paint,tehran,216
+KN-212354,peugeot,206,1402,16000,1,manual,no_paint,isfahan,565
+KN-212355,peugeot,207,1401,17500,8,manual,no_paint,mashhad,727
+KN-212356,renault,sandero,1398,92200,2,automatic,full_paint,shiraz,598
+KN-212357,peugeot,206,1394,181600,4,manual,minor_paint,Tabriz,358
+KN-212358,saipa,shahin,1400,54000,0,manual,accident,isfahan,511
+KN-212359,saipa,pride,1399,70400,6,manual,no_paint,tehran,243
+KN-212360,hyundai,elantra,1393,205500,5,automatic,minor_paint,SHIRAZ,922
+KN-212361,peugeot,206,1400,53000,9,Manual,no_paint,tehran,538
+KN-212362,saipa,pride,1395,60700,4,manual,minor_paint,isfahan,221
+KN-212363,peugeot,pars,1398,90700,,manual,no_paint,tehran,536
+KN-212364,PEUGEOT,206,1399,45900,0,manual,no_paint,mashhad,509
+KN-212365,Mvm,x55,1403,3000,11,automatic,no_paint,isfahan,1421
+KN-212366,HYUNDAI,elantra,1396,115600,5,automatic,accident,tabriz,868
+KN-212367,peugeot,206,1398,95200,2,manual,no_paint,isfahan,460
+KN-212368,kia,cerato,1391,113600,7,automatic,no_paint,tabriz,1018
+KN-212369,saipa,pride,1392,84300,8,manual,accident,tehran,136
+KN-212370,ikco,runna,1395,144500,8,manual,full_paint,tehran,279
+KN-212371,renault,sandero,1398,133300,5,manual,minor_paint, tehran,622
+KN-212372,mvm,x55,1403,2000,1,automatic,accident,tabriz,1062
+KN-212373,saipa,quick,1400,72500,9,manual,no_paint,mashhad,439
+KN-212374,saipa,shahin,1400,66300,0,manual,accident,mashhad,485
+KN-212375,peugeot,207,1399,,,manual,no_paint,tehran,625
+KN-212376,ikco,runna,1400,29900,9,manual,full_paint,tehran,393
+KN-212377,peugeot,405,1397,108400,8,manual,,shiraz,325
+KN-212378,ikco,runna,1399,85100,6,manual,full_paint,,335
+KN-212379,peugeot,405,1397,110500,,manual,no_paint,tehran,380
+KN-212380,mvm,x22,1401,36600,4,automatic,minor_paint,tehran,729
+KN-212381,ikco,samand,1399,,10,manual,no_paint,isfahan,427
+KN-212382,ikco,dena,1398,42800,9,manual,no_paint,karaj,671
+KN-212383,saipa,quick,1399,44900,1,automatic,no_paint,karaj,415
+KN-212384,saipa,pride,1395,96200,,manual,no_paint,mashhad,187
+KN-212385,renault,sandero,1395,184100,10,manual,no_paint,tehran,520
+KN-212386,peugeot,206,1403,5400,1,manual,no_paint,isfahan,641
+KN-212387,peugeot,pars,1403,4500,7,manual,no_paint,Tehran,720
+KN-212388,saipa,tiba,1401,31300,11,MANUAL,minor_paint, tehran,331
+KN-212389,chery,tiggo7,1398,114500,10,automatic,minor_paint,mashhad,1137
+KN-212390,saipa,tiba,1403,5400,6,manual,minor_paint,tehran ,425
+KN-212391,peugeot,pars,1399,122400,,manual,minor_paint,tehran,467
+KN-212392,peugeot,pars,1400,47000,5,manual,minor_paint, tehran,602
+KN-212393,peugeot,pars,1401,32700,6,manual,minor_paint,mashhad,568
+KN-212394,peugeot,pars,1398,90000,3,automatic,accident,tehran,419
+KN-212395,peugeot,206,1388,158100,12,automatic,minor_paint,tabriz,268
+KN-212396,peugeot ,207,1398,69300,5,automatic,minor_paint,TEHRAN,634
+KN-212397,ikco,dena,1399,96300,,manual,full_paint,tehran,532
+KN-212398,peugeot,pars,1400,27500,7,manual,accident,isfahan,455
+KN-212399,chery,tiggo7,1399,27900,3,automatic,no_paint,,1552
+KN-212400,peugeot,pars,1402,22300,1,manual,no_paint,isfahan,669
+KN-212401,renault,tondar,1399,96900,0,manual,,tehran,406
+KN-212402,peugeot ,pars,1392,,,manual,minor_paint,tabriz,311
+KN-212403,ikco,samand,1398,95600,1,manual,minor_paint,tehran,360
+KN-212404,chery,tiggo7,1400,60200,7,automatic,no_paint,isfahan,1688
+KN-212405,kia,Sportage,1392,142600,4,automatic,accident,tabriz,1167
+KN-212406,ikco,dena,1403,6100,6,manual,no_paint,tehran,864
+KN-212407,saipa,pride,1398,72800,4,manual,minor_paint,tehran,230
+KN-212408,peugeot,207,1402,10500,6,manual,,tehran,893
+KN-212409,ikco,samand,1397,85700,0,manual,no_paint,karaj,316
+KN-212410,saipa,tiba,1401,23200,,manual,full_paint,tabriz,338
+KN-212411,saipa,tiba,1396,,2, Manual ,minor_paint,tehran,222
+KN-212412,peugeot,206,1402,16700,0,manual,minor_paint,tehran,576
+KN-212413,peugeot,pars,1390,181200,12,manual,no_paint,tehran,324
+KN-212414,peugeot,206,1388,121700,,manual,minor_paint,tehran,277
+KN-212415, ikco,samand,1392,,1,MANUAL,full_paint,shiraz,180
+KN-212416, Chery ,arrizo5,1403,,12,automatic,accident,tehran,1013
+KN-212417,kia,sportage,1397,,,automatic,full_paint,mashhad,1543
+KN-212418,saipa,shahin,1400,36600,,automatic,no_paint,tabriz,687
+KN-212419,peugeot,207,1396,51500,6,manual,no_paint,mashhad,529
+KN-212420,saipa,pride,1389,213700,4,manual,accident,mashhad,93
+KN-212421,saipa,quick,1402,19000,7,manual,, isfahan,448
+KN-212422,chery,tiggo7,1399,101100,4,automatic,minor_paint,tehran,1440
+KN-212423,ikco,samand,1397,127300,8,manual,no_paint,shiraz,334
+KN-212424,kia,cerato,1396,92200,5,automatic,no_paint,tabriz,1206
+KN-212425,saipa,pride,1394,93000,2,manual,minor_paint,tabriz,183
+KN-212426,peugeot,207,1402,12500,9,manual,minor_paint,tehran,830
+KN-212427,renault,sandero,1398,81700,4,manual,full_paint,tabriz,551
+KN-212428,saipa,quick,1396,159100,3,automatic,minor_paint,tehran,307
+KN-212429,peugeot,207,1396,67300,,automatic,minor_paint,karaj,567
+KN-212430,peugeot,405,1398,121600,9,manual,no_paint,tabriz,361
+KN-212431, peugeot,pars,1398,51200,6,manual,minor_paint,shiraz,459
+KN-212432,peugeot,206,1400,24900,4,manual,no_paint,TEHRAN,504
+KN-212433,saipa,shahin,1401,13600,11,automatic,no_paint, tehran,798
+KN-212434,peugeot,206,1399,54000,,manual,,mashhad,496
+KN-212435,chery,tiggo7,1398,77900,2,automatic,full_paint,tehran,1108
+KN-212436,IKCO,dena,1403,1500,2,automatic,no_paint,,862
+KN-212437,ikco,samand,1396,107700,10,manual,minor_paint,ISFAHAN,323
+KN-212438,peugeot,207,1402,9000,5,manual,minor_paint,tehran,822
+KN-212439,saipa,pride,1399,70400,6,manual,minor_paint,tehran ,236
+KN-212440,MVM,x22,1401,51800,1,manual,minor_paint,tabriz,614
+KN-212441,renault,tondar,1394,,1,automatic,full_paint, tehran,320
+KN-212442,mvm,x22,1401,44700,6,manual,no_paint,tehran,614
+KN-212443,saipa,quick,1403,1700,12,manual,full_paint,tehran,466
+KN-212444,ikco,dena,1402,5700,1,manual,no_paint,mashhad ,711
+KN-212445,mvm,x22,1401,64500,10,automatic,no_paint,shiraz,694
+KN-212446,saipa,pride,1397,,9,manual,no_paint,karaj,229
+KN-212447,mvm,X22,1403,2200,,automatic,no_paint,mashhad,832
+KN-212448,peugeot,206,1389,180800,3,manual,full_paint,tehran,229
+KN-212449,saipa,quick,1403,2500,9,manual,accident,tehran,442
+KN-212450,ikco,dena,1403,,0,manual,no_paint,tabriz,860
+KN-212451,saipa,pride,1389,330900,12,manual,no_paint,shiraz,109
+KN-212452,peugeot, pars,1396,159500,7,manual,minor_paint,isfahan,394
+KN-212453,renault,tondar,1395,85900,9,manual,minor_paint,shiraz,365
+KN-212454,peugeot,206,1398,52000,10,automatic,minor_paint,tehran,556
+KN-212455,peugeot,pars,1403,4400,1,manual,no_paint,tehran,740
+KN-212456,ikco,dena,1402,16300,9,automatic,no_paint,karaj,761
+KN-212457, saipa,quick,1400,21400,11,manual,no_paint,karaj,436
+KN-212458,peugeot,206,1393,135400,3,manual,no_paint,mashhad,316
+KN-212459,mvm,x22,1403,5300,9,automatic,,tehran,803
+KN-212460,saipa,pride,1394,151600,6,manual,minor_paint,tehran,165
+KN-212461,mvm,x22,1401,29100,11,manual,no_paint, mashhad,619
+KN-212462,kia,sportage,1391,355900,0,automatic,no_paint,mashhad,1063
+KN-212463,ikco,dena,1401,60500,8,manual,no_paint,karaj,678
+KN-212464,ikco,runna,1400,34000,2,MANUAL,no_paint,tehran,515
+KN-212465,peugeot,207,1402,16000,12,manual,full_paint,tehran,674
+KN-212466,saipa ,pride,1392,115900,7,manual,minor_paint,isfahan,170
+KN-212467,peugeot,405,1394,368900,,manual,full_paint,tabriz,189
+KN-212468,ikco,samand,1396,184600,,manual,no_paint,mashhad,282
+KN-212469,peugeot,207,1398,80700,6,automatic,minor_paint,isfahan,637
+KN-212470,hyundai,elantra,1394,205700,9,automatic,minor_paint,shiraz,1027
+KN-212471,saipa,quick,1401,21800,1,automatic,no_paint,tehran,507
+KN-212472,hyundai,elantra,1391,,,automatic,minor_paint,tehran,830
+KN-212473,hyundai,tucson,1397,83400,8,automatic,minor_paint,isfahan,1914
+KN-212474,hyundai,elantra,1397,144600,12,automatic,minor_paint,isfahan,1188
+KN-212475,Peugeot,206,1400,50700,6,manual,accident,tehran,383
+KN-212476,Peugeot,207,1396,124800,,manual,minor_paint,mashhad,519
+KN-212477,renault,tondar,1394,77600,2,manual,minor_paint,mashhad,326
+KN-212478,ikco,dena,1402,28800,0,manual,no_paint,mashhad,734
+KN-212479,peugeot, 405,1392,204300,1,manual,accident, Isfahan ,215
+KN-212480, saipa,quick,1399,72900,4,automatic,minor_paint,tehran,421
+KN-212481,peugeot,207,1400,45700,0,manual,no_paint,tabriz,702
+KN-212482,peugeot,pars,1394,,11,manual,full_paint,tehran,357
+KN-212483,hyundai,tucson,1397,166600,1,automatic,full_paint,tehran,1616
+KN-212484, Saipa ,quick,1397,105400,10,manual,minor_paint,isfahan,349
+KN-212485,ikco,samand,1394,167700,3,manual,full_paint,mashhad,234
+KN-212486,renault,tondar,1399,,,manual,no_paint,tehran,469
+KN-212487,saipa,PRIDE,1395,,6,manual,no_paint,mashhad,200
+KN-212488,saipa,shahin,1400,45000,7,automatic,minor_paint,karaj,625
+KN-212489,saipa,quick,1398,127000,0,manual,minor_paint,tehran,321
+KN-212490,saipa,pride,1395,116100,6,manual,no_paint,isfahan,194
+KN-212491,saipa,tiba,1391,90000,4, Manual ,minor_paint,shiraz,183
+KN-212492,mvm,x55,1403,7000,0,automatic,minor_paint,tabriz,1278
+KN-212493,peugeot,207,1400,50200,,automatic,no_paint, tehran,758
+KN-212494,peugeot,pars,1398,95600,6,manual,accident,TABRIZ,415
+KN-212495,Saipa,pride,1399,63500,,manual,no_paint,tehran,247
+KN-212496,peugeot,206,1395,107300,7,manual,minor_paint, Mashhad ,395
+KN-212497,peugeot,206,1391,251700,4,automatic,accident,tehran,229
+KN-212498,peugeot,207,1403,700,11,automatic,no_paint,,892
+KN-212499,peugeot,206,1394,177400,9,automatic,no_paint,,355
+KN-212500,ikco,runna,1401,23900,4,manual,no_paint,tehran,539
+KN-212501,peugeot,207,1402,17900,1,manual,minor_paint,tabriz,784
+KN-212502,renault,tondar,1398,83600,0,manual,full_paint,tehran,370
+KN-212503,saipa,shahin,1401,47800,8,automatic,no_paint,tabriz,753
+KN-212504,peugeot,pars,1401,21100,3,manual ,no_paint,tehran,623
+KN-212505,Peugeot,206,1397,135600,12,automatic,minor_paint,karaj,432
+KN-212506,ikco,runna,1401,20100,8,manual,minor_paint,tehran,484
+KN-212507,peugeot,206,1402,25300,7,manual,no_paint,tehran,601
+KN-212508,ikco,dena,1395,166400,0,manual,full_paint,tehran,396
+KN-212509,peugeot,207,1400,26600,3,manual,no_paint,tehran,690
+KN-212510,saipa,tiba,1401,30900,7,manual,no_paint,mashhad,374
+KN-212511,peugeot,405,1399,66000,7,manual,minor_paint, karaj,400
+KN-212512,kia,cerato,1390,157500,2,automatic,minor_paint,Isfahan,870
+KN-212513,saipa,pride,1395,203600,9,manual,no_paint,shiraz,170
+KN-212514,renault,sandero,1395,184700,9,automatic,minor_paint,karaj,552
+KN-212515,renault,tondar,1400,61000,11,automatic,no_paint,karaj,561
+KN-212516,renault,tondar,1391,159200,9,manual,no_paint,isfahan,264
+KN-212517,saipa,pride,1392,105600,12,manual,full_paint,tehran,152
+KN-212518,ikco,dena,1397,82800,1,automatic,no_paint,tehran,582
+KN-212519,saipa,pride,1399,,3,manual,full_paint,isfahan,212
+KN-212520,kia,cerato,1389,248300,12,automatic,no_paint,tehran,812
+KN-212521,hyundai,elantra,1392,,11,automatic,accident,shiraz,768
+KN-212522,renault,sandero,1395,127900,8,automatic,,shiraz,512
+KN-212523,peugeot,206,1393,249300,10,automatic,minor_paint,shiraz,349
+KN-212524, saipa,shahin,1401,17400,4, Manual ,minor_paint,karaj,658
+KN-212525,chery,arrizo5,1399,49100,11,automatic,no_paint,shiraz,920
+KN-212526, renault,sandero,1395,104200,8,automatic,minor_paint,mashhad,588
+KN-212527,saipa,quick,1397,39700,12,manual,no_paint,mashhad,373
+KN-212528,renault,tondar,1394,286200,8, Manual ,no_paint,isfahan,289
+KN-212529,ikco,samand,1399,46700,,manual,minor_paint,Karaj,370
+KN-212530,saipa,tiba,1398,107400,5,manual,no_paint,tehran,277
+KN-212531,chery,arrizo5,1402,9800,7,automatic,no_paint,tehran,1163
+KN-212532,saipa,PRIDE,1398,74500,1,manual,,shiraz,233
+KN-212533,kia,cerato,1392,216700,2,automatic,accident,tehran,782
+KN-212534,saipa,pride,1393,291900,11,manual,no_paint,mashhad,135
+KN-212535,peugeot,207,1398,56400,8,automatic,minor_paint,tehran,693
+KN-212536,saipa,tiba,1402,33100,,manual,no_paint,karaj,385
+KN-212537,saipa,pride,1398,65800,4,manual,minor_paint,tehran,213
+KN-212538,kia,cerato,1390,201700,0,automatic,full_paint,shiraz,764
+KN-212539,peugeot,207,1397,80700,,automatic,,karaj,635
+KN-212540,saipa,tiba,1401,32200,4,manual,no_paint,isfahan,398
+KN-212541,saipa,quick,1399,44100,7,manual,no_paint,TEHRAN,395
+KN-212542,peugeot,405,1396,141400,0,manual,no_paint,karaj,342
+KN-212543,saipa,tiba,1403,3000,6,manual,no_paint,karaj,441
+KN-212544,mvm,x22,1399,70400,11,manual,no_paint,tehran,625
+KN-212545,ikco,runna,1398,76100,4,manual,no_paint,mashhad,380
+KN-212546,ikco,samand,1396,93900,7,manual,full_paint,karaj,267
+KN-212547,saipa,tiba,1399,65800,2,manual,no_paint,karaj,331
+KN-212548,peugeot,pars,1399,85200,1,manual,minor_paint,mashhad,508
+KN-212549,peugeot,206,1396,129400,,manual,minor_paint,tehran,366
+KN-212550,hyundai,elantra,1392,167400,6,automatic,full_paint,tehran,838
+KN-212551,peugeot,206,1395,98700,10,manual,no_paint,tabriz,393
+KN-212552,peugeot,pars,1390,205400,,manual,accident,tabriz,209
+KN-212553,ikco,dena,1401,39700,6,manual,no_paint,Isfahan,726
+KN-212554,renault,sandero,1396,179500,12,automatic,no_paint, Karaj ,593
+KN-212555,peugeot,207,1403,,10,manual,no_paint,isfahan,901
+KN-212556,peugeot,207,1402,14800,6,automatic,minor_paint,isfahan,900
+KN-212557,peugeot,207,1398,82700,4,automatic,minor_paint,tehran,618
+KN-212558,hyundai,elantra,1397,111500,,automatic,minor_paint,tabriz,1185
+KN-212559,peugeot, 207 ,1401,32900,11,manual,full_paint,tehran,715
+KN-212560,kia,cerato,1394,177100,9,automatic,minor_paint,tehran,969
+KN-212561,peugeot,405,1392,112000,10,manual,minor_paint,tehran,295
+KN-212562,hyundai,elantra,1388,235700,8,automatic,accident, Tehran ,580
+KN-212563,saipa,tiba,1399,46500,10,manual,no_paint,karaj,334
+KN-212564,renault,tondar,1398,115000,7, manual,minor_paint,isfahan,381
+KN-212565,saipa,tiba,1401,42400,4,manual,full_paint,shiraz,327
+KN-212566,saipa,pride,1398,126900,8,manual,no_paint,tehran,230
+KN-212567,saipa,quick,1399,28800,,manual ,minor_paint,karaj,375
+KN-212568,Kia,sportage,1390,292900,3,automatic,minor_paint,tehran,1019
+KN-212569,ikco,samand,1400,61500,8,manual,minor_paint,tehran,428
+KN-212570,peugeot,pars,1394,121900,8,manual,no_paint,tehran,422
+KN-212571,renault,sandero,1395,,,automatic,full_paint,tabriz,503
+KN-212572,peugeot,206,1397,198300,10,manual,accident,shiraz,304
+KN-212573,peugeot,405,1392,257400,6,manual,no_paint,,250
+KN-212574,peugeot,207,1401,42600,,manual,minor_paint,tehran,707
+KN-212575,mvm,x22,1403,1700,6,automatic,no_paint,tabriz,782
+KN-212576,peugeot,207,1403,3700,6,automatic,minor_paint,tehran,935
+KN-212577,mvm,x55,1400,45300,11,automatic,no_paint,mashhad,1096
+KN-212578,peugeot,206,1391,161200,11,manual,accident,tehran,215
+KN-212579,peugeot,207,1403,6600,2,manual,minor_paint,tehran,791
+KN-212580,peugeot,405,1389,184500,11,manual,minor_paint,tehran,222
+KN-212581,MVM,x22,1397,165500,7,automatic,no_paint,karaj,522
+KN-212582,saipa,pride,1388,233200,1,manual,no_paint,shiraz,110
+KN-212583,ikco,dena,1403,,7,manual,no_paint,karaj,802
+KN-212584,saipa,quick,1401,33100,12,automatic,minor_paint,tehran,500
+KN-212585,peugeot,207,1397,51200,7,manual,minor_paint,Tehran,638
+KN-212586,PEUGEOT,206,1401,53200,1,manual,no_paint,mashhad ,474
+KN-212587,ikco,dena,1394,98300,4,automatic,no_paint,isfahan,523
+KN-212588,ikco,runna,1396,169600,,manual,full_paint,tehran,260
+KN-212589,saipa,quick,1401,40600,12,manual,full_paint,TEHRAN,395
+KN-212590,kia,cerato,1395,149700,9,automatic,no_paint,isfahan,1125
+KN-212591,saipa ,pride,1396,112200,,manual,minor_paint,mashhad,205
+KN-212592,peugeot,pars,1395,101600,8,manual,no_paint,tehran,427
+KN-212593,hyundai,elantra,1392,,,automatic,no_paint,tehran,937
+KN-212594,peugeot,pars,1399,55400,7,manual,no_paint,karaj,528
+KN-212595,kia,cerato,1395,71200,4,automatic,minor_paint,tehran,1259
+KN-212596,saipa,tiba,1391,241700,11, Manual ,full_paint,karaj,161
+KN-212597,ikco,samand,1390,151800,10,manual,no_paint,,241
+KN-212598,peugeot,pars,1399,94500,0,manual,accident,tehran,401
+KN-212599,peugeot,pars,1403,2700,9,manual,,tabriz,726
+KN-212600,renault,sandero,1398,50800,6,automatic,no_paint,shiraz,836
+KN-212601,ikco,samand ,1396,249900,0,manual,,mashhad,273
+KN-212602,kia,cerato,1395,75500,,automatic,full_paint,mashhad,1170
+KN-212603,peugeot,206,1403,1100,10,manual,no_paint,shiraz,631
+KN-212604,toyota,corolla,1394,126600,6,automatic,full_paint,,1152
+KN-212605, Peugeot ,206,1393,168300,9,manual,accident,mashhad,248
+KN-212606,ikco,samand,1394,267900,0,manual,no_paint,isfahan,251
+KN-212607,chery,tiggo7,1400,46900,0,automatic,no_paint,isfahan,1450
+KN-212608,saipa,tiba,1403,5800,12,manual,no_paint,tehran,439
+KN-212609,CHERY,tiggo7,1400,55700,,automatic,no_paint,tehran,1585
+KN-212610,ikco,dena,1396,127900,11,manual,minor_paint,isfahan,523
+KN-212611,saipa,quick,1401,55200,9,manual,,isfahan,391
+KN-212612,saipa,tiba,1398,118400,7,manual,,isfahan,232
+KN-212613,chery,ARRIZO5,1399,33400,9,automatic,no_paint,isfahan,925
+KN-212614,saipa,tiba,1392,204500,10,Manual,no_paint,,195
+KN-212615,saipa,pride,1399,,11,manual,no_paint,isfahan,245
+KN-212616,hyundai,elantra,1390,284200,10,automatic,minor_paint,shiraz,712
+KN-212617,ikco,dena,1396,115800,10,automatic,minor_paint,shiraz,520
+KN-212618, Ikco ,runna,1395,199700,,manual,full_paint,shiraz,233
+KN-212619,saipa,pride,1396,125500,6,manual,no_paint,tabriz,177
+KN-212620,peugeot,405,1399,50400,9,manual,no_paint,shiraz,423
+KN-212621,ikco,samand,1400,28400,12,manual,minor_paint,isfahan,445
+KN-212622,saipa,shahin,1402,14500,3,manual,no_paint,isfahan ,752
+KN-212623,saipa,pride,1393,88900,7,manual,full_paint,tehran,161
+KN-212624,peugeot,206,1396,74600,2,automatic,no_paint,shiraz,420
+KN-212625,ikco,samand,1396,,7,manual,full_paint,isfahan,282
+KN-212626,peugeot,405,1393,193200,1,manual,no_paint, mashhad,250
+KN-212627,mvm,x55,1399,37200,10,automatic,minor_paint,,1115
+KN-212628,saipa,quick,1398,53700,8,manual,no_paint,ISFAHAN,420
+KN-212629,peugeot,207,1401,53400,2,automatic,no_paint,tehran,778
+KN-212630,saipa,tiba,1396,120000,8,manual,minor_paint,tehran,256
+KN-212631,ikco, Samand ,1395,177400,11,manual,no_paint,isfahan,314
+KN-212632,saipa, Quick ,1397,79000,12,manual,no_paint,tehran,338
+KN-212633,mvm,x22,1400,75900,11,manual,no_paint,tabriz,582
+KN-212634,peugeot,206,1401,39100,6,manual,minor_paint,isfahan,495
+KN-212635,renault,tondar,1395,106700,6,manual,full_paint,tehran,302
+KN-212636,saipa,pride,1389,172300,6,Manual,no_paint,tabriz,128
+KN-212637,peugeot,207,1402,18800,2,automatic,no_paint,mashhad,840
+KN-212638,saipa,quick,1401,34700,8,manual,minor_paint,tehran,495
+KN-212639,saipa,quick,1398,127000,8,manual,accident,isfahan,268
+KN-212640,saipa,tiba,1392,131500,5,manual,full_paint,karaj,181
+KN-212641,saipa,quick,1403,3600,0, Manual ,no_paint,isfahan,474
+KN-212642,chery,arrizo5,1402,11500,,automatic,no_paint,shiraz,1011
+KN-212643,peugeot,pars,1396,184900,7,manual,,karaj,315
+KN-212644,ikco,runna,1395,137300,5,manual,no_paint,karaj,319
+KN-212645,ikco,dena,1394,176200,2,automatic,minor_paint,Tehran,479
+KN-212646, Renault ,tondar,1401,31100,7,manual,no_paint,tabriz,535
+KN-212647,saipa,tiba,1399,,,manual,minor_paint,tehran,321
+KN-212648,saipa,shahin,1400,55200,1,automatic,minor_paint,tehran,661
+KN-212649,saipa,shahin,1403,4200,6,automatic,minor_paint,shiraz,748
+KN-212650,peugeot,207,1402,19700,8,automatic,minor_paint,karaj,874
+KN-212651,mvm,x22,1402,,10,manual,no_paint,tehran,757
+KN-212652,ikco,runna,1398,74300,8,manual,minor_paint,mashhad,386
+KN-212653,saipa,shahin,1401,38700,,manual,minor_paint,tehran,646
+KN-212654,peugeot,206,1398,70700,7,manual,no_paint,tehran,456
+KN-212655,saipa,pride,1391,159900,,manual,full_paint,isfahan,125
+KN-212656,saipa,pride,1395,209800,8,manual,minor_paint,isfahan,166
+KN-212657,Saipa,shahin,1401,36000,0,manual,minor_paint,karaj,658
+KN-212658,saipa,tiba,1397,189300,0,manual,no_paint,Tehran,264
+KN-212659,ikco,runna,1397,,11,manual,accident,karaj,289
+KN-212660, kia,sportage,1396,84600,9,automatic,no_paint,mashhad,1821
+KN-212661,kia,cerato,1395,68100,2,automatic,full_paint,tabriz,1074
+KN-212662,saipa,tiba,1396,102100,3,manual,minor_paint,tehran,272
+KN-212663,ikco,samand,1393,75100,9,manual,full_paint,isfahan ,241
+KN-212664,ikco,samand,1392,181700,,manual,full_paint,karaj,201
+KN-212665,renault,sandero,1396,133900,9,automatic,,isfahan,523
+KN-212666,saipa, pride,1390,229100,12,manual,accident,isfahan,108
+KN-212667,saipa ,pride,1393,218700,3,manual,accident,tehran,116
+KN-212668,saipa,pride,1399,53800,8,manual,minor_paint,tehran,241
+KN-212669,peugeot,206,1400,37900,6,manual,no_paint,tabriz,503
+KN-212670,renault,tondar,1399,,,manual,minor_paint,mashhad,420
+KN-212671,hyundai,tucson,1391,132700,8,automatic,no_paint,tehran,1476
+KN-212672,saipa,quick,1400,48500,0,automatic,, isfahan,477
+KN-212673,peugeot,206,1393,112700,,manual,no_paint,TEHRAN,329
+KN-212674,ikco,runna,1394,,10,manual,minor_paint, tehran,264
+KN-212675,peugeot,207,1402,28900,7,automatic,,tehran,806
+KN-212676,ikco,runna,1401,81000,,manual,no_paint,tehran,448
+KN-212677,renault,tondar,1391,231300,,manual,full_paint,karaj,210
+KN-212678,ikco,dena,1395,109700,2,manual,accident,karaj,365
+KN-212679,chery,tiggo7,1400,45800,11,automatic,no_paint,Tehran,1522
+KN-212680,saipa,tiba,1395,86800,3,manual,full_paint,tehran,236
+KN-212681,peugeot,206,1401,27900,5,manual,accident,isfahan,478
+KN-212682,saipa,quick,1399,83700,,automatic ,minor_paint,tehran,449
+KN-212683,hyundai,elantra,1393,,11,automatic,no_paint,tehran,1143
+KN-212684,saipa,pride,1396,78800,2,manual,minor_paint,tabriz,183
+KN-212685,chery,tiggo7,1403,5600,5,automatic,no_paint,mashhad,1849
+KN-212686,saipa,quick,1400,38600,,manual,minor_paint,tehran,412
+KN-212687,saipa,pride,1399,64800,7,manual,accident,mashhad,180
+KN-212688,saipa,tiba,1396,107800,0,manual,full_paint,isfahan,246
+KN-212689,ikco,runna,1397,87400,5,manual,no_paint,tehran,411
+KN-212690,hyundai,elantra,1396,136800,0,automatic,minor_paint,mashhad,1159
+KN-212691,mvm,x55,1403,5700,4,automatic,no_paint,,1468
+KN-212692, renault,sandero,1397,65800,4,manual,minor_paint,shiraz,553
+KN-212693,saipa,pride,1399,,2,manual,minor_paint,karaj,241
+KN-212694,peugeot,pars,1403,3000,9,manual,minor_paint,tehran,670
+KN-212695,hyundai,elantra,1392,278300,6,automatic,minor_paint,shiraz,785
+KN-212696,saipa,quick,1401,35800,12,manual,no_paint,tabriz,453
+KN-212697,renault,sandero,1394,290900,3,automatic,,Tehran,474
+KN-212698,chery,arrizo5,1401,22400,0,automatic,no_paint,isfahan,1042
+KN-212699,kia,cerato,1393,216200,9,automatic,accident,mashhad,822
+KN-212700,renault,tondar,1396,73100,11,manual,no_paint,isfahan,361
+KN-212701,peugeot,206,1400,72300,9,manual,no_paint,isfahan,480
+KN-212702,Hyundai,tucson,1396,,7,automatic,no_paint,shiraz,1635
+KN-212703,saipa,shahin,1403,5700,0,manual,minor_paint,isfahan,667
+KN-212704, peugeot,207,1398,94600,11,manual,full_paint,tehran,527
+KN-212705,peugeot,pars,1398,43500,12,manual,no_paint,isfahan,563
+KN-212706, saipa,tiba,1399,,12,manual,minor_paint,tabriz,288
+KN-212707,ikco,dena,1401,27400,9, Manual ,full_paint,mashhad,611
+KN-212708,saipa,pride,1389,,2,manual,full_paint,shiraz,103
+KN-212709,peugeot,405,1399,,2,manual,minor_paint,tehran,415
+KN-212710,kia,cerato,1391,182200,5,automatic,minor_paint,shiraz,830
+KN-212711,renault,sandero,1398,134800,9,manual,minor_paint,tehran,656
+KN-212712,peugeot,206,1394,395600,,manual,minor_paint,shiraz,259
+KN-212713,peugeot,405,1397,78900,,manual,no_paint,tehran,384
+KN-212714,peugeot,206,1400,61100,9,manual,no_paint,tabriz,505
+KN-212715,hyundai,tucson,1395,212200,12,automatic,accident,tabriz,1181
+KN-212716,kia ,cerato,1396,89000,9,automatic,no_paint,isfahan,1381
+KN-212717,peugeot,207,1403,2800,9,manual,minor_paint,TEHRAN,886
+KN-212718, Hyundai ,elantra,1388,362400,,Automatic,accident, Tabriz ,532
+KN-212719,mvm,x22,1399,,7,manual,minor_paint,karaj,593
+KN-212720,ikco,RUNNA,1400,30900,,manual,no_paint,isfahan,474
+KN-212721,peugeot,207,1400,28000,6,manual,no_paint,tehran,725
+KN-212722,peugeot,pars,1401,42400,8,MANUAL,no_paint,mashhad,551
+KN-212723,peugeot,pars,1394,254700,6,manual,no_paint,isfahan,335
+KN-212724,toyota,corolla,1392,186000,,automatic,full_paint,isfahan,939
+KN-212725,peugeot,207,1399,34000,1,manual,no_paint,isfahan,646
+KN-212726, ikco,samand,1399,45800,7,manual,minor_paint,,383
+KN-212727,ikco,runna,1397,111900,10,manual,minor_paint,tabriz,361
+KN-212728,saipa,pride,1398,61300,3,manual,no_paint,tehran,223
+KN-212729,chery,arrizo5,1403,4700,0,automatic,no_paint,mashhad,1145
+KN-212730,saipa,pride,1391,155100,9,manual,full_paint,mashhad,122
+KN-212731,hyundai,elantra,1396,79200,,automatic,minor_paint,karaj,1150
+KN-212732,saipa,quick,1402,48600,, Manual ,minor_paint,tehran,403
+KN-212733,PEUGEOT,206,1391,134300,2,manual,minor_paint,tehran,271
+KN-212734,kia,cerato,1395,196800,12,automatic,minor_paint,karaj,1036
+KN-212735,KIA,sportage,1395,,7,automatic,accident,tehran,1228
+KN-212736,peugeot,pars,1400,79600,9,manual,no_paint,tehran,586
+KN-212737,ikco,dena,1400,51500,4,manual,minor_paint,mashhad,652
+KN-212738,saipa, shahin,1401,21200,9,MANUAL,no_paint,mashhad,670
+KN-212739, peugeot,206,1399,94600,6,manual,full_paint,isfahan,397
+KN-212740,mvm,x22,1396,117800,5,automatic,no_paint,mashhad,495
+KN-212741,ikco,dena,1398,89400,,automatic,,mashhad,640
+KN-212742,hyundai,elantra,1390,,2,automatic,full_paint,tabriz,695
+KN-212743,peugeot,pars,1390,265000,9,AUTOMATIC,minor_paint,mashhad,304
+KN-212744,peugeot,206,1390,167100,6,manual,full_paint,tehran,259
+KN-212745,saipa,pride,1389,286300,3,manual,no_paint,tehran,120
+KN-212746,peugeot,405,1390,229300,9,manual,minor_paint,isfahan,210
+KN-212747,peugeot,405,1390,202700,6,manual,accident,tabriz,193
+KN-212748,renault,sandero,1398,90200,8,manual,no_paint,isfahan,696
+KN-212749,hyundai,tucson,1397,81100,9,automatic,,tehran,2090
+KN-212750,toyota,camry,1396,121800,,automatic,no_paint,tehran,2258
+KN-212751,peugeot,207,1402,13700,5,manual,no_paint,tabriz,866
+KN-212752,peugeot,207,1399,61900,2,automatic,minor_paint,tehran,736
+KN-212753,ikco,dena,1403,,3,automatic,minor_paint,tehran,783
+KN-212754,peugeot,pars,1397,65800,6,manual,minor_paint,tabriz,409
+KN-212755,kia,cerato,1390,134100,2,automatic,minor_paint,tehran,860
+KN-212756,ikco,runna,1401,25200,0, manual,minor_paint,shiraz,501
+KN-212757,saipa,pride,1392,249300,11,manual,full_paint,tabriz,125
+KN-212758,IKCO,dena,1394,127100,6,manual,full_paint,shiraz,362
+KN-212759,saipa,shahin,1400,35500,8,automatic,full_paint,tehran,619
+KN-212760,peugeot,207,1400,35200,7,manual,accident,tehran,579
+KN-212761, peugeot,207,1402,24200,10,automatic ,accident,tehran,687
+KN-212762,saipa,quick,1402,17100,,manual,minor_paint,karaj,450
+KN-212763,saipa,pride,1394,160000,2,manual,,tehran,147
+KN-212764,saipa,quick,1399,,10,manual,no_paint,isfahan,468
+KN-212765,chery,arrizo5,1402,21000,11,automatic,,shiraz,1129
+KN-212766,renault,tondar,1395,178400,1,manual,minor_paint,,323
+KN-212767,saipa,quick,1402,15900,,manual,no_paint,tehran,482
+KN-212768,renault,sandero,1396,111100,11,automatic,no_paint,tehran,661
+KN-212769,renault,tondar,1395,80000,1,manual,no_paint,isfahan,324
+KN-212770,ikco,dena,1400,131300,10,manual,accident,tehran,527
+KN-212771,peugeot, 207 ,1401,38300,1,manual,,tabriz,658
+KN-212772,mvm,x22,1401,18900,,manual,minor_paint,tehran,683
+KN-212773,saipa,shahin,1403,3200,10,manual,full_paint,Karaj,650
+KN-212774,renault,tondar,1394,279900,9,manual,minor_paint, Mashhad ,272
+KN-212775,peugeot,pars,1401,50000,9,manual,full_paint,tehran,510
+KN-212776,kia,sportage,1395,145200,1,automatic,minor_paint,karaj,1310
+KN-212777,saipa,quick,1401,30800,10,manual,no_paint,mashhad,437
+KN-212778,peugeot,206,1402,15900,12,manual,,Karaj,617
+KN-212779,mvm,x55,1402,26000,9,automatic,no_paint,tehran,1250
+KN-212780,mvm,x55,1402,13300,3,Automatic,minor_paint,tehran,1178
+KN-212781,ikco,runna,1396,94900,11,manual,no_paint, tehran,323
+KN-212782,saipa,tiba,1402,17400,7,manual,minor_paint,tehran,376
+KN-212783,renault,sandero,1394,,1,manual,minor_paint,tehran,507
+KN-212784,peugeot,206,1395,173200,,manual,accident,mashhad,290
+KN-212785,peugeot,206,1397,,5,manual,,karaj,376
+KN-212786,ikco,samand,1400,40200,5,manual,minor_paint,tehran,421
+KN-212787,saipa,tiba,1393,,3,manual,minor_paint,tehran,234
+KN-212788,renault, sandero,1396,68100,5,automatic,full_paint,shiraz,599
+KN-212789,peugeot,405,1396,234000,4,manual,accident,tehran,243
+KN-212790,peugeot,206,1397,155700,0,Manual,accident,tehran,324
+KN-212791,peugeot,206,1395,56000,4,automatic,minor_paint,shiraz,433
+KN-212792,hyundai,elantra,1391,137300,,automatic,minor_paint,tehran,964
+KN-212793, saipa,tiba,1397,74200,3,manual,minor_paint, tehran,273
+KN-212794,kia,cerato,1392,357700,8,automatic,no_paint,TEHRAN,785
+KN-212795,peugeot,206,1399,68700,2,manual,no_paint, karaj,441
+KN-212796,peugeot,pars,1403,5200,,manual,minor_paint,tabriz,650
+KN-212797,mvm,x22,1402,13400,,manual,minor_paint,tehran,657
+KN-212798,saipa,quick,1397,49000,10,Manual,minor_paint,shiraz,380
+KN-212799,saipa,pride,1397,104900,0,manual,full_paint,shiraz,177
+KN-212800,ikco,runna,1401,23000,4,manual,minor_paint,mashhad ,479
+KN-212801,peugeot,206,1399,30900,,manual,full_paint,mashhad,410
+KN-212802,peugeot,206,1395,274400,12,manual,full_paint,tehran,298
+KN-212803,kia,Cerato,1392,187200,,automatic,full_paint,tehran,798
+KN-212804,ikco,dena,1398,100100,9,manual,accident,tabriz ,485
+KN-212805,Saipa,tiba,1395,93100,3,manual,accident,tehran,201
+KN-212806,peugeot,207,1400,62500,7,automatic,no_paint,tehran,816
+KN-212807, Toyota ,corolla,1395,129300,11,automatic,no_paint,tabriz,1363
+KN-212808,kia,sportage,1392,175200,5,automatic,accident,tehran,968
+KN-212809,peugeot,pars,1402,17900,10,manual,minor_paint,mashhad,658
+KN-212810,chery,arrizo5,1398,80900,3,automatic,minor_paint,tehran,884
+KN-212811,mvm,x55,1403,2600,4,automatic,no_paint,tehran,1585
+KN-212812,peugeot,405,1399,42700,11,manual,no_paint,isfahan,485
+KN-212813,peugeot,pars,1401,16600,2,manual,minor_paint,tabriz,589
+KN-212814,peugeot,207,1401,,,automatic,no_paint,mashhad,759
+KN-212815,saipa,pride,1399,78000,11,manual,full_paint,shiraz,214
+KN-212816,saipa,pride,1397,218100,2,manual,accident,shiraz,147
+KN-212817,saipa,tiba,1392,268900,9,manual,no_paint,tehran,207
+KN-212818,chery,tiggo7,1403,2900,,automatic,no_paint, tehran,1891
+KN-212819,peugeot,pars,1393,97800,,manual,full_paint,karaj,347
+KN-212820,saipa,tiba,1398,108100,0,manual,no_paint,isfahan ,280
+KN-212821,chery,arrizo5,1403,4100,6,automatic,full_paint,tehran,1091
+KN-212822,peugeot ,206,1402,17400,12,automatic,minor_paint,tehran,553
+KN-212823, peugeot,206,1398,98700,8,manual,,tehran,499
+KN-212824,renault,sandero,1395,211300,7,AUTOMATIC,no_paint,tabriz,508
+KN-212825,peugeot,206,1399,,6,manual,no_paint,tehran,562
+KN-212826,ikco,samand,1395,91700,10,manual,no_paint,isfahan,311
+KN-212827,chery,tiggo7,1401,23100,12,automatic,no_paint,karaj,1696
+KN-212828,ikco,samand,1388,285300,9,manual,accident,tabriz,132
+KN-212829,mvm,x22,1400,31200,10, Automatic ,,karaj,645
+KN-212830,ikco,samand,1396,145300,6,manual,no_paint,isfahan,281
+KN-212831,hyundai,elantra,1397,162400,12,automatic,minor_paint,tabriz,1190
+KN-212832,renault,tondar,1396,88100,5,manual,minor_paint,tehran,344
+KN-212833,saipa,tiba,1393,134100,6, manual,minor_paint,TEHRAN,226
+KN-212834,peugeot, 207,1403,900,10,automatic,no_paint,tehran,990
+KN-212835,renault,tondar,1399,41500,8,manual,accident,tehran,347
+KN-212836,saipa,tiba,1395,111100,0,manual,no_paint,mashhad,254
+KN-212837,kia,cerato,1395,144700,,automatic,full_paint,shiraz,1050
+KN-212838,renault,sandero,1395,227400,4,automatic,minor_paint,isfahan,519
+KN-212839,peugeot,207,1403,1400,5,automatic,no_paint,TABRIZ,975
+KN-212840,peugeot,206,1398,72500,12,MANUAL,full_paint,tehran,409
+KN-212841,peugeot,pars,1403,7000,5,manual,no_paint,isfahan,732
+KN-212842,kia,cerato,1391,225600,,automatic,full_paint,Tehran,849
+KN-212843,saipa,Shahin,1402,13700,,manual,no_paint,tehran,800
+KN-212844, peugeot,206,1402,27700,7,manual,minor_paint,tabriz,563
+KN-212845,ikco,runna,1400,74200,7,manual,no_paint,isfahan,427
+KN-212846,saipa,tiba,1399,78400,7,manual,,tehran,354
+KN-212847,peugeot,207,1402,24200,4,manual,minor_paint,shiraz,708
+KN-212848,renault,sandero,1398,58200,,automatic,accident, Tehran ,604
+KN-212849,hyundai,elantra,1392,185900,1,automatic,full_paint,tehran,823
+KN-212850,kia ,SPORTAGE,1393,212800,2,automatic,no_paint,tehran,1452
+KN-212851,toyota,camry,1394,133100,,automatic,full_paint,tehran,1587
+KN-212852,saipa,pride,1399,34400,7,manual,no_paint,tehran,265
+KN-212853,peugeot,pars,1396,55800,1,manual,minor_paint,karaj,394
+KN-212854,peugeot,405,1398,85700,12,manual,no_paint,shiraz,412
+KN-212855,toyota,COROLLA,1395,111900,5,automatic,, Karaj ,1321
+KN-212856,peugeot,207,1399,42200,5,automatic,minor_paint,isfahan,804
+KN-212857,saipa,quick,1396,242800,7,manual,accident,mashhad,217
+KN-212858,peugeot,405,1389,,2,manual,no_paint,tehran,201
+KN-212859,peugeot,pars,1398,47900,12,manual,no_paint,tabriz ,528
+KN-212860,kia,sportage,1395,123700,7,automatic,minor_paint,karaj,1728
+KN-212861,peugeot,405,1398,67700,6,manual,no_paint,tehran,415
+KN-212862,peugeot,206,1388,279000,,manual,accident,shiraz,177
+KN-212863,saipa,tiba,1399,35600,,manual,accident,tehran,258
+KN-212864,peugeot,206,1398,82600,10,manual,no_paint,shiraz,471
+KN-212865,saipa,shahin,1403,,,automatic,no_paint,isfahan,852
+KN-212866,kia,cerato,1395,89200,2,automatic,minor_paint,isfahan,1257
+KN-212867,peugeot,pars,1402,15300,9,manual,minor_paint,,573
+KN-212868,saipa,pride,1395,114600,1,manual,no_paint, Tehran ,206
+KN-212869,saipa,shahin,1402,20100,10,manual,,tehran,754
+KN-212870,ikco,runna,1401,34600,2,manual,no_paint, Isfahan ,466
+KN-212871,hyundai, Elantra ,1392,238100,7, Automatic ,minor_paint,shiraz,843
+KN-212872,ikco,runna,1397,68900,4,manual,accident,shiraz,289
+KN-212873,kia,cerato,1392,83600,2,automatic,accident,ISFAHAN,844
+KN-212874,peugeot,206,1403,,3,manual,no_paint,tehran ,639
+KN-212875,saipa,pride,1394,104800,9,manual,minor_paint,tehran,171
+KN-212876,hyundai,tucson,1390,291900,4,automatic,minor_paint,tabriz,1135
+KN-212877,chery,tiggo7,1403,7400,3,automatic,,tehran,1838
+KN-212878,saipa,tiba,1395,153800,6,manual,minor_paint,tehran,240
+KN-212879,saipa,tiba,1397,50300,4,manual ,minor_paint,shiraz,281
+KN-212880,ikco,samand,1399,106000,4,manual,,isfahan,341
+KN-212881, saipa,pride,1389,,10,manual,minor_paint,,112
+KN-212882,saipa,tiba,1403,4900,,manual,no_paint,tehran,466
+KN-212883,TOYOTA,camry,1396,181700,1,automatic,no_paint,tehran ,1939
+KN-212884,ikco,samand,1400,,,manual,accident,karaj,292
+KN-212885,saipa,tiba,1397,,5,manual,minor_paint,tehran,321
+KN-212886,saipa,quick,1399,42700,9,manual,no_paint, tehran,441
+KN-212887,peugeot,405,1396,79100,4,manual,minor_paint,tehran,377
+KN-212888,peugeot,207,1400,61600,8,manual,minor_paint,tehran,686
+KN-212889,ikco,runna,1395,135400,0,manual,no_paint,isfahan,327
+KN-212890,peugeot,206,1399,61200,4,manual,no_paint,karaj,480
+KN-212891,saipa, Pride ,1389,294900,2,manual,full_paint,tehran,93
+KN-212892,saipa,pride,1399,69200,,manual,accident,tabriz,202
+KN-212893,hyundai,elantra,1397,53700,3,automatic,no_paint,tehran,1301
+KN-212894,ikco,samand,1390,248800,,manual,full_paint,tehran,193
+KN-212895,hyundai,elantra,1396,92900,9,automatic,minor_paint,tehran,1365
+KN-212896,chery,arrizo5,1403,2300,9,automatic,no_paint,isfahan,1210
+KN-212897,ikco,samand,1394,170400,4,manual,minor_paint,tabriz,247
+KN-212898,peugeot,206,1401,50700,12,manual,minor_paint,shiraz,568
+KN-212899,saipa,tiba,1398,81000,,manual,minor_paint,tehran,312
+KN-212900,MVM,x55,1401,30400,12,automatic,full_paint,tehran,1091
+KN-212901,peugeot,405,1394,102800,11,manual,no_paint,shiraz,370
+KN-212902,saipa,shahin,1403,1200,,automatic,no_paint,isfahan,873
+KN-212903,saipa,shahin,1401,40600,4,automatic,minor_paint,mashhad,690
+KN-212904,saipa,pride,1395,135300,10,manual,no_paint,tehran,192
+KN-212905,peugeot,405,1394,131500,9,manual,full_paint,mashhad ,251
+KN-212906,peugeot,405,1396,109900,0,manual,no_paint,tehran,345
+KN-212907,saipa,quick,1397,68200,8,manual,no_paint,mashhad,385
+KN-212908,peugeot,207,1402,31700,5,manual,minor_paint,tabriz,697
+KN-212909,ikco,dena,1399,68000,0,manual,minor_paint,shiraz,625
+KN-212910,toyota,camry,1389,194100,4,automatic,,tehran,1345
+KN-212911,saipa,pride,1396,98000,0,manual,no_paint,shiraz,172
+KN-212912,peugeot,207,1403,4100,10,manual,minor_paint,mashhad,846
+KN-212913,kia,cerato,1396,99000,11,automatic,no_paint,tehran,1187
+KN-212914,peugeot,405,1391,390100,2,manual,no_paint,tehran,197
+KN-212915,kia,sportage,1397,71900,4,automatic,minor_paint,tabriz,1864
+KN-212916,mvm, x55,1403,4900,5,automatic,no_paint,isfahan,1450
+KN-212917,saipa,pride,1399,46500,1,manual,minor_paint,tabriz,232
+KN-212918,peugeot,206,1391,160600,11,manual,no_paint,mashhad,301
+KN-212919,hyundai,tucson,1392,242200,7,automatic,minor_paint,tabriz,1271
+KN-212920,peugeot,206,1400,40000,5,manual,no_paint,tehran,521
+KN-212921,renault,sandero,1398,33300,,manual,accident,tehran,619
+KN-212922,saipa,quick,1402,16400,5,automatic,no_paint,tehran,545
+KN-212923,mvm,x22,1400,30800,7,manual,minor_paint,karaj,616
+KN-212924, renault,tondar,1398,82300,5,manual,,mashhad,356
+KN-212925,peugeot,pars,1395,,0,manual,no_paint,mashhad,431
+KN-212926,hyundai,tucson,1395,140100,7,automatic,,karaj,1506
+KN-212927,toyota,camry,1394,83300,3,automatic,no_paint,tehran,2340
+KN-212928,ikco,samand,1389,288500,9,Manual,accident,tehran,156
+KN-212929,peugeot ,pars,1402,18400,8,manual,minor_paint,tabriz,618
+KN-212930,saipa,tiba,1398,67400,3,manual,no_paint,mashhad,318
+KN-212931,saipa,tiba,1394,165700,2,manual,,tehran,237
+KN-212932,toyota,corolla,1397,127900,4,automatic,minor_paint,tehran,1328
+KN-212933,saipa,tiba,1394,187300,12,manual,,tehran,198
+KN-212934,saipa,quick,1402,15100,6,manual,,tabriz,481
+KN-212935, peugeot,pars,1396,58700,6,manual,,karaj,452
+KN-212936,peugeot,207,1400,87400,9,manual,accident,isfahan,591
+KN-212937,peugeot,207,1403,4200,1,manual,minor_paint,mashhad,877
+KN-212938,peugeot,206,1394,143600,11,manual,,mashhad,347
+KN-212939,ikco,dena,1396,130400,0,automatic,accident,tehran,423
+KN-212940,renault,tondar,1401,35100,12,manual,minor_paint, Karaj ,542
+KN-212941,peugeot,207,1399,41700,1,manual,minor_paint,tehran,626
+KN-212942,saipa,pride,1392,147200,2,manual,,tehran,129
+KN-212943, Peugeot ,206,1400,27500,9,manual,no_paint,mashhad,567
+KN-212944, kia,cerato,1395,128700,2,automatic,no_paint,shiraz,1157
+KN-212945,kia,cerato,1394,107300,2,automatic,minor_paint,Mashhad,1134
+KN-212946,ikco,runna,1399,62500,9,manual,no_paint,shiraz,445
+KN-212947,saipa,pride,1389,303000,,manual,full_paint,tabriz,93
+KN-212948,peugeot,206,1391,337700,8,automatic,minor_paint,tehran,252
+KN-212949,hyundai,elantra,1392,201400,0,automatic,full_paint,mashhad,705
+KN-212950, Ikco ,samand,1396,142500,7,manual,full_paint,karaj,267
+KN-212951,kia,cerato,1397,101200,7,automatic,no_paint,tehran,1419
+KN-212952,chery,arrizo5,1402,23300,7,automatic,no_paint,tehran,1035
+KN-212953,peugeot, Pars ,1398,98900,11,manual,accident,shiraz,427
+KN-212954,ikco,samand,1397,93500,,manual,minor_paint,mashhad,325
+KN-212955,mvm,x55,1403,6600,11,automatic,accident,isfahan,1118
+KN-212956,saipa,quick,1402,14900,2,automatic,no_paint,tehran,558
+KN-212957,renault,tondar,1393,234500,11,manual,full_paint,karaj,231
+KN-212958,renault,sandero,1397,92500,0,automatic,minor_paint,karaj,683
+KN-212959,mvm,x22,1402,23000,4,automatic,minor_paint,isfahan,744
+KN-212960,toyota,camry,1390,267000,10,automatic,minor_paint,,1196
+KN-212961,peugeot,206,1391,249900,4,manual,full_paint,mashhad,197
+KN-212962, saipa,quick,1397,121300,4,manual,no_paint,isfahan,344
+KN-212963,kia,cerato,1396,218000,7,automatic,accident,tabriz,877
+KN-212964,hyundai,tucson,1389,279400,6,automatic,accident,tehran,895
+KN-212965,peugeot,206,1400,57200,11,automatic,no_paint,tehran,594
+KN-212966,saipa,pride,1398,82900,8,manual,minor_paint,tehran,260
+KN-212967,ikco,runna,1393,,7,manual,,tehran,279
+KN-212968,peugeot,206,1400,59300,1,manual,minor_paint,karaj,485
+KN-212969,ikco,dena,1396,234000,4,automatic,no_paint,isfahan,506
+KN-212970,saipa ,quick,1403,7800,0,manual,minor_paint,mashhad,498
+KN-212971,saipa,tiba,1390,160200,9,manual,full_paint,karaj,172
+KN-212972,hyundai,elantra,1391,450000,,automatic,minor_paint,tehran,591
+KN-212973,saipa,shahin,1403,6400,5,automatic,no_paint,shiraz,823
+KN-212974,ikco,samand,1401,53500,7,manual,minor_paint,karaj,442
+KN-212975,saipa,shahin,1402,13500,2,manual,no_paint,tehran,726
+KN-212976,mvm,x55,1398,71800,0,automatic,accident,isfahan,757
+KN-212977,ikco,samand,1398,66300,7,manual,full_paint,tehran,335
+KN-212978,saipa,quick,1399,54900,7,manual,minor_paint,tabriz,398
+KN-212979,peugeot,206,1400,52700,0,manual,minor_paint,tehran,529
+KN-212980,kia,cerato,1391,197600,8,automatic,full_paint,shiraz,827
+KN-212981,saipa,tiba,1392,154200,12,manual,full_paint,karaj,193
+KN-212982,kia,cerato,1396,230300,0,automatic,no_paint,karaj,1107
+KN-212983,renault,sandero,1396,,3,manual,no_paint,isfahan,662
+KN-212984,toyota,corolla,1393,72000,,automatic,full_paint,tehran,1097
+KN-212985,kia,cerato,1394,194300,9,automatic,minor_paint,karaj,994
+KN-212986,peugeot,pars,1394,90800,12,manual,no_paint,tehran,432
+KN-212987,peugeot,206,1395,170800,5,manual,full_paint,shiraz,273
+KN-212988,peugeot,pars,1390,140400,6, Manual ,full_paint,tabriz,262
+KN-212989,saipa,pride,1391,155100,12,manual,no_paint,isfahan,140
+KN-212990,saipa,tiba,1397,68000,5,manual,full_paint, tehran,263
+KN-212991,PEUGEOT,pars,1401,31600,3,manual,,tehran,615
+KN-212992,peugeot,pars,1393,269100,8,manual,minor_paint,tehran,320
+KN-212993,ikco, Dena ,1398,55800,12,manual,no_paint,tehran,613
+KN-212994,peugeot,pars,1403,2400,4,manual,minor_paint,tehran,637
+KN-212995,saipa,quick,1398,125100,10,manual,no_paint,mashhad,344
+KN-212996,chery,arrizo5,1397,128800,5,automatic,no_paint,isfahan,713
+KN-212997,renault,tondar,1397,106800,2,manual,full_paint,isfahan,329
+KN-212998, Peugeot ,pars,1400,65700,3,manual,minor_paint,shiraz,558
+KN-212999,Hyundai,tucson,1397,60200,3,automatic,no_paint, Isfahan ,2260
+KN-213000,peugeot,206,1393,108800,11,manual,minor_paint,tehran,359
